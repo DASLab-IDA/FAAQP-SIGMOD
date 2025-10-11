@@ -1,0 +1,1602 @@
+2025-10-10 09:45:19,440 [DEBUG]  Including SPN with table_set {'flights'} with sampling ratio(5000000 / 5000000.0)
+2025-10-10 09:45:19,452 [INFO ]  Evaluating AQP query 0: SELECT COUNT(*) FROM flights WHERE year_date = 2005 and origin = 'ACT' and dep_delay >= 22.00 and dep_delay <= 888.00;
+2025-10-10 09:45:19,537 [DEBUG]  		predicted cardinality: 5.000000000000009
+2025-10-10 09:45:19,537 [DEBUG]  		computed prototypical cardinality in 0.08328921900101705 secs.
+2025-10-10 09:45:19,537 [INFO ]  		total_time:                     0.08350120499926561 secs
+2025-10-10 09:45:19,538 [INFO ]  		predicted:                      5.000000000000009
+2025-10-10 09:45:19,538 [INFO ]  		true:                           5
+2025-10-10 09:45:19,538 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:19,538 [INFO ]  Evaluating AQP query 1: SELECT COUNT(*) FROM flights WHERE year_date = 2007 and air_time > 108.00 and air_time <= 474.00;
+2025-10-10 09:45:19,627 [DEBUG]  		predicted cardinality: 98509.49188692232
+2025-10-10 09:45:19,627 [DEBUG]  		computed prototypical cardinality in 0.08804837299976498 secs.
+2025-10-10 09:45:19,627 [INFO ]  		total_time:                     0.08826168300038262 secs
+2025-10-10 09:45:19,627 [INFO ]  		predicted:                      98509.49188692232
+2025-10-10 09:45:19,627 [INFO ]  		true:                           97970
+2025-10-10 09:45:19,627 [INFO ]  		relative_error:                 0.55%
+2025-10-10 09:45:19,627 [INFO ]  Evaluating AQP query 2: SELECT COUNT(*) FROM flights WHERE distance >= 2745.0 and distance < 2928.0;
+2025-10-10 09:45:19,631 [DEBUG]  		predicted cardinality: 3660.0
+2025-10-10 09:45:19,631 [DEBUG]  		computed prototypical cardinality in 0.0026792740009113913 secs.
+2025-10-10 09:45:19,631 [INFO ]  		total_time:                     0.0028485549992183223 secs
+2025-10-10 09:45:19,631 [INFO ]  		predicted:                      3660.0
+2025-10-10 09:45:19,631 [INFO ]  		true:                           3660
+2025-10-10 09:45:19,632 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:19,632 [INFO ]  Evaluating AQP query 3: SELECT COUNT(*) FROM flights WHERE origin = 'DCA' and year_date = 2008 and air_time >= 109.00 and air_time < 259.00;
+2025-10-10 09:45:19,707 [DEBUG]  		predicted cardinality: 996.5179923357587
+2025-10-10 09:45:19,707 [DEBUG]  		computed prototypical cardinality in 0.07372246399972937 secs.
+2025-10-10 09:45:19,707 [INFO ]  		total_time:                     0.07391142300002684 secs
+2025-10-10 09:45:19,707 [INFO ]  		predicted:                      996.5179923357587
+2025-10-10 09:45:19,707 [INFO ]  		true:                           916
+2025-10-10 09:45:19,707 [INFO ]  		relative_error:                 8.79%
+2025-10-10 09:45:19,707 [INFO ]  Evaluating AQP query 4: SELECT COUNT(*) FROM flights WHERE dest = 'CLD' and air_time >= -29.00 and air_time < 580.00;
+2025-10-10 09:45:19,794 [DEBUG]  		predicted cardinality: 1017.984824209318
+2025-10-10 09:45:19,794 [DEBUG]  		computed prototypical cardinality in 0.08554065699900093 secs.
+2025-10-10 09:45:19,794 [INFO ]  		total_time:                     0.0857453330008866 secs
+2025-10-10 09:45:19,794 [INFO ]  		predicted:                      1017.984824209318
+2025-10-10 09:45:19,794 [INFO ]  		true:                           1018
+2025-10-10 09:45:19,794 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:19,794 [INFO ]  Evaluating AQP query 5: SELECT COUNT(*) FROM flights WHERE origin = 'ATL' and arr_delay >= -37.00 and arr_delay <= 906.00;
+2025-10-10 09:45:20,058 [DEBUG]  		predicted cardinality: 282376.7195784249
+2025-10-10 09:45:20,058 [DEBUG]  		computed prototypical cardinality in 0.26261944100042456 secs.
+2025-10-10 09:45:20,058 [INFO ]  		total_time:                     0.26284521899833635 secs
+2025-10-10 09:45:20,058 [INFO ]  		predicted:                      282376.7195784249
+2025-10-10 09:45:20,058 [INFO ]  		true:                           282578
+2025-10-10 09:45:20,058 [INFO ]  		relative_error:                 0.07%
+2025-10-10 09:45:20,058 [INFO ]  Evaluating AQP query 6: SELECT COUNT(*) FROM flights WHERE air_time >= -356.00 and air_time <= 295.00;
+2025-10-10 09:45:20,062 [DEBUG]  		predicted cardinality: 4887589.000000002
+2025-10-10 09:45:20,063 [DEBUG]  		computed prototypical cardinality in 0.002870763000828447 secs.
+2025-10-10 09:45:20,063 [INFO ]  		total_time:                     0.0030558390008081915 secs
+2025-10-10 09:45:20,063 [INFO ]  		predicted:                      4887589.000000002
+2025-10-10 09:45:20,063 [INFO ]  		true:                           4887589
+2025-10-10 09:45:20,063 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,063 [INFO ]  Evaluating AQP query 7: SELECT COUNT(*) FROM flights WHERE origin = 'RSW' and dep_delay >= -62.00 and dep_delay <= 442.00;
+2025-10-10 09:45:20,307 [DEBUG]  		predicted cardinality: 17940.999999999993
+2025-10-10 09:45:20,307 [DEBUG]  		computed prototypical cardinality in 0.2432716729999811 secs.
+2025-10-10 09:45:20,308 [INFO ]  		total_time:                     0.24349121799968998 secs
+2025-10-10 09:45:20,308 [INFO ]  		predicted:                      17940.999999999993
+2025-10-10 09:45:20,308 [INFO ]  		true:                           17941
+2025-10-10 09:45:20,308 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,308 [INFO ]  Evaluating AQP query 8: SELECT COUNT(*) FROM flights WHERE taxi_in >= 116.00 and taxi_in < 1436.00;
+2025-10-10 09:45:20,315 [DEBUG]  		predicted cardinality: 370.00000000011755
+2025-10-10 09:45:20,315 [DEBUG]  		computed prototypical cardinality in 0.006564107001395314 secs.
+2025-10-10 09:45:20,316 [INFO ]  		total_time:                     0.00674605799940764 secs
+2025-10-10 09:45:20,316 [INFO ]  		predicted:                      370.00000000011755
+2025-10-10 09:45:20,316 [INFO ]  		true:                           370
+2025-10-10 09:45:20,316 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,316 [INFO ]  Evaluating AQP query 9: SELECT COUNT(*) FROM flights WHERE year_date = 1999 and taxi_out > 61.00 and taxi_out < 92.00;
+2025-10-10 09:45:20,345 [DEBUG]  		predicted cardinality: 980.2169810154529
+2025-10-10 09:45:20,346 [DEBUG]  		computed prototypical cardinality in 0.02846997099914006 secs.
+2025-10-10 09:45:20,346 [INFO ]  		total_time:                     0.028629836000618525 secs
+2025-10-10 09:45:20,346 [INFO ]  		predicted:                      980.2169810154529
+2025-10-10 09:45:20,346 [INFO ]  		true:                           970
+2025-10-10 09:45:20,346 [INFO ]  		relative_error:                 1.05%
+2025-10-10 09:45:20,346 [INFO ]  Evaluating AQP query 10: SELECT COUNT(*) FROM flights WHERE distance >= 1164.00 and distance <= 2239.00;
+2025-10-10 09:45:20,350 [DEBUG]  		predicted cardinality: 707751.0000000001
+2025-10-10 09:45:20,350 [DEBUG]  		computed prototypical cardinality in 0.0027845299991895445 secs.
+2025-10-10 09:45:20,350 [INFO ]  		total_time:                     0.0029323679991648532 secs
+2025-10-10 09:45:20,350 [INFO ]  		predicted:                      707751.0000000001
+2025-10-10 09:45:20,350 [INFO ]  		true:                           707751
+2025-10-10 09:45:20,350 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,350 [INFO ]  Evaluating AQP query 11: SELECT COUNT(*) FROM flights WHERE arr_delay >= 164.0 and arr_delay < 328.0;
+2025-10-10 09:45:20,356 [DEBUG]  		predicted cardinality: 36494.0000000001
+2025-10-10 09:45:20,356 [DEBUG]  		computed prototypical cardinality in 0.005263045000901911 secs.
+2025-10-10 09:45:20,356 [INFO ]  		total_time:                     0.005405529000199749 secs
+2025-10-10 09:45:20,356 [INFO ]  		predicted:                      36494.0000000001
+2025-10-10 09:45:20,356 [INFO ]  		true:                           36494
+2025-10-10 09:45:20,356 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,356 [INFO ]  Evaluating AQP query 12: SELECT COUNT(*) FROM flights WHERE distance >= 1417.00 and distance <= 1640.00;
+2025-10-10 09:45:20,360 [DEBUG]  		predicted cardinality: 206126.00000000003
+2025-10-10 09:45:20,360 [DEBUG]  		computed prototypical cardinality in 0.002479970000422327 secs.
+2025-10-10 09:45:20,360 [INFO ]  		total_time:                     0.0026217020003969083 secs
+2025-10-10 09:45:20,360 [INFO ]  		predicted:                      206126.00000000003
+2025-10-10 09:45:20,360 [INFO ]  		true:                           206126
+2025-10-10 09:45:20,360 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,360 [INFO ]  Evaluating AQP query 13: SELECT COUNT(*) FROM flights WHERE origin = 'LAN' and taxi_in >= 35.00 and taxi_in < 525.00;
+2025-10-10 09:45:20,383 [DEBUG]  		predicted cardinality: 14.000000000000018
+2025-10-10 09:45:20,383 [DEBUG]  		computed prototypical cardinality in 0.021535096000661724 secs.
+2025-10-10 09:45:20,383 [INFO ]  		total_time:                     0.021680588000890566 secs
+2025-10-10 09:45:20,383 [INFO ]  		predicted:                      14.000000000000018
+2025-10-10 09:45:20,383 [INFO ]  		true:                           14
+2025-10-10 09:45:20,383 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,383 [INFO ]  Evaluating AQP query 14: SELECT COUNT(*) FROM flights WHERE dest = 'BTV' and arr_delay > 166.00 and arr_delay <= 540.00;
+2025-10-10 09:45:20,411 [DEBUG]  		predicted cardinality: 42.00295958964341
+2025-10-10 09:45:20,411 [DEBUG]  		computed prototypical cardinality in 0.026759229000163032 secs.
+2025-10-10 09:45:20,411 [INFO ]  		total_time:                     0.026902579000307014 secs
+2025-10-10 09:45:20,411 [INFO ]  		predicted:                      42.00295958964341
+2025-10-10 09:45:20,411 [INFO ]  		true:                           42
+2025-10-10 09:45:20,411 [INFO ]  		relative_error:                 0.01%
+2025-10-10 09:45:20,412 [INFO ]  Evaluating AQP query 15: SELECT COUNT(*) FROM flights WHERE distance > 1236.00 and distance < 1488.00;
+2025-10-10 09:45:20,415 [DEBUG]  		predicted cardinality: 197906.99999999997
+2025-10-10 09:45:20,415 [DEBUG]  		computed prototypical cardinality in 0.0025174660004267935 secs.
+2025-10-10 09:45:20,415 [INFO ]  		total_time:                     0.0026580350004223874 secs
+2025-10-10 09:45:20,415 [INFO ]  		predicted:                      197906.99999999997
+2025-10-10 09:45:20,415 [INFO ]  		true:                           197907
+2025-10-10 09:45:20,415 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,415 [INFO ]  Evaluating AQP query 16: SELECT COUNT(*) FROM flights WHERE year_date = 1999 and distance > 293.00 and distance <= 521.00;
+2025-10-10 09:45:20,428 [DEBUG]  		predicted cardinality: 48848.87095470285
+2025-10-10 09:45:20,428 [DEBUG]  		computed prototypical cardinality in 0.011294535999695654 secs.
+2025-10-10 09:45:20,428 [INFO ]  		total_time:                     0.011439492998761125 secs
+2025-10-10 09:45:20,428 [INFO ]  		predicted:                      48848.87095470285
+2025-10-10 09:45:20,428 [INFO ]  		true:                           51343
+2025-10-10 09:45:20,428 [INFO ]  		relative_error:                 4.86%
+2025-10-10 09:45:20,428 [INFO ]  Evaluating AQP query 17: SELECT COUNT(*) FROM flights WHERE distance >= 274.00 and distance < 650.00;
+2025-10-10 09:45:20,432 [DEBUG]  		predicted cardinality: 1879171.000000001
+2025-10-10 09:45:20,432 [DEBUG]  		computed prototypical cardinality in 0.002466255000399542 secs.
+2025-10-10 09:45:20,432 [INFO ]  		total_time:                     0.0026089299990417203 secs
+2025-10-10 09:45:20,432 [INFO ]  		predicted:                      1879171.000000001
+2025-10-10 09:45:20,432 [INFO ]  		true:                           1879171
+2025-10-10 09:45:20,432 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,432 [INFO ]  Evaluating AQP query 18: SELECT COUNT(*) FROM flights WHERE dest = 'SMX' and air_time >= -690.00 and air_time < 275.00;
+2025-10-10 09:45:20,499 [DEBUG]  		predicted cardinality: 782.9877534023213
+2025-10-10 09:45:20,499 [DEBUG]  		computed prototypical cardinality in 0.06540781300100207 secs.
+2025-10-10 09:45:20,499 [INFO ]  		total_time:                     0.06557925500055717 secs
+2025-10-10 09:45:20,499 [INFO ]  		predicted:                      782.9877534023213
+2025-10-10 09:45:20,499 [INFO ]  		true:                           783
+2025-10-10 09:45:20,499 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,499 [INFO ]  Evaluating AQP query 19: SELECT COUNT(*) FROM flights WHERE year_date = 2003 and arr_delay > -23.00 and arr_delay <= 748.00;
+2025-10-10 09:45:20,748 [DEBUG]  		predicted cardinality: 231811.56985169105
+2025-10-10 09:45:20,748 [DEBUG]  		computed prototypical cardinality in 0.24817396199978248 secs.
+2025-10-10 09:45:20,749 [INFO ]  		total_time:                     0.2483972800000629 secs
+2025-10-10 09:45:20,749 [INFO ]  		predicted:                      231811.56985169105
+2025-10-10 09:45:20,749 [INFO ]  		true:                           232598
+2025-10-10 09:45:20,749 [INFO ]  		relative_error:                 0.34%
+2025-10-10 09:45:20,749 [INFO ]  Evaluating AQP query 20: SELECT COUNT(*) FROM flights WHERE dest = 'MDT' and taxi_out >= 14.00 and taxi_out <= 59.00;
+2025-10-10 09:45:20,866 [DEBUG]  		predicted cardinality: 3526.0
+2025-10-10 09:45:20,866 [DEBUG]  		computed prototypical cardinality in 0.11598864299958223 secs.
+2025-10-10 09:45:20,866 [INFO ]  		total_time:                     0.11619876900113013 secs
+2025-10-10 09:45:20,866 [INFO ]  		predicted:                      3526.0
+2025-10-10 09:45:20,866 [INFO ]  		true:                           3526
+2025-10-10 09:45:20,866 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,866 [INFO ]  Evaluating AQP query 21: SELECT COUNT(*) FROM flights WHERE origin = 'BOI' and dep_delay > 327.00 and dep_delay < 457.00;
+2025-10-10 09:45:20,889 [DEBUG]  		predicted cardinality: 4.000000000000006
+2025-10-10 09:45:20,889 [DEBUG]  		computed prototypical cardinality in 0.020908368000164046 secs.
+2025-10-10 09:45:20,889 [INFO ]  		total_time:                     0.021086228000058327 secs
+2025-10-10 09:45:20,889 [INFO ]  		predicted:                      4.000000000000006
+2025-10-10 09:45:20,889 [INFO ]  		true:                           4
+2025-10-10 09:45:20,889 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,889 [INFO ]  Evaluating AQP query 22: SELECT COUNT(*) FROM flights WHERE dest = 'MBS' and taxi_in >= 14.00 and taxi_in <= 548.00;
+2025-10-10 09:45:20,929 [DEBUG]  		predicted cardinality: 9.000000000000002
+2025-10-10 09:45:20,929 [DEBUG]  		computed prototypical cardinality in 0.03866951100098959 secs.
+2025-10-10 09:45:20,929 [INFO ]  		total_time:                     0.03888367800027481 secs
+2025-10-10 09:45:20,929 [INFO ]  		predicted:                      9.000000000000002
+2025-10-10 09:45:20,929 [INFO ]  		true:                           9
+2025-10-10 09:45:20,929 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,929 [INFO ]  Evaluating AQP query 23: SELECT COUNT(*) FROM flights WHERE origin = 'BTR' and dep_delay > 189.00 and dep_delay < 741.00;
+2025-10-10 09:45:20,957 [DEBUG]  		predicted cardinality: 57.99999999999986
+2025-10-10 09:45:20,957 [DEBUG]  		computed prototypical cardinality in 0.026047597000797396 secs.
+2025-10-10 09:45:20,957 [INFO ]  		total_time:                     0.026252886998918257 secs
+2025-10-10 09:45:20,957 [INFO ]  		predicted:                      57.99999999999986
+2025-10-10 09:45:20,957 [INFO ]  		true:                           58
+2025-10-10 09:45:20,957 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,957 [INFO ]  Evaluating AQP query 24: SELECT COUNT(*) FROM flights WHERE dest = 'PVD' and taxi_out > 177.00 and taxi_out < 415.00;
+[5000000.0, 1.0000000000000019e-06] 5.000000000000009 5000000.0 *  * E(1* 1_{flights.year_date=2005 Λ flights.origin='ACT' Λ flights.dep_delay>=22.00 Λ flights.dep_delay<=888.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37508d10>] [5000000.0, 1.0000000000000019e-06]
+[5000000.0, 0.019701898377384463] 98509.49188692232 5000000.0 *  * E(1* 1_{flights.year_date=2007 Λ flights.air_time>108.00 Λ flights.air_time<=474.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3755de50>] [5000000.0, 0.019701898377384463]
+[5000000.0, 0.000732] 3660.0 5000000.0 *  * E(1* 1_{flights.distance>=2745.0 Λ flights.distance<2928.0 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3750b490>] [5000000.0, 0.000732]
+[5000000.0, 0.00019930359846715174] 996.5179923357587 5000000.0 *  * E(1* 1_{flights.origin='DCA' Λ flights.year_date=2008 Λ flights.air_time>=109.00 Λ flights.air_time<259.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37502f10>] [5000000.0, 0.00019930359846715174]
+[5000000.0, 0.0002035969648418636] 1017.984824209318 5000000.0 *  * E(1* 1_{flights.dest='CLD' Λ flights.air_time>=-29.00 Λ flights.air_time<580.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3755d690>] [5000000.0, 0.0002035969648418636]
+[5000000.0, 0.056475343915684977] 282376.7195784249 5000000.0 *  * E(1* 1_{flights.origin='ATL' Λ flights.arr_delay>=-37.00 Λ flights.arr_delay<=906.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37511f50>] [5000000.0, 0.056475343915684977]
+[5000000.0, 0.9775178000000004] 4887589.000000002 5000000.0 *  * E(1* 1_{flights.air_time>=-356.00 Λ flights.air_time<=295.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3751a450>] [5000000.0, 0.9775178000000004]
+[5000000.0, 0.003588199999999999] 17940.999999999993 5000000.0 *  * E(1* 1_{flights.origin='RSW' Λ flights.dep_delay>=-62.00 Λ flights.dep_delay<=442.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3751c890>] [5000000.0, 0.003588199999999999]
+[5000000.0, 7.400000000002351e-05] 370.00000000011755 5000000.0 *  * E(1* 1_{flights.taxi_in>=116.00 Λ flights.taxi_in<1436.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37515d10>] [5000000.0, 7.400000000002351e-05]
+[5000000.0, 0.0001960433962030906] 980.2169810154529 5000000.0 *  * E(1* 1_{flights.year_date=1999 Λ flights.taxi_out>61.00 Λ flights.taxi_out<92.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5410>] [5000000.0, 0.0001960433962030906]
+[5000000.0, 0.14155020000000001] 707751.0000000001 5000000.0 *  * E(1* 1_{flights.distance>=1164.00 Λ flights.distance<=2239.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5290>] [5000000.0, 0.14155020000000001]
+[5000000.0, 0.00729880000000002] 36494.0000000001 5000000.0 *  * E(1* 1_{flights.arr_delay>=164.0 Λ flights.arr_delay<328.0 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37515690>] [5000000.0, 0.00729880000000002]
+[5000000.0, 0.041225200000000004] 206126.00000000003 5000000.0 *  * E(1* 1_{flights.distance>=1417.00 Λ flights.distance<=1640.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3751c310>] [5000000.0, 0.041225200000000004]
+[5000000.0, 2.8000000000000037e-06] 14.000000000000018 5000000.0 *  * E(1* 1_{flights.origin='LAN' Λ flights.taxi_in>=35.00 Λ flights.taxi_in<525.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374e1890>] [5000000.0, 2.8000000000000037e-06]
+[5000000.0, 8.400591917928683e-06] 42.00295958964341 5000000.0 *  * E(1* 1_{flights.dest='BTV' Λ flights.arr_delay>166.00 Λ flights.arr_delay<=540.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a1350>] [5000000.0, 8.400591917928683e-06]
+[5000000.0, 0.039581399999999996] 197906.99999999997 5000000.0 *  * E(1* 1_{flights.distance>1236.00 Λ flights.distance<1488.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374eda90>] [5000000.0, 0.039581399999999996]
+[5000000.0, 0.009769774190940569] 48848.87095470285 5000000.0 *  * E(1* 1_{flights.year_date=1999 Λ flights.distance>293.00 Λ flights.distance<=521.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e375085d0>] [5000000.0, 0.009769774190940569]
+[5000000.0, 0.3758342000000002] 1879171.000000001 5000000.0 *  * E(1* 1_{flights.distance>=274.00 Λ flights.distance<650.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374ac0d0>] [5000000.0, 0.3758342000000002]
+[5000000.0, 0.00015659755068046427] 782.9877534023213 5000000.0 *  * E(1* 1_{flights.dest='SMX' Λ flights.air_time>=-690.00 Λ flights.air_time<275.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374ae850>] [5000000.0, 0.00015659755068046427]
+[5000000.0, 0.04636231397033821] 231811.56985169105 5000000.0 *  * E(1* 1_{flights.year_date=2003 Λ flights.arr_delay>-23.00 Λ flights.arr_delay<=748.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b1190>] [5000000.0, 0.04636231397033821]
+[5000000.0, 0.0007052] 3526.0 5000000.0 *  * E(1* 1_{flights.dest='MDT' Λ flights.taxi_out>=14.00 Λ flights.taxi_out<=59.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374ace90>] [5000000.0, 0.0007052]
+[5000000.0, 8.000000000000012e-07] 4.000000000000006 5000000.0 *  * E(1* 1_{flights.origin='BOI' Λ flights.dep_delay>327.00 Λ flights.dep_delay<457.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374ac350>] [5000000.0, 8.000000000000012e-07]
+[5000000.0, 1.8000000000000003e-06] 9.000000000000002 5000000.0 *  * E(1* 1_{flights.dest='MBS' Λ flights.taxi_in>=14.00 Λ flights.taxi_in<=548.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374eda50>] [5000000.0, 1.8000000000000003e-06]
+[5000000.0, 1.1599999999999972e-05] 57.99999999999986 5000000.0 *  * E(1* 1_{flights.origin='BTR' Λ flights.dep_delay>189.00 Λ flights.dep_delay<741.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3750b510>] [5000000.0, 1.1599999999999972e-05]
+[5000000.0, 5.999999999999999e-07] 2.99999999999999962025-10-10 09:45:20,979 [DEBUG]  		predicted cardinality: 2.9999999999999996
+2025-10-10 09:45:20,979 [DEBUG]  		computed prototypical cardinality in 0.020895798999845283 secs.
+2025-10-10 09:45:20,979 [INFO ]  		total_time:                     0.021086527998704696 secs
+2025-10-10 09:45:20,979 [INFO ]  		predicted:                      2.9999999999999996
+2025-10-10 09:45:20,979 [INFO ]  		true:                           3
+2025-10-10 09:45:20,979 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,979 [INFO ]  Evaluating AQP query 25: SELECT COUNT(*) FROM flights WHERE arr_delay >= 341.00 and arr_delay < 694.00;
+2025-10-10 09:45:20,986 [DEBUG]  		predicted cardinality: 3258.0000000001455
+2025-10-10 09:45:20,986 [DEBUG]  		computed prototypical cardinality in 0.005632609998428961 secs.
+2025-10-10 09:45:20,986 [INFO ]  		total_time:                     0.005813312000100268 secs
+2025-10-10 09:45:20,986 [INFO ]  		predicted:                      3258.0000000001455
+2025-10-10 09:45:20,986 [INFO ]  		true:                           3258
+2025-10-10 09:45:20,987 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:20,987 [INFO ]  Evaluating AQP query 26: SELECT COUNT(*) FROM flights WHERE year_date = 1998 and distance >= 1694.00 and distance <= 1882.00;
+2025-10-10 09:45:21,004 [DEBUG]  		predicted cardinality: 5068.000000000002
+2025-10-10 09:45:21,005 [DEBUG]  		computed prototypical cardinality in 0.016543380001166952 secs.
+2025-10-10 09:45:21,005 [INFO ]  		total_time:                     0.01671589900070103 secs
+2025-10-10 09:45:21,005 [INFO ]  		predicted:                      5068.000000000002
+2025-10-10 09:45:21,005 [INFO ]  		true:                           5068
+2025-10-10 09:45:21,005 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,005 [INFO ]  Evaluating AQP query 27: SELECT COUNT(*) FROM flights WHERE year_date = 1998 and dep_delay >= -44.00 and dep_delay <= 697.00;
+2025-10-10 09:45:21,262 [DEBUG]  		predicted cardinality: 198385.8491362157
+2025-10-10 09:45:21,262 [DEBUG]  		computed prototypical cardinality in 0.2562156069998309 secs.
+2025-10-10 09:45:21,262 [INFO ]  		total_time:                     0.25644534200000635 secs
+2025-10-10 09:45:21,263 [INFO ]  		predicted:                      198385.8491362157
+2025-10-10 09:45:21,263 [INFO ]  		true:                           198385
+2025-10-10 09:45:21,263 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,263 [INFO ]  Evaluating AQP query 28: SELECT COUNT(*) FROM flights WHERE arr_delay >= -40.00 and arr_delay <= 1508.00;
+2025-10-10 09:45:21,270 [DEBUG]  		predicted cardinality: 4990966.000000001
+2025-10-10 09:45:21,270 [DEBUG]  		computed prototypical cardinality in 0.006048085000657011 secs.
+2025-10-10 09:45:21,270 [INFO ]  		total_time:                     0.006240332000743365 secs
+2025-10-10 09:45:21,270 [INFO ]  		predicted:                      4990966.000000001
+2025-10-10 09:45:21,270 [INFO ]  		true:                           4990966
+2025-10-10 09:45:21,270 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,270 [INFO ]  Evaluating AQP query 29: SELECT COUNT(*) FROM flights WHERE dep_delay > -16.00 and dep_delay <= 1259.00;
+2025-10-10 09:45:21,278 [DEBUG]  		predicted cardinality: 4991930.000000001
+2025-10-10 09:45:21,278 [DEBUG]  		computed prototypical cardinality in 0.006826896000347915 secs.
+2025-10-10 09:45:21,278 [INFO ]  		total_time:                     0.006972041999688372 secs
+2025-10-10 09:45:21,278 [INFO ]  		predicted:                      4991930.000000001
+2025-10-10 09:45:21,278 [INFO ]  		true:                           4991930
+2025-10-10 09:45:21,278 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,278 [INFO ]  Evaluating AQP query 30: SELECT COUNT(*) FROM flights WHERE origin = 'MDT' and distance > 1207.00 and distance < 1607.00;
+2025-10-10 09:45:21,301 [DEBUG]  		predicted cardinality: 43.0
+2025-10-10 09:45:21,301 [DEBUG]  		computed prototypical cardinality in 0.021064881000711466 secs.
+2025-10-10 09:45:21,301 [INFO ]  		total_time:                     0.021212685000136844 secs
+2025-10-10 09:45:21,301 [INFO ]  		predicted:                      43.0
+2025-10-10 09:45:21,301 [INFO ]  		true:                           43
+2025-10-10 09:45:21,301 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,301 [INFO ]  Evaluating AQP query 31: SELECT COUNT(*) FROM flights WHERE taxi_out >= 12.00 and taxi_out <= 143.00;
+2025-10-10 09:45:21,309 [DEBUG]  		predicted cardinality: 3120549.999999999
+2025-10-10 09:45:21,309 [DEBUG]  		computed prototypical cardinality in 0.006780005000109668 secs.
+2025-10-10 09:45:21,309 [INFO ]  		total_time:                     0.00692273000095156 secs
+2025-10-10 09:45:21,309 [INFO ]  		predicted:                      3120549.999999999
+2025-10-10 09:45:21,309 [INFO ]  		true:                           3120550
+2025-10-10 09:45:21,309 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,309 [INFO ]  Evaluating AQP query 32: SELECT COUNT(*) FROM flights WHERE dest = 'TPA' and arr_delay > 319.00 and arr_delay < 486.00;
+2025-10-10 09:45:21,331 [DEBUG]  		predicted cardinality: 30.244526148597014
+2025-10-10 09:45:21,331 [DEBUG]  		computed prototypical cardinality in 0.020338688998890575 secs.
+2025-10-10 09:45:21,331 [INFO ]  		total_time:                     0.020479898999838042 secs
+2025-10-10 09:45:21,331 [INFO ]  		predicted:                      30.244526148597014
+2025-10-10 09:45:21,331 [INFO ]  		true:                           30
+2025-10-10 09:45:21,331 [INFO ]  		relative_error:                 0.82%
+2025-10-10 09:45:21,331 [INFO ]  Evaluating AQP query 33: SELECT COUNT(*) FROM flights WHERE air_time >= 384.00 and air_time < 510.00;
+2025-10-10 09:45:21,334 [DEBUG]  		predicted cardinality: 6704.999999999984
+2025-10-10 09:45:21,334 [DEBUG]  		computed prototypical cardinality in 0.0025419789999432396 secs.
+2025-10-10 09:45:21,335 [INFO ]  		total_time:                     0.002683818000150495 secs
+2025-10-10 09:45:21,335 [INFO ]  		predicted:                      6704.999999999984
+2025-10-10 09:45:21,335 [INFO ]  		true:                           6705
+2025-10-10 09:45:21,335 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,335 [INFO ]  Evaluating AQP query 34: SELECT COUNT(*) FROM flights WHERE dest = 'BTM' and arr_delay >= -55.00 and arr_delay <= 12.00;
+2025-10-10 09:45:21,480 [DEBUG]  		predicted cardinality: 387.0
+2025-10-10 09:45:21,480 [DEBUG]  		computed prototypical cardinality in 0.14389297700108727 secs.
+2025-10-10 09:45:21,480 [INFO ]  		total_time:                     0.14410078400032944 secs
+2025-10-10 09:45:21,480 [INFO ]  		predicted:                      387.0
+2025-10-10 09:45:21,480 [INFO ]  		true:                           387
+2025-10-10 09:45:21,480 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,480 [INFO ]  Evaluating AQP query 35: SELECT COUNT(*) FROM flights WHERE dep_delay > 173.00 and dep_delay < 449.00;
+2025-10-10 09:45:21,488 [DEBUG]  		predicted cardinality: 30452.00000000024
+2025-10-10 09:45:21,488 [DEBUG]  		computed prototypical cardinality in 0.006416353999156854 secs.
+2025-10-10 09:45:21,488 [INFO ]  		total_time:                     0.00658377699983248 secs
+2025-10-10 09:45:21,488 [INFO ]  		predicted:                      30452.00000000024
+2025-10-10 09:45:21,488 [INFO ]  		true:                           30452
+2025-10-10 09:45:21,488 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:21,488 [INFO ]  Evaluating AQP query 36: SELECT COUNT(*) FROM flights WHERE year_date = 2006 and arr_delay >= -32.00 and arr_delay <= 494.00;
+2025-10-10 09:45:21,750 [DEBUG]  		predicted cardinality: 263487.2559335698
+2025-10-10 09:45:21,750 [DEBUG]  		computed prototypical cardinality in 0.2607224519997544 secs.
+2025-10-10 09:45:21,750 [INFO ]  		total_time:                     0.2609548000000359 secs
+2025-10-10 09:45:21,750 [INFO ]  		predicted:                      263487.2559335698
+2025-10-10 09:45:21,750 [INFO ]  		true:                           263607
+2025-10-10 09:45:21,750 [INFO ]  		relative_error:                 0.05%
+2025-10-10 09:45:21,750 [INFO ]  Evaluating AQP query 37: SELECT COUNT(*) FROM flights WHERE year_date = 2005 and arr_delay >= -81.00 and arr_delay <= 1535.00;
+2025-10-10 09:45:22,013 [DEBUG]  		predicted cardinality: 264218.8316294404
+2025-10-10 09:45:22,013 [DEBUG]  		computed prototypical cardinality in 0.26126764500077115 secs.
+2025-10-10 09:45:22,013 [INFO ]  		total_time:                     0.2615010560002702 secs
+2025-10-10 09:45:22,013 [INFO ]  		predicted:                      264218.8316294404
+2025-10-10 09:45:22,013 [INFO ]  		true:                           264219
+2025-10-10 09:45:22,013 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,013 [INFO ]  Evaluating AQP query 38: SELECT COUNT(*) FROM flights WHERE arr_delay > -20.00 and arr_delay < 934.00;
+2025-10-10 09:45:22,021 [DEBUG]  		predicted cardinality: 4671495.000000002
+2025-10-10 09:45:22,021 [DEBUG]  		computed prototypical cardinality in 0.006108530000346946 secs.
+2025-10-10 09:45:22,021 [INFO ]  		total_time:                     0.006287780999628012 secs
+2025-10-10 09:45:22,021 [INFO ]  		predicted:                      4671495.000000002
+2025-10-10 09:45:22,021 [INFO ]  		true:                           4671495
+2025-10-10 09:45:22,021 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,021 [INFO ]  Evaluating AQP query 39: SELECT COUNT(*) FROM flights WHERE origin = 'SFO' and dep_delay > -17.00 and dep_delay < 97.00;
+2025-10-10 09:45:22,250 [DEBUG]  		predicted cardinality: 110343.68478177124
+2025-10-10 09:45:22,251 [DEBUG]  		computed prototypical cardinality in 0.22826880699903995 secs.
+2025-10-10 09:45:22,251 [INFO ]  		total_time:                     0.22849626499919395 secs
+2025-10-10 09:45:22,251 [INFO ]  		predicted:                      110343.68478177124
+2025-10-10 09:45:22,251 [INFO ]  		true:                           110342
+2025-10-10 09:45:22,251 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,251 [INFO ]  Evaluating AQP query 40: SELECT COUNT(*) FROM flights WHERE dest = 'WYS' and distance > 154.00 and distance < 1987.00;
+2025-10-10 09:45:22,286 [DEBUG]  		predicted cardinality: 119.66236443989995
+2025-10-10 09:45:22,286 [DEBUG]  		computed prototypical cardinality in 0.03353480499936268 secs.
+2025-10-10 09:45:22,286 [INFO ]  		total_time:                     0.03373522000038065 secs
+2025-10-10 09:45:22,286 [INFO ]  		predicted:                      119.66236443989995
+2025-10-10 09:45:22,286 [INFO ]  		true:                           127
+2025-10-10 09:45:22,286 [INFO ]  		relative_error:                 5.78%
+2025-10-10 09:45:22,286 [INFO ]  Evaluating AQP query 41: SELECT COUNT(*) FROM flights WHERE arr_delay > 369.00 and arr_delay <= 671.00;
+2025-10-10 09:45:22,293 [DEBUG]  		predicted cardinality: 2242.000000000119
+2025-10-10 09:45:22,293 [DEBUG]  		computed prototypical cardinality in 0.005614674999378622 secs.
+2025-10-10 09:45:22,293 [INFO ]  		total_time:                     0.005768465000073775 secs
+2025-10-10 09:45:22,293 [INFO ]  		predicted:                      2242.000000000119
+2025-10-10 09:45:22,293 [INFO ]  		true:                           2242
+2025-10-10 09:45:22,293 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,293 [INFO ]  Evaluating AQP query 42: SELECT COUNT(*) FROM flights WHERE dest = 'BTM' and air_time > 32.00 and air_time < 580.00;
+2025-10-10 09:45:22,379 [DEBUG]  		predicted cardinality: 436.208501062584
+2025-10-10 09:45:22,380 [DEBUG]  		computed prototypical cardinality in 0.08527575399966736 secs.
+2025-10-10 09:45:22,380 [INFO ]  		total_time:                     0.0854657979998592 secs
+2025-10-10 09:45:22,380 [INFO ]  		predicted:                      436.208501062584
+2025-10-10 09:45:22,380 [INFO ]  		true:                           463
+2025-10-10 09:45:22,380 [INFO ]  		relative_error:                 5.79%
+2025-10-10 09:45:22,380 [INFO ]  Evaluating AQP query 43: SELECT COUNT(*) FROM flights WHERE dest = 'COS' and arr_delay >= 148.00 and arr_delay < 920.00;
+2025-10-10 09:45:22,410 [DEBUG]  		predicted cardinality: 96.00362424660811
+2025-10-10 09:45:22,410 [DEBUG]  		computed prototypical cardinality in 0.029238308999993023 secs.
+2025-10-10 09:45:22,410 [INFO ]  		total_time:                     0.02941379500043695 secs
+2025-10-10 09:45:22,410 [INFO ]  		predicted:                      96.00362424660811
+2025-10-10 09:45:22,411 [INFO ]  		true:                           96
+2025-10-10 09:45:22,411 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,411 [INFO ]  Evaluating AQP query 44: SELECT COUNT(*) FROM flights WHERE dest = 'HNL' and dep_delay >= 1056.00 and dep_delay < 1174.00;
+2025-10-10 09:45:22,434 [DEBUG]  		predicted cardinality: 1.0704335549149777
+2025-10-10 09:45:22,434 [DEBUG]  		computed prototypical cardinality in 0.02216561099885439 secs.
+2025-10-10 09:45:22,434 [INFO ]  		total_time:                     0.022335425001074327 secs
+2025-10-10 09:45:22,434 [INFO ]  		predicted:                      1.0704335549149777
+2025-10-10 09:45:22,434 [INFO ]  		true:                           1
+2025-10-10 09:45:22,434 [INFO ]  		relative_error:                 7.04%
+2025-10-10 09:45:22,434 [INFO ]  Evaluating AQP query 45: SELECT COUNT(*) FROM flights WHERE origin = 'MTJ' and distance >= 1318.00 and distance <= 2237.00;
+2025-10-10 09:45:22,463 [DEBUG]  		predicted cardinality: 32.999999999999986
+2025-10-10 09:45:22,463 [DEBUG]  		computed prototypical cardinality in 0.027608414999122033 secs.
+2025-10-10 09:45:22,463 [INFO ]  		total_time:                     0.02776333299880207 secs
+2025-10-10 09:45:22,463 [INFO ]  		predicted:                      32.999999999999986
+2025-10-10 09:45:22,463 [INFO ]  		true:                           33
+2025-10-10 09:45:22,463 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,463 [INFO ]  Evaluating AQP query 46: SELECT COUNT(*) FROM flights WHERE arr_delay >= 425.00 and arr_delay < 444.00;
+2025-10-10 09:45:22,470 [DEBUG]  		predicted cardinality: 251.00000000002322
+2025-10-10 09:45:22,470 [DEBUG]  		computed prototypical cardinality in 0.005271483998512849 secs.
+2025-10-10 09:45:22,470 [INFO ]  		total_time:                     0.005418713999461033 secs
+2025-10-10 09:45:22,470 [INFO ]  		predicted:                      251.00000000002322
+2025-10-10 09:45:22,470 [INFO ]  		true:                           251
+2025-10-10 09:45:22,470 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,470 [INFO ]  Evaluating AQP query 47: SELECT COUNT(*) FROM flights WHERE year_date = 1999 and arr_delay > 201.00 and arr_delay < 570.00;
+2025-10-10 09:45:22,499 [DEBUG]  		predicted cardinality: 831.6747135626011
+2025-10-10 09:45:22,499 [DEBUG]  		computed prototypical cardinality in 0.027328092000971083 secs.
+2025-10-10 09:45:22,499 [INFO ]  		total_time:                     0.02747432099931757 secs
+2025-10-10 09:45:22,499 [INFO ]  		predicted:                      831.6747135626011
+2025-10-10 09:45:22,499 [INFO ]  		true:                           824
+2025-10-10 09:45:22,499 [INFO ]  		relative_error:                 0.93%
+2025-10-10 09:45:22,499 [INFO ]  Evaluating AQP query 48: SELECT COUNT(*) FROM flights WHERE dest = 'BDL' and taxi_out >= 28.00 and taxi_out <= 39.00;
+ 5000000.0 *  * E(1* 1_{flights.dest='PVD' Λ flights.taxi_out>177.00 Λ flights.taxi_out<415.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3751c110>] [5000000.0, 5.999999999999999e-07]
+[5000000.0, 0.0006516000000000291] 3258.0000000001455 5000000.0 *  * E(1* 1_{flights.arr_delay>=341.00 Λ flights.arr_delay<694.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374aecd0>] [5000000.0, 0.0006516000000000291]
+[5000000.0, 0.0010136000000000004] 5068.000000000002 5000000.0 *  * E(1* 1_{flights.year_date=1998 Λ flights.distance>=1694.00 Λ flights.distance<=1882.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37515710>] [5000000.0, 0.0010136000000000004]
+[5000000.0, 0.03967716982724314] 198385.8491362157 5000000.0 *  * E(1* 1_{flights.year_date=1998 Λ flights.dep_delay>=-44.00 Λ flights.dep_delay<=697.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5e10>] [5000000.0, 0.03967716982724314]
+[5000000.0, 0.9981932000000001] 4990966.000000001 5000000.0 *  * E(1* 1_{flights.arr_delay>=-40.00 Λ flights.arr_delay<=1508.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37515790>] [5000000.0, 0.9981932000000001]
+[5000000.0, 0.9983860000000001] 4991930.000000001 5000000.0 *  * E(1* 1_{flights.dep_delay>-16.00 Λ flights.dep_delay<=1259.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bb290>] [5000000.0, 0.9983860000000001]
+[5000000.0, 8.6e-06] 43.0 5000000.0 *  * E(1* 1_{flights.origin='MDT' Λ flights.distance>1207.00 Λ flights.distance<1607.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bb090>] [5000000.0, 8.6e-06]
+[5000000.0, 0.6241099999999998] 3120549.999999999 5000000.0 *  * E(1* 1_{flights.taxi_out>=12.00 Λ flights.taxi_out<=143.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bb690>] [5000000.0, 0.6241099999999998]
+[5000000.0, 6.048905229719403e-06] 30.244526148597014 5000000.0 *  * E(1* 1_{flights.dest='TPA' Λ flights.arr_delay>319.00 Λ flights.arr_delay<486.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bb290>] [5000000.0, 6.048905229719403e-06]
+[5000000.0, 0.0013409999999999967] 6704.999999999984 5000000.0 *  * E(1* 1_{flights.air_time>=384.00 Λ flights.air_time<510.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bb690>] [5000000.0, 0.0013409999999999967]
+[5000000.0, 7.74e-05] 387.0 5000000.0 *  * E(1* 1_{flights.dest='BTM' Λ flights.arr_delay>=-55.00 Λ flights.arr_delay<=12.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bb290>] [5000000.0, 7.74e-05]
+[5000000.0, 0.006090400000000048] 30452.00000000024 5000000.0 *  * E(1* 1_{flights.dep_delay>173.00 Λ flights.dep_delay<449.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374acb10>] [5000000.0, 0.006090400000000048]
+[5000000.0, 0.05269745118671396] 263487.2559335698 5000000.0 *  * E(1* 1_{flights.year_date=2006 Λ flights.arr_delay>=-32.00 Λ flights.arr_delay<=494.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37511150>] [5000000.0, 0.05269745118671396]
+[5000000.0, 0.05284376632588808] 264218.8316294404 5000000.0 *  * E(1* 1_{flights.year_date=2005 Λ flights.arr_delay>=-81.00 Λ flights.arr_delay<=1535.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374be8d0>] [5000000.0, 0.05284376632588808]
+[5000000.0, 0.9342990000000003] 4671495.000000002 5000000.0 *  * E(1* 1_{flights.arr_delay>-20.00 Λ flights.arr_delay<934.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bebd0>] [5000000.0, 0.9342990000000003]
+[5000000.0, 0.022068736956354248] 110343.68478177124 5000000.0 *  * E(1* 1_{flights.origin='SFO' Λ flights.dep_delay>-17.00 Λ flights.dep_delay<97.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b1090>] [5000000.0, 0.022068736956354248]
+[5000000.0, 2.393247288797999e-05] 119.66236443989995 5000000.0 *  * E(1* 1_{flights.dest='WYS' Λ flights.distance>154.00 Λ flights.distance<1987.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bea50>] [5000000.0, 2.393247288797999e-05]
+[5000000.0, 0.00044840000000002386] 2242.000000000119 5000000.0 *  * E(1* 1_{flights.arr_delay>369.00 Λ flights.arr_delay<=671.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37508fd0>] [5000000.0, 0.00044840000000002386]
+[5000000.0, 8.72417002125168e-05] 436.208501062584 5000000.0 *  * E(1* 1_{flights.dest='BTM' Λ flights.air_time>32.00 Λ flights.air_time<580.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37502e10>] [5000000.0, 8.72417002125168e-05]
+[5000000.0, 1.9200724849321623e-05] 96.00362424660811 5000000.0 *  * E(1* 1_{flights.dest='COS' Λ flights.arr_delay>=148.00 Λ flights.arr_delay<920.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37502f50>] [5000000.0, 1.9200724849321623e-05]
+[5000000.0, 2.1408671098299556e-07] 1.0704335549149777 5000000.0 *  * E(1* 1_{flights.dest='HNL' Λ flights.dep_delay>=1056.00 Λ flights.dep_delay<1174.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e375110d0>] [5000000.0, 2.1408671098299556e-07]
+[5000000.0, 6.599999999999998e-06] 32.999999999999986 5000000.0 *  * E(1* 1_{flights.origin='MTJ' Λ flights.distance>=1318.00 Λ flights.distance<=2237.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bec50>] [5000000.0, 6.599999999999998e-06]
+[5000000.0, 5.020000000000464e-05] 251.00000000002322 5000000.0 *  * E(1* 1_{flights.arr_delay>=425.00 Λ flights.arr_delay<444.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37515890>] [5000000.0, 5.020000000000464e-05]
+[5000000.0, 0.00016633494271252024] 831.6747135626011 5000000.0 *  * E(1* 1_{flights.year_date=1999 Λ flights.arr_delay>201.00 Λ flights.arr_delay<570.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b4d50>] [5000000.0, 0.00016633494271252024]
+[5000000.0, 0.00029020000000000017] 1451.000000000001 5000000.0 *  * E(1* 1_{flights.dest='BDL' Λ flights.taxi_out>=28.00 Λ flights.taxi_out<=39.00 Λ flights.flights_nn IS NOT NULL})2025-10-10 09:45:22,534 [DEBUG]  		predicted cardinality: 1451.000000000001
+2025-10-10 09:45:22,534 [DEBUG]  		computed prototypical cardinality in 0.034032616998956655 secs.
+2025-10-10 09:45:22,534 [INFO ]  		total_time:                     0.03418169900032808 secs
+2025-10-10 09:45:22,534 [INFO ]  		predicted:                      1451.000000000001
+2025-10-10 09:45:22,534 [INFO ]  		true:                           1451
+2025-10-10 09:45:22,534 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,534 [INFO ]  Evaluating AQP query 49: SELECT COUNT(*) FROM flights WHERE origin = 'DTW' and dest = 'PHL' and dep_delay > 743.00 and dep_delay <= 828.00;
+2025-10-10 09:45:22,563 [DEBUG]  		predicted cardinality: 1.0
+2025-10-10 09:45:22,563 [DEBUG]  		computed prototypical cardinality in 0.02717972200116492 secs.
+2025-10-10 09:45:22,563 [INFO ]  		total_time:                     0.02732340100010333 secs
+2025-10-10 09:45:22,563 [INFO ]  		predicted:                      1.0
+2025-10-10 09:45:22,563 [INFO ]  		true:                           1
+2025-10-10 09:45:22,563 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,563 [INFO ]  Evaluating AQP query 50: SELECT COUNT(*) FROM flights WHERE year_date = 2004 and taxi_in >= 37.00 and taxi_in < 80.00;
+2025-10-10 09:45:22,593 [DEBUG]  		predicted cardinality: 651.4297370102896
+2025-10-10 09:45:22,593 [DEBUG]  		computed prototypical cardinality in 0.028717008999592508 secs.
+2025-10-10 09:45:22,593 [INFO ]  		total_time:                     0.028869194000435527 secs
+2025-10-10 09:45:22,593 [INFO ]  		predicted:                      651.4297370102896
+2025-10-10 09:45:22,594 [INFO ]  		true:                           648
+2025-10-10 09:45:22,594 [INFO ]  		relative_error:                 0.53%
+2025-10-10 09:45:22,594 [INFO ]  Evaluating AQP query 51: SELECT COUNT(*) FROM flights WHERE dest = 'MEI' and arr_delay > -45.00 and arr_delay <= 562.00;
+2025-10-10 09:45:22,856 [DEBUG]  		predicted cardinality: 370.9647391023
+2025-10-10 09:45:22,856 [DEBUG]  		computed prototypical cardinality in 0.26079611299974204 secs.
+2025-10-10 09:45:22,856 [INFO ]  		total_time:                     0.2610196340010589 secs
+2025-10-10 09:45:22,856 [INFO ]  		predicted:                      370.9647391023
+2025-10-10 09:45:22,856 [INFO ]  		true:                           371
+2025-10-10 09:45:22,856 [INFO ]  		relative_error:                 0.01%
+2025-10-10 09:45:22,856 [INFO ]  Evaluating AQP query 52: SELECT COUNT(*) FROM flights WHERE arr_delay >= 213.00 and arr_delay <= 505.00;
+2025-10-10 09:45:22,863 [DEBUG]  		predicted cardinality: 18152.000000000215
+2025-10-10 09:45:22,863 [DEBUG]  		computed prototypical cardinality in 0.005553445998884854 secs.
+2025-10-10 09:45:22,863 [INFO ]  		total_time:                     0.005731323999498272 secs
+2025-10-10 09:45:22,863 [INFO ]  		predicted:                      18152.000000000215
+2025-10-10 09:45:22,863 [INFO ]  		true:                           18152
+2025-10-10 09:45:22,863 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:22,863 [INFO ]  Evaluating AQP query 53: SELECT COUNT(*) FROM flights WHERE year_date = 2008 and taxi_in >= 2.00 and taxi_in < 818.00;
+2025-10-10 09:45:23,043 [DEBUG]  		predicted cardinality: 258957.90335004372
+2025-10-10 09:45:23,043 [DEBUG]  		computed prototypical cardinality in 0.17890509300013946 secs.
+2025-10-10 09:45:23,044 [INFO ]  		total_time:                     0.17928436100010003 secs
+2025-10-10 09:45:23,044 [INFO ]  		predicted:                      258957.90335004372
+2025-10-10 09:45:23,044 [INFO ]  		true:                           258973
+2025-10-10 09:45:23,044 [INFO ]  		relative_error:                 0.01%
+2025-10-10 09:45:23,044 [INFO ]  Evaluating AQP query 54: SELECT COUNT(*) FROM flights WHERE year_date = 2001 and air_time > 222.00 and air_time < 409.00;
+2025-10-10 09:45:23,094 [DEBUG]  		predicted cardinality: 15044.18656046367
+2025-10-10 09:45:23,094 [DEBUG]  		computed prototypical cardinality in 0.048442630000863574 secs.
+2025-10-10 09:45:23,094 [INFO ]  		total_time:                     0.04863837499942747 secs
+2025-10-10 09:45:23,094 [INFO ]  		predicted:                      15044.18656046367
+2025-10-10 09:45:23,094 [INFO ]  		true:                           15044
+2025-10-10 09:45:23,094 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:23,094 [INFO ]  Evaluating AQP query 55: SELECT COUNT(*) FROM flights WHERE origin = 'BGR' and arr_delay >= 143.00 and arr_delay < 348.00;
+2025-10-10 09:45:23,125 [DEBUG]  		predicted cardinality: 24.002057722433168
+2025-10-10 09:45:23,125 [DEBUG]  		computed prototypical cardinality in 0.030010861999471672 secs.
+2025-10-10 09:45:23,125 [INFO ]  		total_time:                     0.030176828999174177 secs
+2025-10-10 09:45:23,125 [INFO ]  		predicted:                      24.002057722433168
+2025-10-10 09:45:23,125 [INFO ]  		true:                           24
+2025-10-10 09:45:23,125 [INFO ]  		relative_error:                 0.01%
+2025-10-10 09:45:23,126 [INFO ]  Evaluating AQP query 56: SELECT COUNT(*) FROM flights WHERE year_date = 2006 and taxi_out > 112.00 and taxi_out < 274.00;
+2025-10-10 09:45:23,153 [DEBUG]  		predicted cardinality: 347.96516787403965
+2025-10-10 09:45:23,153 [DEBUG]  		computed prototypical cardinality in 0.026031542000055197 secs.
+2025-10-10 09:45:23,153 [INFO ]  		total_time:                     0.026184493999608094 secs
+2025-10-10 09:45:23,153 [INFO ]  		predicted:                      347.96516787403965
+2025-10-10 09:45:23,153 [INFO ]  		true:                           351
+2025-10-10 09:45:23,153 [INFO ]  		relative_error:                 0.86%
+2025-10-10 09:45:23,153 [INFO ]  Evaluating AQP query 57: SELECT COUNT(*) FROM flights WHERE air_time >= 385.00 and air_time <= 606.00;
+2025-10-10 09:45:23,157 [DEBUG]  		predicted cardinality: 7865.000000000018
+2025-10-10 09:45:23,157 [DEBUG]  		computed prototypical cardinality in 0.002615913001136505 secs.
+2025-10-10 09:45:23,157 [INFO ]  		total_time:                     0.0027584119998209644 secs
+2025-10-10 09:45:23,157 [INFO ]  		predicted:                      7865.000000000018
+2025-10-10 09:45:23,157 [INFO ]  		true:                           7865
+2025-10-10 09:45:23,157 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:23,157 [INFO ]  Evaluating AQP query 58: SELECT COUNT(*) FROM flights WHERE dest = 'PSE' and dep_delay > -1197.00 and dep_delay < 496.00;
+2025-10-10 09:45:23,405 [DEBUG]  		predicted cardinality: 321.0
+2025-10-10 09:45:23,405 [DEBUG]  		computed prototypical cardinality in 0.24679992100027448 secs.
+2025-10-10 09:45:23,405 [INFO ]  		total_time:                     0.24701239400019404 secs
+2025-10-10 09:45:23,405 [INFO ]  		predicted:                      321.0
+2025-10-10 09:45:23,405 [INFO ]  		true:                           321
+2025-10-10 09:45:23,405 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:23,406 [INFO ]  Evaluating AQP query 59: SELECT COUNT(*) FROM flights WHERE origin = 'MOB' and dep_delay >= 11.00 and dep_delay < 445.00;
+2025-10-10 09:45:23,498 [DEBUG]  		predicted cardinality: 755.999999999999
+2025-10-10 09:45:23,498 [DEBUG]  		computed prototypical cardinality in 0.09109103500122728 secs.
+2025-10-10 09:45:23,498 [INFO ]  		total_time:                     0.09130279300006805 secs
+2025-10-10 09:45:23,498 [INFO ]  		predicted:                      755.999999999999
+2025-10-10 09:45:23,498 [INFO ]  		true:                           756
+2025-10-10 09:45:23,498 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:23,498 [INFO ]  Evaluating AQP query 60: SELECT COUNT(*) FROM flights WHERE dest = 'CEC' and year_date = 2008 and arr_delay > 286.00 and arr_delay < 904.00;
+2025-10-10 09:45:23,533 [DEBUG]  		predicted cardinality: 1.0306665097946928
+2025-10-10 09:45:23,533 [DEBUG]  		computed prototypical cardinality in 0.032847102998857736 secs.
+2025-10-10 09:45:23,533 [INFO ]  		total_time:                     0.0330446359985217 secs
+2025-10-10 09:45:23,533 [INFO ]  		predicted:                      1.0306665097946928
+2025-10-10 09:45:23,533 [INFO ]  		true:                           1
+2025-10-10 09:45:23,533 [INFO ]  		relative_error:                 3.07%
+2025-10-10 09:45:23,533 [INFO ]  Evaluating AQP query 61: SELECT COUNT(*) FROM flights WHERE dest = 'CMH' and dep_delay > 263.00 and dep_delay < 949.00;
+2025-10-10 09:45:23,557 [DEBUG]  		predicted cardinality: 20.011224189658208
+2025-10-10 09:45:23,558 [DEBUG]  		computed prototypical cardinality in 0.02314903200021945 secs.
+2025-10-10 09:45:23,558 [INFO ]  		total_time:                     0.023310051999942516 secs
+2025-10-10 09:45:23,558 [INFO ]  		predicted:                      20.011224189658208
+2025-10-10 09:45:23,558 [INFO ]  		true:                           20
+2025-10-10 09:45:23,558 [INFO ]  		relative_error:                 0.06%
+2025-10-10 09:45:23,558 [INFO ]  Evaluating AQP query 62: SELECT COUNT(*) FROM flights WHERE arr_delay >= 614.00 and arr_delay < 793.00;
+2025-10-10 09:45:23,565 [DEBUG]  		predicted cardinality: 273.00000000000273
+2025-10-10 09:45:23,565 [DEBUG]  		computed prototypical cardinality in 0.005709674000172527 secs.
+2025-10-10 09:45:23,565 [INFO ]  		total_time:                     0.005856207999386243 secs
+2025-10-10 09:45:23,565 [INFO ]  		predicted:                      273.00000000000273
+2025-10-10 09:45:23,565 [INFO ]  		true:                           273
+2025-10-10 09:45:23,565 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:23,565 [INFO ]  Evaluating AQP query 63: SELECT COUNT(*) FROM flights WHERE year_date = 2008 and arr_delay >= -34.00 and arr_delay <= 996.00;
+2025-10-10 09:45:23,833 [DEBUG]  		predicted cardinality: 258905.44821338984
+2025-10-10 09:45:23,833 [DEBUG]  		computed prototypical cardinality in 0.2666305749989988 secs.
+2025-10-10 09:45:23,833 [INFO ]  		total_time:                     0.26688047599964193 secs
+2025-10-10 09:45:23,833 [INFO ]  		predicted:                      258905.44821338984
+2025-10-10 09:45:23,833 [INFO ]  		true:                           258848
+2025-10-10 09:45:23,833 [INFO ]  		relative_error:                 0.02%
+2025-10-10 09:45:23,833 [INFO ]  Evaluating AQP query 64: SELECT COUNT(*) FROM flights WHERE taxi_out >= 20.0 and taxi_out < 30.0;
+2025-10-10 09:45:23,842 [DEBUG]  		predicted cardinality: 735200.0
+2025-10-10 09:45:23,842 [DEBUG]  		computed prototypical cardinality in 0.007717107000644319 secs.
+2025-10-10 09:45:23,842 [INFO ]  		total_time:                     0.007903028999862727 secs
+2025-10-10 09:45:23,842 [INFO ]  		predicted:                      735200.0
+2025-10-10 09:45:23,842 [INFO ]  		true:                           735200
+2025-10-10 09:45:23,842 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:23,842 [INFO ]  Evaluating AQP query 65: SELECT COUNT(*) FROM flights WHERE dep_delay >= 345.00 and dep_delay <= 395.00;
+2025-10-10 09:45:23,850 [DEBUG]  		predicted cardinality: 1337.0000000000505
+2025-10-10 09:45:23,850 [DEBUG]  		computed prototypical cardinality in 0.006648044000030495 secs.
+2025-10-10 09:45:23,850 [INFO ]  		total_time:                     0.006792164998842054 secs
+2025-10-10 09:45:23,850 [INFO ]  		predicted:                      1337.0000000000505
+2025-10-10 09:45:23,850 [INFO ]  		true:                           1337
+2025-10-10 09:45:23,850 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:23,850 [INFO ]  Evaluating AQP query 66: SELECT COUNT(*) FROM flights WHERE year_date = 2004 and dest = 'GEG' and dep_delay >= -3.00 and dep_delay < 918.00;
+2025-10-10 09:45:24,050 [DEBUG]  		predicted cardinality: 466.0
+2025-10-10 09:45:24,050 [DEBUG]  		computed prototypical cardinality in 0.19766963399888482 secs.
+2025-10-10 09:45:24,050 [INFO ]  		total_time:                     0.1978893949999474 secs
+2025-10-10 09:45:24,050 [INFO ]  		predicted:                      466.0
+2025-10-10 09:45:24,050 [INFO ]  		true:                           466
+2025-10-10 09:45:24,050 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,050 [INFO ]  Evaluating AQP query 67: SELECT COUNT(*) FROM flights WHERE dep_delay > 498.00 and dep_delay <= 780.00;
+2025-10-10 09:45:24,058 [DEBUG]  		predicted cardinality: 652.9999999999933
+2025-10-10 09:45:24,058 [DEBUG]  		computed prototypical cardinality in 0.006526917999508441 secs.
+2025-10-10 09:45:24,058 [INFO ]  		total_time:                     0.006705312998747104 secs
+2025-10-10 09:45:24,058 [INFO ]  		predicted:                      652.9999999999933
+2025-10-10 09:45:24,058 [INFO ]  		true:                           653
+2025-10-10 09:45:24,058 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,058 [INFO ]  Evaluating AQP query 68: SELECT COUNT(*) FROM flights WHERE distance >= 571.00 and distance <= 868.00;
+2025-10-10 09:45:24,062 [DEBUG]  		predicted cardinality: 1034621.0000000007
+2025-10-10 09:45:24,062 [DEBUG]  		computed prototypical cardinality in 0.002626846999191912 secs.
+2025-10-10 09:45:24,062 [INFO ]  		total_time:                     0.0027686339999490883 secs
+2025-10-10 09:45:24,062 [INFO ]  		predicted:                      1034621.0000000007
+2025-10-10 09:45:24,062 [INFO ]  		true:                           1034621
+2025-10-10 09:45:24,062 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,062 [INFO ]  Evaluating AQP query 69: SELECT COUNT(*) FROM flights WHERE year_date = 2002 and air_time >= 14.00 and air_time <= 376.00;
+2025-10-10 09:45:24,153 [DEBUG]  		predicted cardinality: 196445.51322609096
+2025-10-10 09:45:24,153 [DEBUG]  		computed prototypical cardinality in 0.08964591400035715 secs.
+2025-10-10 09:45:24,153 [INFO ]  		total_time:                     0.08986288599953696 secs
+2025-10-10 09:45:24,153 [INFO ]  		predicted:                      196445.51322609096
+2025-10-10 09:45:24,153 [INFO ]  		true:                           196506
+2025-10-10 09:45:24,153 [INFO ]  		relative_error:                 0.03%
+2025-10-10 09:45:24,153 [INFO ]  Evaluating AQP query 70: SELECT COUNT(*) FROM flights WHERE dest = 'HNL' and dep_delay > 850.00 and dep_delay <= 886.00;
+2025-10-10 09:45:24,177 [DEBUG]  		predicted cardinality: 2.1173892581916296
+2025-10-10 09:45:24,177 [DEBUG]  		computed prototypical cardinality in 0.022300407999864547 secs.
+2025-10-10 09:45:24,177 [INFO ]  		total_time:                     0.022468672999821138 secs
+2025-10-10 09:45:24,177 [INFO ]  		predicted:                      2.1173892581916296
+2025-10-10 09:45:24,177 [INFO ]  		true:                           2
+2025-10-10 09:45:24,177 [INFO ]  		relative_error:                 5.87%
+2025-10-10 09:45:24,177 [INFO ]  Evaluating AQP query 71: SELECT COUNT(*) FROM flights WHERE origin = 'STL' and air_time > 211.00 and air_time <= 533.00;
+2025-10-10 09:45:24,227 [DEBUG]  		predicted cardinality: 4727.059995913893
+2025-10-10 09:45:24,227 [DEBUG]  		computed prototypical cardinality in 0.04860278200067114 secs.
+2025-10-10 09:45:24,227 [INFO ]  		total_time:                     0.04877490300168574 secs
+2025-10-10 09:45:24,227 [INFO ]  		predicted:                      4727.059995913893
+2025-10-10 09:45:24,227 [INFO ]  		true:                           4725
+2025-10-10 09:45:24,227 [INFO ]  		relative_error:                 0.04%
+2025-10-10 09:45:24,227 [INFO ]  Evaluating AQP query 72: SELECT COUNT(*) FROM flights WHERE origin = 'GUC' and air_time >= -35.00 and air_time < 420.00;
+
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a1250>] [5000000.0, 0.00029020000000000017]
+[5000000.0, 2e-07] 1.0 5000000.0 *  * E(1* 1_{flights.origin='DTW' Λ flights.dest='PHL' Λ flights.dep_delay>743.00 Λ flights.dep_delay<=828.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b4cd0>] [5000000.0, 2e-07]
+[5000000.0, 0.00013028594740205793] 651.4297370102896 5000000.0 *  * E(1* 1_{flights.year_date=2004 Λ flights.taxi_in>=37.00 Λ flights.taxi_in<80.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37515290>] [5000000.0, 0.00013028594740205793]
+[5000000.0, 7.419294782046e-05] 370.9647391023 5000000.0 *  * E(1* 1_{flights.dest='MEI' Λ flights.arr_delay>-45.00 Λ flights.arr_delay<=562.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37515810>] [5000000.0, 7.419294782046e-05]
+[5000000.0, 0.003630400000000043] 18152.000000000215 5000000.0 *  * E(1* 1_{flights.arr_delay>=213.00 Λ flights.arr_delay<=505.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bba10>] [5000000.0, 0.003630400000000043]
+[5000000.0, 0.05179158067000875] 258957.90335004372 5000000.0 *  * E(1* 1_{flights.year_date=2008 Λ flights.taxi_in>=2.00 Λ flights.taxi_in<818.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bb390>] [5000000.0, 0.05179158067000875]
+[5000000.0, 0.003008837312092734] 15044.18656046367 5000000.0 *  * E(1* 1_{flights.year_date=2001 Λ flights.air_time>222.00 Λ flights.air_time<409.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bba10>] [5000000.0, 0.003008837312092734]
+[5000000.0, 4.800411544486633e-06] 24.002057722433168 5000000.0 *  * E(1* 1_{flights.origin='BGR' Λ flights.arr_delay>=143.00 Λ flights.arr_delay<348.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bba10>] [5000000.0, 4.800411544486633e-06]
+[5000000.0, 6.959303357480793e-05] 347.96516787403965 5000000.0 *  * E(1* 1_{flights.year_date=2006 Λ flights.taxi_out>112.00 Λ flights.taxi_out<274.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b1b10>] [5000000.0, 6.959303357480793e-05]
+[5000000.0, 0.0015730000000000036] 7865.000000000018 5000000.0 *  * E(1* 1_{flights.air_time>=385.00 Λ flights.air_time<=606.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b1a10>] [5000000.0, 0.0015730000000000036]
+[5000000.0, 6.42e-05] 321.0 5000000.0 *  * E(1* 1_{flights.dest='PSE' Λ flights.dep_delay>-1197.00 Λ flights.dep_delay<496.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b1b10>] [5000000.0, 6.42e-05]
+[5000000.0, 0.0001511999999999998] 755.999999999999 5000000.0 *  * E(1* 1_{flights.origin='MOB' Λ flights.dep_delay>=11.00 Λ flights.dep_delay<445.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b1ad0>] [5000000.0, 0.0001511999999999998]
+[5000000.0, 2.0613330195893854e-07] 1.0306665097946928 5000000.0 *  * E(1* 1_{flights.dest='CEC' Λ flights.year_date=2008 Λ flights.arr_delay>286.00 Λ flights.arr_delay<904.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37511150>] [5000000.0, 2.0613330195893854e-07]
+[5000000.0, 4.002244837931642e-06] 20.011224189658208 5000000.0 *  * E(1* 1_{flights.dest='CMH' Λ flights.dep_delay>263.00 Λ flights.dep_delay<949.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37511150>] [5000000.0, 4.002244837931642e-06]
+[5000000.0, 5.460000000000054e-05] 273.00000000000273 5000000.0 *  * E(1* 1_{flights.arr_delay>=614.00 Λ flights.arr_delay<793.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e375087d0>] [5000000.0, 5.460000000000054e-05]
+[5000000.0, 0.05178108964267797] 258905.44821338984 5000000.0 *  * E(1* 1_{flights.year_date=2008 Λ flights.arr_delay>=-34.00 Λ flights.arr_delay<=996.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b1b10>] [5000000.0, 0.05178108964267797]
+[5000000.0, 0.14704] 735200.0 5000000.0 *  * E(1* 1_{flights.taxi_out>=20.0 Λ flights.taxi_out<30.0 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e375111d0>] [5000000.0, 0.14704]
+[5000000.0, 0.0002674000000000101] 1337.0000000000505 5000000.0 *  * E(1* 1_{flights.dep_delay>=345.00 Λ flights.dep_delay<=395.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37511150>] [5000000.0, 0.0002674000000000101]
+[5000000.0, 9.32e-05] 466.0 5000000.0 *  * E(1* 1_{flights.year_date=2004 Λ flights.dest='GEG' Λ flights.dep_delay>=-3.00 Λ flights.dep_delay<918.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5290>] [5000000.0, 9.32e-05]
+[5000000.0, 0.00013059999999999865] 652.9999999999933 5000000.0 *  * E(1* 1_{flights.dep_delay>498.00 Λ flights.dep_delay<=780.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5290>] [5000000.0, 0.00013059999999999865]
+[5000000.0, 0.20692420000000014] 1034621.0000000007 5000000.0 *  * E(1* 1_{flights.distance>=571.00 Λ flights.distance<=868.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5d10>] [5000000.0, 0.20692420000000014]
+[5000000.0, 0.03928910264521819] 196445.51322609096 5000000.0 *  * E(1* 1_{flights.year_date=2002 Λ flights.air_time>=14.00 Λ flights.air_time<=376.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5e90>] [5000000.0, 0.03928910264521819]
+[5000000.0, 4.234778516383259e-07] 2.1173892581916296 5000000.0 *  * E(1* 1_{flights.dest='HNL' Λ flights.dep_delay>850.00 Λ flights.dep_delay<=886.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5d10>] [5000000.0, 4.234778516383259e-07]
+[5000000.0, 0.0009454119991827786] 4727.059995913893 5000000.0 *  * E(1* 1_{flights.origin='STL' Λ flights.air_time>211.00 Λ flights.air_time<=533.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5e90>] [5000000.0, 0.0009454119991827786]
+[5000000.0, 7.959857768202259e-05] 397.9928884101129 5000000.0 *  * E(1* 1_{flights.origin='GUC' Λ flights.air_time>=-35.00 Λ flights.air_time<420.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374ae9d0>]2025-10-10 09:45:24,315 [DEBUG]  		predicted cardinality: 397.9928884101129
+2025-10-10 09:45:24,315 [DEBUG]  		computed prototypical cardinality in 0.08616278699992108 secs.
+2025-10-10 09:45:24,315 [INFO ]  		total_time:                     0.0864174689995707 secs
+2025-10-10 09:45:24,315 [INFO ]  		predicted:                      397.9928884101129
+2025-10-10 09:45:24,315 [INFO ]  		true:                           398
+2025-10-10 09:45:24,315 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,315 [INFO ]  Evaluating AQP query 73: SELECT COUNT(*) FROM flights WHERE dest = 'DTW' and distance >= 1256.00 and distance < 2615.00;
+2025-10-10 09:45:24,351 [DEBUG]  		predicted cardinality: 10091.000000000004
+2025-10-10 09:45:24,352 [DEBUG]  		computed prototypical cardinality in 0.034960470000442 secs.
+2025-10-10 09:45:24,352 [INFO ]  		total_time:                     0.03513803799978632 secs
+2025-10-10 09:45:24,352 [INFO ]  		predicted:                      10091.000000000004
+2025-10-10 09:45:24,352 [INFO ]  		true:                           10091
+2025-10-10 09:45:24,352 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,352 [INFO ]  Evaluating AQP query 74: SELECT COUNT(*) FROM flights WHERE air_time >= 134.00 and air_time <= 245.00;
+2025-10-10 09:45:24,356 [DEBUG]  		predicted cardinality: 995142.0
+2025-10-10 09:45:24,356 [DEBUG]  		computed prototypical cardinality in 0.0029542539996327832 secs.
+2025-10-10 09:45:24,356 [INFO ]  		total_time:                     0.0031046929998410633 secs
+2025-10-10 09:45:24,356 [INFO ]  		predicted:                      995142.0
+2025-10-10 09:45:24,356 [INFO ]  		true:                           995142
+2025-10-10 09:45:24,356 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,356 [INFO ]  Evaluating AQP query 75: SELECT COUNT(*) FROM flights WHERE air_time >= 241.00 and air_time < 267.00;
+2025-10-10 09:45:24,360 [DEBUG]  		predicted cardinality: 85140.00000000012
+2025-10-10 09:45:24,360 [DEBUG]  		computed prototypical cardinality in 0.0025839360005193157 secs.
+2025-10-10 09:45:24,360 [INFO ]  		total_time:                     0.002724541000134195 secs
+2025-10-10 09:45:24,360 [INFO ]  		predicted:                      85140.00000000012
+2025-10-10 09:45:24,360 [INFO ]  		true:                           85140
+2025-10-10 09:45:24,360 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,360 [INFO ]  Evaluating AQP query 76: SELECT COUNT(*) FROM flights WHERE origin = 'EYW' and arr_delay > -88.00 and arr_delay <= 115.00;
+2025-10-10 09:45:24,613 [DEBUG]  		predicted cardinality: 1032.553950232368
+2025-10-10 09:45:24,613 [DEBUG]  		computed prototypical cardinality in 0.25188280700058385 secs.
+2025-10-10 09:45:24,613 [INFO ]  		total_time:                     0.2521039240000391 secs
+2025-10-10 09:45:24,613 [INFO ]  		predicted:                      1032.553950232368
+2025-10-10 09:45:24,613 [INFO ]  		true:                           1026
+2025-10-10 09:45:24,613 [INFO ]  		relative_error:                 0.64%
+2025-10-10 09:45:24,613 [INFO ]  Evaluating AQP query 77: SELECT COUNT(*) FROM flights WHERE year_date = 2011 and dep_delay >= -35.00 and dep_delay <= 567.00;
+2025-10-10 09:45:24,864 [DEBUG]  		predicted cardinality: 225911.17025083225
+2025-10-10 09:45:24,865 [DEBUG]  		computed prototypical cardinality in 0.249742748999779 secs.
+2025-10-10 09:45:24,865 [INFO ]  		total_time:                     0.24997152000105416 secs
+2025-10-10 09:45:24,865 [INFO ]  		predicted:                      225911.17025083225
+2025-10-10 09:45:24,865 [INFO ]  		true:                           225912
+2025-10-10 09:45:24,865 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,865 [INFO ]  Evaluating AQP query 78: SELECT COUNT(*) FROM flights WHERE dest = 'ECP' and dep_delay >= 184.00 and dep_delay < 676.00;
+2025-10-10 09:45:24,893 [DEBUG]  		predicted cardinality: 7.9999999999999964
+2025-10-10 09:45:24,893 [DEBUG]  		computed prototypical cardinality in 0.02718143499987491 secs.
+2025-10-10 09:45:24,894 [INFO ]  		total_time:                     0.027375743000447983 secs
+2025-10-10 09:45:24,894 [INFO ]  		predicted:                      7.9999999999999964
+2025-10-10 09:45:24,894 [INFO ]  		true:                           8
+2025-10-10 09:45:24,894 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,894 [INFO ]  Evaluating AQP query 79: SELECT COUNT(*) FROM flights WHERE distance > 148.00 and distance < 282.00;
+2025-10-10 09:45:24,897 [DEBUG]  		predicted cardinality: 726262.0
+2025-10-10 09:45:24,898 [DEBUG]  		computed prototypical cardinality in 0.0026588040000206092 secs.
+2025-10-10 09:45:24,898 [INFO ]  		total_time:                     0.002815944999383646 secs
+2025-10-10 09:45:24,898 [INFO ]  		predicted:                      726262.0
+2025-10-10 09:45:24,898 [INFO ]  		true:                           726262
+2025-10-10 09:45:24,898 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,898 [INFO ]  Evaluating AQP query 80: SELECT COUNT(*) FROM flights WHERE air_time > 35.00 and air_time < 600.00;
+2025-10-10 09:45:24,902 [DEBUG]  		predicted cardinality: 4668504.000000002
+2025-10-10 09:45:24,902 [DEBUG]  		computed prototypical cardinality in 0.0028924529997311765 secs.
+2025-10-10 09:45:24,902 [INFO ]  		total_time:                     0.0030346519997692667 secs
+2025-10-10 09:45:24,902 [INFO ]  		predicted:                      4668504.000000002
+2025-10-10 09:45:24,902 [INFO ]  		true:                           4668504
+2025-10-10 09:45:24,902 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,902 [INFO ]  Evaluating AQP query 81: SELECT COUNT(*) FROM flights WHERE distance >= 1986.00 and distance <= 2089.00;
+2025-10-10 09:45:24,906 [DEBUG]  		predicted cardinality: 24865.00000000002
+2025-10-10 09:45:24,906 [DEBUG]  		computed prototypical cardinality in 0.0026123910010937834 secs.
+2025-10-10 09:45:24,906 [INFO ]  		total_time:                     0.0027509370011102874 secs
+2025-10-10 09:45:24,906 [INFO ]  		predicted:                      24865.00000000002
+2025-10-10 09:45:24,906 [INFO ]  		true:                           24865
+2025-10-10 09:45:24,906 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,906 [INFO ]  Evaluating AQP query 82: SELECT COUNT(*) FROM flights WHERE distance > 189.00 and distance <= 413.00;
+2025-10-10 09:45:24,909 [DEBUG]  		predicted cardinality: 1389077.0000000002
+2025-10-10 09:45:24,909 [DEBUG]  		computed prototypical cardinality in 0.002438329000142403 secs.
+2025-10-10 09:45:24,909 [INFO ]  		total_time:                     0.0025909619998856215 secs
+2025-10-10 09:45:24,910 [INFO ]  		predicted:                      1389077.0000000002
+2025-10-10 09:45:24,910 [INFO ]  		true:                           1389077
+2025-10-10 09:45:24,910 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,910 [INFO ]  Evaluating AQP query 83: SELECT COUNT(*) FROM flights WHERE dep_delay > 181.00 and dep_delay <= 649.00;
+2025-10-10 09:45:24,917 [DEBUG]  		predicted cardinality: 27439.00000000026
+2025-10-10 09:45:24,917 [DEBUG]  		computed prototypical cardinality in 0.006292160998782492 secs.
+2025-10-10 09:45:24,917 [INFO ]  		total_time:                     0.0064314199989894405 secs
+2025-10-10 09:45:24,917 [INFO ]  		predicted:                      27439.00000000026
+2025-10-10 09:45:24,917 [INFO ]  		true:                           27439
+2025-10-10 09:45:24,917 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:24,917 [INFO ]  Evaluating AQP query 84: SELECT COUNT(*) FROM flights WHERE origin = 'LGB' and air_time > -394.00 and air_time <= 415.00;
+2025-10-10 09:45:25,004 [DEBUG]  		predicted cardinality: 7434.9187783119505
+2025-10-10 09:45:25,005 [DEBUG]  		computed prototypical cardinality in 0.08588134999990871 secs.
+2025-10-10 09:45:25,005 [INFO ]  		total_time:                     0.08608099599950947 secs
+2025-10-10 09:45:25,005 [INFO ]  		predicted:                      7434.9187783119505
+2025-10-10 09:45:25,005 [INFO ]  		true:                           7435
+2025-10-10 09:45:25,005 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,005 [INFO ]  Evaluating AQP query 85: SELECT COUNT(*) FROM flights WHERE dest = 'ILG' and dep_delay > 440.00 and dep_delay <= 872.00;
+2025-10-10 09:45:25,029 [DEBUG]  		predicted cardinality: 1.0
+2025-10-10 09:45:25,029 [DEBUG]  		computed prototypical cardinality in 0.022658219999357243 secs.
+2025-10-10 09:45:25,029 [INFO ]  		total_time:                     0.022817555000074208 secs
+2025-10-10 09:45:25,029 [INFO ]  		predicted:                      1.0
+2025-10-10 09:45:25,029 [INFO ]  		true:                           1
+2025-10-10 09:45:25,029 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,029 [INFO ]  Evaluating AQP query 86: SELECT COUNT(*) FROM flights WHERE dest = 'HPN' and air_time > 160.00 and air_time <= 228.00;
+2025-10-10 09:45:25,071 [DEBUG]  		predicted cardinality: 55.71083053594477
+2025-10-10 09:45:25,071 [DEBUG]  		computed prototypical cardinality in 0.04028268799993384 secs.
+2025-10-10 09:45:25,071 [INFO ]  		total_time:                     0.040444828000545385 secs
+2025-10-10 09:45:25,071 [INFO ]  		predicted:                      55.71083053594477
+2025-10-10 09:45:25,071 [INFO ]  		true:                           64
+2025-10-10 09:45:25,071 [INFO ]  		relative_error:                 12.95%
+2025-10-10 09:45:25,071 [INFO ]  Evaluating AQP query 87: SELECT COUNT(*) FROM flights WHERE origin = 'PIH' and air_time >= -522.00 and air_time < 572.00;
+2025-10-10 09:45:25,161 [DEBUG]  		predicted cardinality: 768.993046526906
+2025-10-10 09:45:25,161 [DEBUG]  		computed prototypical cardinality in 0.0890843910001422 secs.
+2025-10-10 09:45:25,162 [INFO ]  		total_time:                     0.08927782199862122 secs
+2025-10-10 09:45:25,162 [INFO ]  		predicted:                      768.993046526906
+2025-10-10 09:45:25,162 [INFO ]  		true:                           769
+2025-10-10 09:45:25,162 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,162 [INFO ]  Evaluating AQP query 88: SELECT COUNT(*) FROM flights WHERE year_date = 2007 and distance > 103.00 and distance < 332.00;
+2025-10-10 09:45:25,175 [DEBUG]  		predicted cardinality: 65704.77403008667
+2025-10-10 09:45:25,175 [DEBUG]  		computed prototypical cardinality in 0.011581644999751006 secs.
+2025-10-10 09:45:25,175 [INFO ]  		total_time:                     0.011751860000003944 secs
+2025-10-10 09:45:25,175 [INFO ]  		predicted:                      65704.77403008667
+2025-10-10 09:45:25,175 [INFO ]  		true:                           67222
+2025-10-10 09:45:25,175 [INFO ]  		relative_error:                 2.26%
+2025-10-10 09:45:25,175 [INFO ]  Evaluating AQP query 89: SELECT COUNT(*) FROM flights WHERE dest = 'ROA' and dep_delay >= 331.00 and dep_delay < 923.00;
+2025-10-10 09:45:25,200 [DEBUG]  		predicted cardinality: 1.0086122713100762
+2025-10-10 09:45:25,200 [DEBUG]  		computed prototypical cardinality in 0.024021163999350392 secs.
+2025-10-10 09:45:25,200 [INFO ]  		total_time:                     0.024174963999030297 secs
+2025-10-10 09:45:25,200 [INFO ]  		predicted:                      1.0086122713100762
+2025-10-10 09:45:25,200 [INFO ]  		true:                           1
+2025-10-10 09:45:25,200 [INFO ]  		relative_error:                 0.86%
+2025-10-10 09:45:25,200 [INFO ]  Evaluating AQP query 90: SELECT COUNT(*) FROM flights WHERE air_time > 251.00 and air_time <= 434.00;
+2025-10-10 09:45:25,204 [DEBUG]  		predicted cardinality: 241441.00000000003
+2025-10-10 09:45:25,204 [DEBUG]  		computed prototypical cardinality in 0.0027990269991278183 secs.
+2025-10-10 09:45:25,204 [INFO ]  		total_time:                     0.002958863000458223 secs
+2025-10-10 09:45:25,204 [INFO ]  		predicted:                      241441.00000000003
+2025-10-10 09:45:25,205 [INFO ]  		true:                           241441
+2025-10-10 09:45:25,205 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,205 [INFO ]  Evaluating AQP query 91: SELECT COUNT(*) FROM flights WHERE air_time >= 360.0 and air_time < 405.0;
+2025-10-10 09:45:25,208 [DEBUG]  		predicted cardinality: 8196.000000000004
+2025-10-10 09:45:25,208 [DEBUG]  		computed prototypical cardinality in 0.00252507899858756 secs.
+2025-10-10 09:45:25,208 [INFO ]  		total_time:                     0.0026667870006349403 secs
+2025-10-10 09:45:25,208 [INFO ]  		predicted:                      8196.000000000004
+2025-10-10 09:45:25,208 [INFO ]  		true:                           8196
+2025-10-10 09:45:25,208 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,208 [INFO ]  Evaluating AQP query 92: SELECT COUNT(*) FROM flights WHERE origin = 'SLE' and taxi_in >= 11.00 and taxi_in < 88.00;
+2025-10-10 09:45:25,257 [DEBUG]  		predicted cardinality: 7.000000000000009
+2025-10-10 09:45:25,257 [DEBUG]  		computed prototypical cardinality in 0.04765982699973392 secs.
+2025-10-10 09:45:25,257 [INFO ]  		total_time:                     0.04780460100118944 secs
+2025-10-10 09:45:25,258 [INFO ]  		predicted:                      7.000000000000009
+2025-10-10 09:45:25,258 [INFO ]  		true:                           7
+2025-10-10 09:45:25,258 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,258 [INFO ]  Evaluating AQP query 93: SELECT COUNT(*) FROM flights WHERE origin = 'HSV' and year_date = 2000 and dep_delay >= -13.00 and dep_delay <= 955.00;
+2025-10-10 09:45:25,514 [DEBUG]  		predicted cardinality: 215.97622213071352
+2025-10-10 09:45:25,514 [DEBUG]  		computed prototypical cardinality in 0.2552266309994593 secs.
+2025-10-10 09:45:25,514 [INFO ]  		total_time:                     0.2554444279994641 secs
+2025-10-10 09:45:25,515 [INFO ]  		predicted:                      215.97622213071352
+2025-10-10 09:45:25,515 [INFO ]  		true:                           216
+2025-10-10 09:45:25,515 [INFO ]  		relative_error:                 0.01%
+2025-10-10 09:45:25,515 [INFO ]  Evaluating AQP query 94: SELECT COUNT(*) FROM flights WHERE dest = 'FAT' and arr_delay >= 329.00 and arr_delay < 882.00;
+2025-10-10 09:45:25,540 [DEBUG]  		predicted cardinality: 1.086510971233598
+2025-10-10 09:45:25,540 [DEBUG]  		computed prototypical cardinality in 0.023737745999824256 secs.
+2025-10-10 09:45:25,540 [INFO ]  		total_time:                     0.023924467001052108 secs
+2025-10-10 09:45:25,540 [INFO ]  		predicted:                      1.086510971233598
+2025-10-10 09:45:25,540 [INFO ]  		true:                           1
+2025-10-10 09:45:25,540 [INFO ]  		relative_error:                 8.65%
+2025-10-10 09:45:25,540 [INFO ]  Evaluating AQP query 95: SELECT COUNT(*) FROM flights WHERE taxi_out >= 0.0 and taxi_out < 10.0;
+2025-10-10 09:45:25,549 [DEBUG]  		predicted cardinality: 1070576.0000000007
+2025-10-10 09:45:25,549 [DEBUG]  		computed prototypical cardinality in 0.007469660000424483 secs.
+2025-10-10 09:45:25,549 [INFO ]  		total_time:                     0.007654504001038731 secs
+2025-10-10 09:45:25,549 [INFO ]  		predicted:                      1070576.0000000007
+2025-10-10 09:45:25,549 [INFO ]  		true:                           1070576
+2025-10-10 09:45:25,549 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,549 [INFO ]  Evaluating AQP query 96: SELECT COUNT(*) FROM flights WHERE taxi_out > 147.00 and taxi_out < 179.00;
+2025-10-10 09:45:25,557 [DEBUG]  		predicted cardinality: 903.9999999999894
+2025-10-10 09:45:25,557 [DEBUG]  		computed prototypical cardinality in 0.006949747999897227 secs.
+2025-10-10 09:45:25,557 [INFO ]  		total_time:                     0.007090118000633083 secs
+2025-10-10 09:45:25,557 [INFO ]  		predicted:                      903.9999999999894
+2025-10-10 09:45:25,557 [INFO ]  		true:                           904
+2025-10-10 09:45:25,557 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,557 [INFO ]  Evaluating AQP query 97: SELECT COUNT(*) FROM flights WHERE origin = 'MCI' and dep_delay > 129.00 and dep_delay < 396.00;
+ [5000000.0, 7.959857768202259e-05]
+[5000000.0, 0.002018200000000001] 10091.000000000004 5000000.0 *  * E(1* 1_{flights.dest='DTW' Λ flights.distance>=1256.00 Λ flights.distance<2615.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374ed110>] [5000000.0, 0.002018200000000001]
+[5000000.0, 0.1990284] 995142.0 5000000.0 *  * E(1* 1_{flights.air_time>=134.00 Λ flights.air_time<=245.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a5490>] [5000000.0, 0.1990284]
+[5000000.0, 0.017028000000000022] 85140.00000000012 5000000.0 *  * E(1* 1_{flights.air_time>=241.00 Λ flights.air_time<267.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3751cc90>] [5000000.0, 0.017028000000000022]
+[5000000.0, 0.00020651079004647358] 1032.553950232368 5000000.0 *  * E(1* 1_{flights.origin='EYW' Λ flights.arr_delay>-88.00 Λ flights.arr_delay<=115.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374ed110>] [5000000.0, 0.00020651079004647358]
+[5000000.0, 0.04518223405016645] 225911.17025083225 5000000.0 *  * E(1* 1_{flights.year_date=2011 Λ flights.dep_delay>=-35.00 Λ flights.dep_delay<=567.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3755df10>] [5000000.0, 0.04518223405016645]
+[5000000.0, 1.5999999999999993e-06] 7.9999999999999964 5000000.0 *  * E(1* 1_{flights.dest='ECP' Λ flights.dep_delay>=184.00 Λ flights.dep_delay<676.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3755d4d0>] [5000000.0, 1.5999999999999993e-06]
+[5000000.0, 0.1452524] 726262.0 5000000.0 *  * E(1* 1_{flights.distance>148.00 Λ flights.distance<282.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374edbd0>] [5000000.0, 0.1452524]
+[5000000.0, 0.9337008000000003] 4668504.000000002 5000000.0 *  * E(1* 1_{flights.air_time>35.00 Λ flights.air_time<600.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e375116d0>] [5000000.0, 0.9337008000000003]
+[5000000.0, 0.0049730000000000035] 24865.00000000002 5000000.0 *  * E(1* 1_{flights.distance>=1986.00 Λ flights.distance<=2089.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3751ac50>] [5000000.0, 0.0049730000000000035]
+[5000000.0, 0.27781540000000005] 1389077.0000000002 5000000.0 *  * E(1* 1_{flights.distance>189.00 Λ flights.distance<=413.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374edbd0>] [5000000.0, 0.27781540000000005]
+[5000000.0, 0.005487800000000051] 27439.00000000026 5000000.0 *  * E(1* 1_{flights.dep_delay>181.00 Λ flights.dep_delay<=649.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37511bd0>] [5000000.0, 0.005487800000000051]
+[5000000.0, 0.0014869837556623902] 7434.9187783119505 5000000.0 *  * E(1* 1_{flights.origin='LGB' Λ flights.air_time>-394.00 Λ flights.air_time<=415.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3751a2d0>] [5000000.0, 0.0014869837556623902]
+[5000000.0, 2e-07] 1.0 5000000.0 *  * E(1* 1_{flights.dest='ILG' Λ flights.dep_delay>440.00 Λ flights.dep_delay<=872.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3755de50>] [5000000.0, 2e-07]
+[5000000.0, 1.1142166107188955e-05] 55.71083053594477 5000000.0 *  * E(1* 1_{flights.dest='HPN' Λ flights.air_time>160.00 Λ flights.air_time<=228.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374aeb50>] [5000000.0, 1.1142166107188955e-05]
+[5000000.0, 0.0001537986093053812] 768.993046526906 5000000.0 *  * E(1* 1_{flights.origin='PIH' Λ flights.air_time>=-522.00 Λ flights.air_time<572.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b4150>] [5000000.0, 0.0001537986093053812]
+[5000000.0, 0.013140954806017334] 65704.77403008667 5000000.0 *  * E(1* 1_{flights.year_date=2007 Λ flights.distance>103.00 Λ flights.distance<332.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b4650>] [5000000.0, 0.013140954806017334]
+[5000000.0, 2.0172245426201523e-07] 1.0086122713100762 5000000.0 *  * E(1* 1_{flights.dest='ROA' Λ flights.dep_delay>=331.00 Λ flights.dep_delay<923.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b1410>] [5000000.0, 2.0172245426201523e-07]
+[5000000.0, 0.0482882] 241441.00000000003 5000000.0 *  * E(1* 1_{flights.air_time>251.00 Λ flights.air_time<=434.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b4150>] [5000000.0, 0.0482882]
+[5000000.0, 0.0016392000000000008] 8196.000000000004 5000000.0 *  * E(1* 1_{flights.air_time>=360.0 Λ flights.air_time<405.0 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b4250>] [5000000.0, 0.0016392000000000008]
+[5000000.0, 1.4000000000000018e-06] 7.000000000000009 5000000.0 *  * E(1* 1_{flights.origin='SLE' Λ flights.taxi_in>=11.00 Λ flights.taxi_in<88.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37515810>] [5000000.0, 1.4000000000000018e-06]
+[5000000.0, 4.3195244426142706e-05] 215.97622213071352 5000000.0 *  * E(1* 1_{flights.origin='HSV' Λ flights.year_date=2000 Λ flights.dep_delay>=-13.00 Λ flights.dep_delay<=955.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b4150>] [5000000.0, 4.3195244426142706e-05]
+[5000000.0, 2.173021942467196e-07] 1.086510971233598 5000000.0 *  * E(1* 1_{flights.dest='FAT' Λ flights.arr_delay>=329.00 Λ flights.arr_delay<882.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a1dd0>] [5000000.0, 2.173021942467196e-07]
+[5000000.0, 0.21411520000000012] 1070576.0000000007 5000000.0 *  * E(1* 1_{flights.taxi_out>=0.0 Λ flights.taxi_out<10.0 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374b4250>] [5000000.0, 0.21411520000000012]
+[5000000.0, 0.0001807999999999979] 903.9999999999894 5000000.0 *  * E(1* 1_{flights.taxi_out>147.00 Λ flights.taxi_out<179.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374a1410>] [5000000.0, 0.0001807999999999979]
+[5000000.0, 9.540000000000003e-05] 477.00000000000017 5000000.0 *  * E(1* 1_{flights.origin='MCI' Λ flights.dep_delay>129.00 Λ flights.dep_delay<396.00 Λ flights.flights_nn IS NOT NULL})2025-10-10 09:45:25,587 [DEBUG]  		predicted cardinality: 477.00000000000017
+2025-10-10 09:45:25,587 [DEBUG]  		computed prototypical cardinality in 0.028085046000342118 secs.
+2025-10-10 09:45:25,587 [INFO ]  		total_time:                     0.028231146001417073 secs
+2025-10-10 09:45:25,587 [INFO ]  		predicted:                      477.00000000000017
+2025-10-10 09:45:25,587 [INFO ]  		true:                           477
+2025-10-10 09:45:25,587 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,587 [INFO ]  Evaluating AQP query 98: SELECT COUNT(*) FROM flights WHERE year_date = 2013 and dep_delay >= -36.00 and dep_delay < 161.00;
+2025-10-10 09:45:25,834 [DEBUG]  		predicted cardinality: 234435.2712639424
+2025-10-10 09:45:25,834 [DEBUG]  		computed prototypical cardinality in 0.24574854800084722 secs.
+2025-10-10 09:45:25,834 [INFO ]  		total_time:                     0.24598181399960595 secs
+2025-10-10 09:45:25,834 [INFO ]  		predicted:                      234435.2712639424
+2025-10-10 09:45:25,834 [INFO ]  		true:                           234384
+2025-10-10 09:45:25,834 [INFO ]  		relative_error:                 0.02%
+2025-10-10 09:45:25,834 [INFO ]  Evaluating AQP query 99: SELECT COUNT(*) FROM flights WHERE year_date = 2001 and air_time >= 213.00 and air_time < 253.00;
+2025-10-10 09:45:25,861 [DEBUG]  		predicted cardinality: 7940.517785328725
+2025-10-10 09:45:25,861 [DEBUG]  		computed prototypical cardinality in 0.02504361899991636 secs.
+2025-10-10 09:45:25,861 [INFO ]  		total_time:                     0.025247604000469437 secs
+2025-10-10 09:45:25,861 [INFO ]  		predicted:                      7940.517785328725
+2025-10-10 09:45:25,861 [INFO ]  		true:                           7942
+2025-10-10 09:45:25,861 [INFO ]  		relative_error:                 0.02%
+2025-10-10 09:45:25,861 [INFO ]  Evaluating AQP query 100: SELECT AVG(dep_delay) FROM flights WHERE taxi_out >= 135.00 and taxi_out <= 195.00;
+2025-10-10 09:45:25,924 [DEBUG]  		computed expectation in 0.0621632940001291 secs.
+2025-10-10 09:45:25,924 [DEBUG]  		average expectation: 34.02028830752906 for [('flights', 'dep_delay')]
+2025-10-10 09:45:25,924 [INFO ]  		total_time:                     0.062409763000687235 secs
+2025-10-10 09:45:25,925 [INFO ]  		predicted:                      34.02028830752906
+2025-10-10 09:45:25,925 [INFO ]  		true:                           34.0202883075280299
+2025-10-10 09:45:25,925 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:25,925 [INFO ]  Evaluating AQP query 101: SELECT AVG(taxi_in) FROM flights WHERE dep_delay > 498.00 and dep_delay <= 780.00;
+2025-10-10 09:45:25,957 [DEBUG]  		computed expectation in 0.030789614998866455 secs.
+2025-10-10 09:45:25,957 [DEBUG]  		average expectation: 8.05927460614692 for [('flights', 'taxi_in')]
+2025-10-10 09:45:25,957 [INFO ]  		total_time:                     0.03104781699948944 secs
+2025-10-10 09:45:25,957 [INFO ]  		predicted:                      8.05927460614692
+2025-10-10 09:45:25,957 [INFO ]  		true:                           8.1301684532924962
+2025-10-10 09:45:25,957 [INFO ]  		relative_error:                 0.87%
+2025-10-10 09:45:25,957 [INFO ]  Evaluating AQP query 102: SELECT AVG(arr_delay) FROM flights WHERE dest = 'SJC' and taxi_out >= 113.00 and taxi_out < 325.00;
+2025-10-10 09:45:26,015 [DEBUG]  		computed expectation in 0.056182759000876104 secs.
+2025-10-10 09:45:26,015 [DEBUG]  		average expectation: 166.13636363636363 for [('flights', 'arr_delay')]
+2025-10-10 09:45:26,015 [INFO ]  		total_time:                     0.056385841000519576 secs
+2025-10-10 09:45:26,015 [INFO ]  		predicted:                      166.13636363636363
+2025-10-10 09:45:26,015 [INFO ]  		true:                           166.1363636363636364
+2025-10-10 09:45:26,015 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,015 [INFO ]  Evaluating AQP query 103: SELECT AVG(arr_delay) FROM flights WHERE taxi_in >= 27.00 and taxi_in <= 548.00;
+2025-10-10 09:45:26,117 [DEBUG]  		computed expectation in 0.10092972100028419 secs.
+2025-10-10 09:45:26,117 [DEBUG]  		average expectation: 32.09172203035003 for [('flights', 'arr_delay')]
+2025-10-10 09:45:26,117 [INFO ]  		total_time:                     0.10114846500073327 secs
+2025-10-10 09:45:26,117 [INFO ]  		predicted:                      32.09172203035003
+2025-10-10 09:45:26,117 [INFO ]  		true:                           35.9780977958881274
+2025-10-10 09:45:26,117 [INFO ]  		relative_error:                 10.80%
+2025-10-10 09:45:26,117 [INFO ]  Evaluating AQP query 104: SELECT AVG(arr_delay) FROM flights WHERE air_time > 453.00 and air_time <= 551.00;
+2025-10-10 09:45:26,140 [DEBUG]  		computed expectation in 0.0212031589999242 secs.
+2025-10-10 09:45:26,140 [DEBUG]  		average expectation: 9.082116610103828 for [('flights', 'arr_delay')]
+2025-10-10 09:45:26,140 [INFO ]  		total_time:                     0.021402856000349857 secs
+2025-10-10 09:45:26,140 [INFO ]  		predicted:                      9.082116610103828
+2025-10-10 09:45:26,140 [INFO ]  		true:                           9.1101003764115433
+2025-10-10 09:45:26,140 [INFO ]  		relative_error:                 0.31%
+2025-10-10 09:45:26,140 [INFO ]  Evaluating AQP query 105: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2001 and arr_delay > 346.00 and arr_delay < 833.00;
+2025-10-10 09:45:26,211 [DEBUG]  		computed expectation in 0.06991287499840837 secs.
+2025-10-10 09:45:26,211 [DEBUG]  		average expectation: 8.516969069108594 for [('flights', 'taxi_in')]
+2025-10-10 09:45:26,211 [INFO ]  		total_time:                     0.07011115099885501 secs
+2025-10-10 09:45:26,211 [INFO ]  		predicted:                      8.516969069108594
+2025-10-10 09:45:26,211 [INFO ]  		true:                           8.3731343283582090
+2025-10-10 09:45:26,211 [INFO ]  		relative_error:                 1.72%
+2025-10-10 09:45:26,211 [INFO ]  Evaluating AQP query 106: SELECT AVG(dep_delay) FROM flights WHERE arr_delay >= 614.00 and arr_delay < 793.00;
+2025-10-10 09:45:26,263 [DEBUG]  		computed expectation in 0.05019617800098786 secs.
+2025-10-10 09:45:26,263 [DEBUG]  		average expectation: 693.1208791208722 for [('flights', 'dep_delay')]
+2025-10-10 09:45:26,263 [INFO ]  		total_time:                     0.05039019399919198 secs
+2025-10-10 09:45:26,263 [INFO ]  		predicted:                      693.1208791208722
+2025-10-10 09:45:26,263 [INFO ]  		true:                           693.1208791208791209
+2025-10-10 09:45:26,263 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,263 [INFO ]  Evaluating AQP query 107: SELECT AVG(taxi_out) FROM flights WHERE dest = 'ECP' and dep_delay >= 184.00 and dep_delay < 676.00;
+2025-10-10 09:45:26,321 [DEBUG]  		computed expectation in 0.056251590000101714 secs.
+2025-10-10 09:45:26,321 [DEBUG]  		average expectation: 13.25 for [('flights', 'taxi_out')]
+2025-10-10 09:45:26,321 [INFO ]  		total_time:                     0.05652306899901305 secs
+2025-10-10 09:45:26,321 [INFO ]  		predicted:                      13.25
+2025-10-10 09:45:26,321 [INFO ]  		true:                           13.2500000000000000
+2025-10-10 09:45:26,321 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,321 [INFO ]  Evaluating AQP query 108: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2008 and arr_delay > 418.00 and arr_delay < 441.00;
+2025-10-10 09:45:26,395 [DEBUG]  		computed expectation in 0.07284825900023861 secs.
+2025-10-10 09:45:26,396 [DEBUG]  		average expectation: 10.152242356047473 for [('flights', 'taxi_in')]
+2025-10-10 09:45:26,396 [INFO ]  		total_time:                     0.07312233499942522 secs
+2025-10-10 09:45:26,396 [INFO ]  		predicted:                      10.152242356047473
+2025-10-10 09:45:26,396 [INFO ]  		true:                           10.0952380952380952
+2025-10-10 09:45:26,396 [INFO ]  		relative_error:                 0.56%
+2025-10-10 09:45:26,396 [INFO ]  Evaluating AQP query 109: SELECT AVG(taxi_in) FROM flights WHERE distance >= 4650.0 and distance < 4836.0;
+2025-10-10 09:45:26,408 [DEBUG]  		computed expectation in 0.011009953999746358 secs.
+2025-10-10 09:45:26,408 [DEBUG]  		average expectation: 7.833333333333286 for [('flights', 'taxi_in')]
+2025-10-10 09:45:26,408 [INFO ]  		total_time:                     0.011288007999610272 secs
+2025-10-10 09:45:26,408 [INFO ]  		predicted:                      7.833333333333286
+2025-10-10 09:45:26,408 [INFO ]  		true:                           7.8333333333333333
+2025-10-10 09:45:26,408 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,408 [INFO ]  Evaluating AQP query 110: SELECT AVG(taxi_in) FROM flights WHERE distance >= 1986.00 and distance <= 2089.00;
+2025-10-10 09:45:26,423 [DEBUG]  		computed expectation in 0.013775121999060502 secs.
+2025-10-10 09:45:26,424 [DEBUG]  		average expectation: 7.194450030162881 for [('flights', 'taxi_in')]
+2025-10-10 09:45:26,424 [INFO ]  		total_time:                     0.014061211000807816 secs
+2025-10-10 09:45:26,424 [INFO ]  		predicted:                      7.194450030162881
+2025-10-10 09:45:26,424 [INFO ]  		true:                           7.1944500301628795
+2025-10-10 09:45:26,424 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,424 [INFO ]  Evaluating AQP query 111: SELECT AVG(dep_delay) FROM flights WHERE taxi_out >= 120.00 and taxi_out <= 216.00;
+2025-10-10 09:45:26,499 [DEBUG]  		computed expectation in 0.073857933999534 secs.
+2025-10-10 09:45:26,499 [DEBUG]  		average expectation: 33.93957446808609 for [('flights', 'dep_delay')]
+2025-10-10 09:45:26,499 [INFO ]  		total_time:                     0.07414878000054159 secs
+2025-10-10 09:45:26,499 [INFO ]  		predicted:                      33.93957446808609
+2025-10-10 09:45:26,499 [INFO ]  		true:                           33.9395744680851064
+2025-10-10 09:45:26,500 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,500 [INFO ]  Evaluating AQP query 112: SELECT AVG(air_time) FROM flights WHERE distance >= 2745.0 and distance < 2928.0;
+2025-10-10 09:45:26,510 [DEBUG]  		computed expectation in 0.008794249000857235 secs.
+2025-10-10 09:45:26,510 [DEBUG]  		average expectation: 341.9986338797815 for [('flights', 'air_time')]
+2025-10-10 09:45:26,510 [INFO ]  		total_time:                     0.009032336998643586 secs
+2025-10-10 09:45:26,510 [INFO ]  		predicted:                      341.9986338797815
+2025-10-10 09:45:26,510 [INFO ]  		true:                           341.9986338797814208
+2025-10-10 09:45:26,510 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,510 [INFO ]  Evaluating AQP query 113: SELECT AVG(taxi_in) FROM flights WHERE dep_delay >= 359.00 and dep_delay < 854.00;
+2025-10-10 09:45:26,546 [DEBUG]  		computed expectation in 0.035221758000261616 secs.
+2025-10-10 09:45:26,547 [DEBUG]  		average expectation: 7.977777224326472 for [('flights', 'taxi_in')]
+2025-10-10 09:45:26,547 [INFO ]  		total_time:                     0.03551893399890105 secs
+2025-10-10 09:45:26,547 [INFO ]  		predicted:                      7.977777224326472
+2025-10-10 09:45:26,547 [INFO ]  		true:                           8.1274725274725275
+2025-10-10 09:45:26,547 [INFO ]  		relative_error:                 1.84%
+2025-10-10 09:45:26,547 [INFO ]  Evaluating AQP query 114: SELECT AVG(air_time) FROM flights WHERE distance > 918.00 and distance <= 972.00;
+2025-10-10 09:45:26,577 [DEBUG]  		computed expectation in 0.02841005799928098 secs.
+2025-10-10 09:45:26,577 [DEBUG]  		average expectation: 129.3529005024229 for [('flights', 'air_time')]
+2025-10-10 09:45:26,577 [INFO ]  		total_time:                     0.028687220999927376 secs
+2025-10-10 09:45:26,577 [INFO ]  		predicted:                      129.3529005024229
+2025-10-10 09:45:26,577 [INFO ]  		true:                           129.3529005024228940
+2025-10-10 09:45:26,577 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,577 [INFO ]  Evaluating AQP query 115: SELECT AVG(arr_delay) FROM flights WHERE air_time >= 288.0 and air_time < 324.0;
+2025-10-10 09:45:26,632 [DEBUG]  		computed expectation in 0.0533086400009779 secs.
+2025-10-10 09:45:26,632 [DEBUG]  		average expectation: 5.892479754597139 for [('flights', 'arr_delay')]
+2025-10-10 09:45:26,632 [INFO ]  		total_time:                     0.05355200200028776 secs
+2025-10-10 09:45:26,632 [INFO ]  		predicted:                      5.892479754597139
+2025-10-10 09:45:26,632 [INFO ]  		true:                           5.9041465812320119
+2025-10-10 09:45:26,632 [INFO ]  		relative_error:                 0.20%
+2025-10-10 09:45:26,632 [INFO ]  Evaluating AQP query 116: SELECT AVG(arr_delay) FROM flights WHERE distance > 1535.00 and distance < 2253.00;
+2025-10-10 09:45:26,688 [DEBUG]  		computed expectation in 0.05474012300146569 secs.
+2025-10-10 09:45:26,688 [DEBUG]  		average expectation: 5.396942809106906 for [('flights', 'arr_delay')]
+2025-10-10 09:45:26,688 [INFO ]  		total_time:                     0.05498290099967562 secs
+2025-10-10 09:45:26,688 [INFO ]  		predicted:                      5.396942809106906
+2025-10-10 09:45:26,688 [INFO ]  		true:                           5.3969428091069089
+2025-10-10 09:45:26,688 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,688 [INFO ]  Evaluating AQP query 117: SELECT AVG(distance) FROM flights WHERE air_time >= 416.00 and air_time < 454.00;
+2025-10-10 09:45:26,702 [DEBUG]  		computed expectation in 0.013138154999978724 secs.
+2025-10-10 09:45:26,703 [DEBUG]  		average expectation: 3826.939560439531 for [('flights', 'distance')]
+2025-10-10 09:45:26,703 [INFO ]  		total_time:                     0.013344392000362859 secs
+2025-10-10 09:45:26,703 [INFO ]  		predicted:                      3826.939560439531
+2025-10-10 09:45:26,703 [INFO ]  		true:                           3826.9395604395604396
+2025-10-10 09:45:26,703 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,703 [INFO ]  Evaluating AQP query 118: SELECT AVG(dep_delay) FROM flights WHERE dest = 'MBS' and taxi_in >= 14.00 and taxi_in <= 548.00;
+2025-10-10 09:45:26,779 [DEBUG]  		computed expectation in 0.07534079499964719 secs.
+2025-10-10 09:45:26,780 [DEBUG]  		average expectation: 16.666666666666657 for [('flights', 'dep_delay')]
+2025-10-10 09:45:26,780 [INFO ]  		total_time:                     0.07555201200011652 secs
+2025-10-10 09:45:26,780 [INFO ]  		predicted:                      16.666666666666657
+2025-10-10 09:45:26,780 [INFO ]  		true:                           16.6666666666666667
+2025-10-10 09:45:26,780 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,780 [INFO ]  Evaluating AQP query 119: SELECT AVG(taxi_out) FROM flights WHERE dep_delay > 498.00 and dep_delay <= 706.00;
+2025-10-10 09:45:26,817 [DEBUG]  		computed expectation in 0.03581805700014229 secs.
+2025-10-10 09:45:26,817 [DEBUG]  		average expectation: 17.977653631284785 for [('flights', 'taxi_out')]
+2025-10-10 09:45:26,817 [INFO ]  		total_time:                     0.036014088000229094 secs
+2025-10-10 09:45:26,817 [INFO ]  		predicted:                      17.977653631284785
+2025-10-10 09:45:26,817 [INFO ]  		true:                           17.9776536312849162
+2025-10-10 09:45:26,817 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:26,817 [INFO ]  Evaluating AQP query 120: SELECT AVG(taxi_out) FROM flights WHERE year_date = 2015 and air_time > 314.00 and air_time <= 561.00;
+2025-10-10 09:45:26,935 [DEBUG]  		computed expectation in 0.11620494700036943 secs.
+2025-10-10 09:45:26,935 [DEBUG]  		average expectation: 20.783356313991824 for [('flights', 'taxi_out')]
+2025-10-10 09:45:26,935 [INFO ]  		total_time:                     0.11641329099984432 secs
+2025-10-10 09:45:26,935 [INFO ]  		predicted:                      20.783356313991824
+2025-10-10 09:45:26,935 [INFO ]  		true:                           20.7848043676069154
+2025-10-10 09:45:26,935 [INFO ]  		relative_error:                 0.01%
+2025-10-10 09:45:26,935 [INFO ]  Evaluating AQP query 121: SELECT AVG(air_time) FROM flights WHERE year_date = 2004 and distance >= 1506.00 and distance <= 2404.00;
+2025-10-10 09:45:27,011 [DEBUG]  		computed expectation in 0.0749233219994494 secs.
+2025-10-10 09:45:27,011 [DEBUG]  		average expectation: 234.02365201631173 for [('flights', 'air_time')]
+2025-10-10 09:45:27,011 [INFO ]  		total_time:                     0.07515440600036527 secs
+2025-10-10 09:45:27,011 [INFO ]  		predicted:                      234.02365201631173
+2025-10-10 09:45:27,011 [INFO ]  		true:                           234.0236520163117354
+2025-10-10 09:45:27,011 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:27,012 [INFO ]  Evaluating AQP query 122: SELECT AVG(dep_delay) FROM flights WHERE arr_delay > 334.00 and arr_delay <= 506.00;
+2025-10-10 09:45:27,066 [DEBUG]  		computed expectation in 0.053044955000586924 secs.
+2025-10-10 09:45:27,066 [DEBUG]  		average expectation: 379.501484658508 for [('flights', 'dep_delay')]
+2025-10-10 09:45:27,066 [INFO ]  		total_time:                     0.05325725500006229 secs
+2025-10-10 09:45:27,066 [INFO ]  		predicted:                      379.501484658508
+2025-10-10 09:45:27,066 [INFO ]  		true:                           379.5014846585285384
+2025-10-10 09:45:27,066 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:27,066 [INFO ]  Evaluating AQP query 123: SELECT AVG(dep_delay) FROM flights WHERE origin = 'DAL' and taxi_in > 32.00 and taxi_in < 968.00;
+2025-10-10 09:45:27,124 [DEBUG]  		computed expectation in 0.056745810999927926 secs.
+2025-10-10 09:45:27,124 [DEBUG]  		average expectation: 37.87935003064081 for [('flights', 'dep_delay')]
+2025-10-10 09:45:27,124 [INFO ]  		total_time:                     0.056957684999360936 secs
+2025-10-10 09:45:27,124 [INFO ]  		predicted:                      37.87935003064081
+2025-10-10 09:45:27,124 [INFO ]  		true:                           38.0000000000000000
+2025-10-10 09:45:27,124 [INFO ]  		relative_error:                 0.32%
+2025-10-10 09:45:27,124 [INFO ]  Evaluating AQP query 124: SELECT AVG(taxi_in) FROM flights WHERE dep_delay >= 625.0 and dep_delay < 800.0;
+2025-10-10 09:45:27,158 [DEBUG]  		computed expectation in 0.03237149400047201 secs.
+2025-10-10 09:45:27,158 [DEBUG]  		average expectation: 8.30338491909157 for [('flights', 'taxi_in')]
+2025-10-10 09:45:27,158 [INFO ]  		total_time:                     0.03258019999884709 secs
+2025-10-10 09:45:27,158 [INFO ]  		predicted:                      8.30338491909157
+2025-10-10 09:45:27,158 [INFO ]  		true:                           8.5111940298507463
+2025-10-10 09:45:27,158 [INFO ]  		relative_error:                 2.44%
+2025-10-10 09:45:27,158 [INFO ]  Evaluating AQP query 125: SELECT AVG(arr_delay) FROM flights WHERE distance >= 1164.00 and distance <= 2239.00;
+2025-10-10 09:45:27,249 [DEBUG]  		computed expectation in 0.08980910900027084 secs.
+2025-10-10 09:45:27,249 [DEBUG]  		average expectation: 5.603612004787004 for [('flights', 'arr_delay')]
+2025-10-10 09:45:27,249 [INFO ]  		total_time:                     0.09004204499979096 secs
+2025-10-10 09:45:27,249 [INFO ]  		predicted:                      5.603612004787004
+2025-10-10 09:45:27,250 [INFO ]  		true:                           5.6036120047869943
+2025-10-10 09:45:27,250 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:27,250 [INFO ]  Evaluating AQP query 126: SELECT AVG(taxi_out) FROM flights WHERE year_date = 2013 and dep_delay >= 311.00 and dep_delay < 788.00;
+2025-10-10 09:45:27,323 [DEBUG]  		computed expectation in 0.07221428399861907 secs.
+2025-10-10 09:45:27,323 [DEBUG]  		average expectation: 17.716344292643527 for [('flights', 'taxi_out')]
+2025-10-10 09:45:27,323 [INFO ]  		total_time:                     0.0724318040010985 secs
+2025-10-10 09:45:27,323 [INFO ]  		predicted:                      17.716344292643527
+2025-10-10 09:45:27,323 [INFO ]  		true:                           17.6449511400651466
+2025-10-10 09:45:27,323 [INFO ]  		relative_error:                 0.40%
+2025-10-10 09:45:27,323 [INFO ]  Evaluating AQP query 127: SELECT AVG(taxi_out) FROM flights WHERE air_time >= 385.00 and air_time <= 606.00;
+2025-10-10 09:45:27,345 [DEBUG]  		computed expectation in 0.020357761000923347 secs.
+2025-10-10 09:45:27,345 [DEBUG]  		average expectation: 19.611703743598166 for [('flights', 'taxi_out')]
+2025-10-10 09:45:27,345 [INFO ]  		total_time:                     0.020553506999931415 secs
+2025-10-10 09:45:27,345 [INFO ]  		predicted:                      19.611703743598166
+2025-10-10 09:45:27,345 [INFO ]  		true:                           19.7598219961856325
+2025-10-10 09:45:27,345 [INFO ]  		relative_error:                 0.75%
+2025-10-10 09:45:27,345 [INFO ]  Evaluating AQP query 128: SELECT AVG(dep_delay) FROM flights WHERE air_time >= 360.0 and air_time < 405.0;
+2025-10-10 09:45:27,375 [DEBUG]  		computed expectation in 0.029001089000303182 secs.
+2025-10-10 09:45:27,376 [DEBUG]  		average expectation: 9.930614290865238 for [('flights', 'dep_delay')]
+2025-10-10 09:45:27,376 [INFO ]  		total_time:                     0.029186440000557923 secs
+2025-10-10 09:45:27,376 [INFO ]  		predicted:                      9.930614290865238
+2025-10-10 09:45:27,376 [INFO ]  		true:                           9.9568081991215227
+2025-10-10 09:45:27,376 [INFO ]  		relative_error:                 0.26%
+2025-10-10 09:45:27,376 [INFO ]  Evaluating AQP query 129: SELECT AVG(taxi_out) FROM flights WHERE origin = 'BQK' and arr_delay >= 137.00 and arr_delay <= 792.00;
+2025-10-10 09:45:27,436 [DEBUG]  		computed expectation in 0.05895210800008499 secs.
+2025-10-10 09:45:27,436 [DEBUG]  		average expectation: 17.478606588413538 for [('flights', 'taxi_out')]
+2025-10-10 09:45:27,436 [INFO ]  		total_time:                     0.0591472670002986 secs
+2025-10-10 09:45:27,436 [INFO ]  		predicted:                      17.478606588413538
+2025-10-10 09:45:27,436 [INFO ]  		true:                           18.4444444444444444
+2025-10-10 09:45:27,436 [INFO ]  		relative_error:                 5.24%
+2025-10-10 09:45:27,436 [INFO ]  Evaluating AQP query 130: SELECT AVG(dep_delay) FROM flights WHERE air_time > 251.00 and air_time <= 434.00;
+2025-10-10 09:45:27,510 [DEBUG]  		computed expectation in 0.07291223099855415 secs.
+2025-10-10 09:45:27,510 [DEBUG]  		average expectation: 9.422813376078334 for [('flights', 'dep_delay')]
+2025-10-10 09:45:27,510 [INFO ]  		total_time:                     0.0731254069996794 secs
+2025-10-10 09:45:27,511 [INFO ]  		predicted:                      9.422813376078334
+2025-10-10 09:45:27,511 [INFO ]  		true:                           9.4272845125724297
+2025-10-10 09:45:27,511 [INFO ]  		relative_error:                 0.05%
+2025-10-10 09:45:27,511 [INFO ]  Evaluating AQP query 131: SELECT AVG(taxi_out) FROM flights WHERE dep_delay > 275.00 and dep_delay <= 518.00;
+2025-10-10 09:45:27,552 [DEBUG]  		computed expectation in 0.040082438001263654 secs.
+2025-10-10 09:45:27,552 [DEBUG]  		average expectation: 19.09153005464427 for [('flights', 'taxi_out')]
+2025-10-10 09:45:27,552 [INFO ]  		total_time:                     0.04027886699986993 secs
+2025-10-10 09:45:27,552 [INFO ]  		predicted:                      19.09153005464427
+2025-10-10 09:45:27,552 [INFO ]  		true:                           19.0915300546448087
+2025-10-10 09:45:27,552 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:27,552 [INFO ]  Evaluating AQP query 132: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1995 and air_time >= 532.00 and air_time <= 653.00;
+2025-10-10 09:45:27,657 [DEBUG]  		computed expectation in 0.10400867299904348 secs.
+2025-10-10 09:45:27,658 [DEBUG]  		average expectation: 76.05574714482167 for [('flights', 'dep_delay')]
+2025-10-10 09:45:27,658 [INFO ]  		total_time:                     0.10422027800086653 secs
+2025-10-10 09:45:27,658 [INFO ]  		predicted:                      76.05574714482167
+2025-10-10 09:45:27,658 [INFO ]  		true:                           82.0000000000000000
+2025-10-10 09:45:27,658 [INFO ]  		relative_error:                 7.25%
+2025-10-10 09:45:27,658 [INFO ]  Evaluating AQP query 133: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1999 and arr_delay > 201.00 and arr_delay < 570.00;
+2025-10-10 09:45:27,760 [DEBUG]  		computed expectation in 0.10055961900070542 secs.
+2025-10-10 09:45:27,760 [DEBUG]  		average expectation: 243.74668616538955 for [('flights', 'dep_delay')]
+2025-10-10 09:45:27,760 [INFO ]  		total_time:                     0.10077036999973643 secs
+2025-10-10 09:45:27,760 [INFO ]  		predicted:                      243.74668616538955
+2025-10-10 09:45:27,760 [INFO ]  		true:                           243.2439320388349515
+2025-10-10 09:45:27,760 [INFO ]  		relative_error:                 0.21%
+2025-10-10 09:45:27,760 [INFO ]  Evaluating AQP query 134: SELECT AVG(taxi_out) FROM flights WHERE taxi_in >= 35.0 and taxi_in < 42.0;
+2025-10-10 09:45:27,829 [DEBUG]  		computed expectation in 0.06772974900013651 secs.
+2025-10-10 09:45:27,829 [DEBUG]  		average expectation: 16.2240668226432 for [('flights', 'taxi_out')]
+2025-10-10 09:45:27,829 [INFO ]  		total_time:                     0.06793804300104966 secs
+2025-10-10 09:45:27,829 [INFO ]  		predicted:                      16.2240668226432
+2025-10-10 09:45:27,829 [INFO ]  		true:                           16.2370081450040151
+2025-10-10 09:45:27,829 [INFO ]  		relative_error:                 0.08%
+2025-10-10 09:45:27,829 [INFO ]  Evaluating AQP query 135: SELECT AVG(dep_delay) FROM flights WHERE taxi_in > 122.00 and taxi_in < 217.00;
+2025-10-10 09:45:27,873 [DEBUG]  		computed expectation in 0.04233788099918456 secs.
+2025-10-10 09:45:27,873 [DEBUG]  		average expectation: 41.99836078546526 for [('flights', 'dep_delay')]
+2025-10-10 09:45:27,873 [INFO ]  		total_time:                     0.042528738998953486 secs
+2025-10-10 09:45:27,873 [INFO ]  		predicted:                      41.99836078546526
+2025-10-10 09:45:27,873 [INFO ]  		true:                           47.9726775956284153
+2025-10-10 09:45:27,873 [INFO ]  		relative_error:                 12.45%
+2025-10-10 09:45:27,873 [INFO ]  Evaluating AQP query 136: SELECT AVG(taxi_in) FROM flights WHERE arr_delay >= 451.00 and arr_delay <= 604.00;
+2025-10-10 09:45:27,903 [DEBUG]  		computed expectation in 0.029004197000176646 secs.
+2025-10-10 09:45:27,903 [DEBUG]  		average expectation: 11.62283066305937 for [('flights', 'taxi_in')]
+2025-10-10 09:45:27,903 [INFO ]  		total_time:                     0.029185891000452102 secs
+2025-10-10 09:45:27,903 [INFO ]  		predicted:                      11.62283066305937
+2025-10-10 09:45:27,903 [INFO ]  		true:                           11.8508064516129032
+2025-10-10 09:45:27,903 [INFO ]  		relative_error:                 1.92%
+2025-10-10 09:45:27,903 [INFO ]  Evaluating AQP query 137: SELECT AVG(dep_delay) FROM flights WHERE dest = 'BDL' and taxi_out >= 28.00 and taxi_out <= 39.00;
+2025-10-10 09:45:27,995 [DEBUG]  		computed expectation in 0.09013213599973824 secs.
+2025-10-10 09:45:27,995 [DEBUG]  		average expectation: 11.993108201240522 for [('flights', 'dep_delay')]
+2025-10-10 09:45:27,995 [INFO ]  		total_time:                     0.09033307599929685 secs
+2025-10-10 09:45:27,995 [INFO ]  		predicted:                      11.993108201240522
+2025-10-10 09:45:27,995 [INFO ]  		true:                           11.9931082012405238
+2025-10-10 09:45:27,995 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:27,995 [INFO ]  Evaluating AQP query 138: SELECT AVG(distance) FROM flights WHERE air_time >= 384.00 and air_time < 510.00;
+2025-10-10 09:45:28,012 [DEBUG]  		computed expectation in 0.015833217999897897 secs.
+2025-10-10 09:45:28,012 [DEBUG]  		average expectation: 3689.9103653989496 for [('flights', 'distance')]
+2025-10-10 09:45:28,012 [INFO ]  		total_time:                     0.01601727200068126 secs
+2025-10-10 09:45:28,012 [INFO ]  		predicted:                      3689.9103653989496
+2025-10-10 09:45:28,012 [INFO ]  		true:                           3689.9103653989560030
+2025-10-10 09:45:28,012 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,012 [INFO ]  Evaluating AQP query 139: SELECT AVG(dep_delay) FROM flights WHERE distance >= 3152.0 and distance < 3349.0;
+2025-10-10 09:45:28,024 [DEBUG]  		computed expectation in 0.010822973999893293 secs.
+2025-10-10 09:45:28,024 [DEBUG]  		average expectation: 10.921621621621624 for [('flights', 'dep_delay')]
+2025-10-10 09:45:28,025 [INFO ]  		total_time:                     0.010999956999512506 secs
+2025-10-10 09:45:28,025 [INFO ]  		predicted:                      10.921621621621624
+2025-10-10 09:45:28,025 [INFO ]  		true:                           10.9216216216216216
+2025-10-10 09:45:28,025 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,025 [INFO ]  Evaluating AQP query 140: SELECT AVG(arr_delay) FROM flights WHERE distance > 1236.00 and distance < 1488.00;
+2025-10-10 09:45:28,063 [DEBUG]  		computed expectation in 0.036973537999074324 secs.
+2025-10-10 09:45:28,063 [DEBUG]  		average expectation: 6.083438180559552 for [('flights', 'arr_delay')]
+2025-10-10 09:45:28,063 [INFO ]  		total_time:                     0.037302376000297954 secs
+2025-10-10 09:45:28,063 [INFO ]  		predicted:                      6.083438180559552
+2025-10-10 09:45:28,063 [INFO ]  		true:                           6.0834381805595558
+2025-10-10 09:45:28,063 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,063 [INFO ]  Evaluating AQP query 141: SELECT AVG(dep_delay) FROM flights WHERE arr_delay > 432.00 and arr_delay <= 638.00;
+2025-10-10 09:45:28,116 [DEBUG]  		computed expectation in 0.05140724399825558 secs.
+2025-10-10 09:45:28,116 [DEBUG]  		average expectation: 490.6186693147696 for [('flights', 'dep_delay')]
+2025-10-10 09:45:28,116 [INFO ]  		total_time:                     0.051600692999272724 secs
+2025-10-10 09:45:28,116 [INFO ]  		predicted:                      490.6186693147696
+2025-10-10 09:45:28,116 [INFO ]  		true:                           490.6186693147964250
+2025-10-10 09:45:28,116 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,116 [INFO ]  Evaluating AQP query 142: SELECT AVG(arr_delay) FROM flights WHERE dest = 'HNL' and distance >= 3320.0 and distance < 3528.0;
+2025-10-10 09:45:28,142 [DEBUG]  		computed expectation in 0.024433429000055185 secs.
+2025-10-10 09:45:28,142 [DEBUG]  		average expectation: 4.1313131313131315 for [('flights', 'arr_delay')]
+2025-10-10 09:45:28,142 [INFO ]  		total_time:                     0.024627289998534252 secs
+2025-10-10 09:45:28,142 [INFO ]  		predicted:                      4.1313131313131315
+2025-10-10 09:45:28,142 [INFO ]  		true:                           4.1313131313131313
+2025-10-10 09:45:28,142 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,142 [INFO ]  Evaluating AQP query 143: SELECT AVG(arr_delay) FROM flights WHERE distance > 1214.00 and distance < 2554.00;
+2025-10-10 09:45:28,242 [DEBUG]  		computed expectation in 0.09906713600139483 secs.
+2025-10-10 09:45:28,242 [DEBUG]  		average expectation: 5.37566351673033 for [('flights', 'arr_delay')]
+2025-10-10 09:45:28,243 [INFO ]  		total_time:                     0.09930422099932912 secs
+2025-10-10 09:45:28,243 [INFO ]  		predicted:                      5.37566351673033
+2025-10-10 09:45:28,243 [INFO ]  		true:                           5.3756635167303308
+2025-10-10 09:45:28,243 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,243 [INFO ]  Evaluating AQP query 144: SELECT AVG(taxi_in) FROM flights WHERE dest = 'PVD' and taxi_out > 177.00 and taxi_out < 415.00;
+2025-10-10 09:45:28,283 [DEBUG]  		computed expectation in 0.03919714100084093 secs.
+2025-10-10 09:45:28,283 [DEBUG]  		average expectation: 5.000000000000001 for [('flights', 'taxi_in')]
+2025-10-10 09:45:28,283 [INFO ]  		total_time:                     0.039410172001225874 secs
+2025-10-10 09:45:28,283 [INFO ]  		predicted:                      5.000000000000001
+2025-10-10 09:45:28,284 [INFO ]  		true:                           5.0000000000000000
+2025-10-10 09:45:28,284 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,284 [INFO ]  Evaluating AQP query 145: SELECT AVG(dep_delay) FROM flights WHERE arr_delay >= 448.00 and arr_delay < 801.00;
+2025-10-10 09:45:28,336 [DEBUG]  		computed expectation in 0.05133061699962127 secs.
+2025-10-10 09:45:28,336 [DEBUG]  		average expectation: 549.4713493530286 for [('flights', 'dep_delay')]
+2025-10-10 09:45:28,336 [INFO ]  		total_time:                     0.05152212400025746 secs
+2025-10-10 09:45:28,336 [INFO ]  		predicted:                      549.4713493530286
+2025-10-10 09:45:28,336 [INFO ]  		true:                           549.4713493530499076
+2025-10-10 09:45:28,336 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,336 [INFO ]  Evaluating AQP query 146: SELECT AVG(dep_delay) FROM flights WHERE year_date = 2008 and taxi_out > 220.00 and taxi_out < 277.00;
+2025-10-10 09:45:28,394 [DEBUG]  		computed expectation in 0.056308627999897 secs.
+2025-10-10 09:45:28,394 [DEBUG]  		average expectation: 24.31682868203866 for [('flights', 'dep_delay')]
+2025-10-10 09:45:28,394 [INFO ]  		total_time:                     0.056504501999370405 secs
+2025-10-10 09:45:28,394 [INFO ]  		predicted:                      24.31682868203866
+2025-10-10 09:45:28,394 [INFO ]  		true:                           24.4545454545454545
+2025-10-10 09:45:28,394 [INFO ]  		relative_error:                 0.56%
+2025-10-10 09:45:28,394 [INFO ]  Evaluating AQP query 147: SELECT AVG(distance) FROM flights WHERE year_date = 2001 and air_time >= 213.00 and air_time < 253.00;
+2025-10-10 09:45:28,463 [DEBUG]  		computed expectation in 0.06791790399984166 secs.
+2025-10-10 09:45:28,464 [DEBUG]  		average expectation: 1817.1089797085933 for [('flights', 'distance')]
+2025-10-10 09:45:28,464 [INFO ]  		total_time:                     0.06812269299916807 secs
+2025-10-10 09:45:28,464 [INFO ]  		predicted:                      1817.1089797085933
+2025-10-10 09:45:28,464 [INFO ]  		true:                           1816.9602115336187358
+2025-10-10 09:45:28,464 [INFO ]  		relative_error:                 0.01%
+2025-10-10 09:45:28,464 [INFO ]  Evaluating AQP query 148: SELECT AVG(dep_delay) FROM flights WHERE arr_delay >= 164.0 and arr_delay < 328.0;
+2025-10-10 09:45:28,531 [DEBUG]  		computed expectation in 0.06563123200066912 secs.
+2025-10-10 09:45:28,531 [DEBUG]  		average expectation: 198.76366645497242 for [('flights', 'dep_delay')]
+2025-10-10 09:45:28,531 [INFO ]  		total_time:                     0.06582768500084057 secs
+2025-10-10 09:45:28,531 [INFO ]  		predicted:                      198.76366645497242
+2025-10-10 09:45:28,531 [INFO ]  		true:                           198.7318737326683838
+2025-10-10 09:45:28,531 [INFO ]  		relative_error:                 0.02%
+2025-10-10 09:45:28,531 [INFO ]  Evaluating AQP query 149: SELECT AVG(dep_delay) FROM flights WHERE taxi_in >= 30.0 and taxi_in < 36.0;
+2025-10-10 09:45:28,617 [DEBUG]  		computed expectation in 0.08485825300158467 secs.
+2025-10-10 09:45:28,617 [DEBUG]  		average expectation: 10.939533641164287 for [('flights', 'dep_delay')]
+2025-10-10 09:45:28,617 [INFO ]  		total_time:                     0.08506530100021337 secs
+2025-10-10 09:45:28,617 [INFO ]  		predicted:                      10.939533641164287
+2025-10-10 09:45:28,617 [INFO ]  		true:                           10.8624156452279300
+2025-10-10 09:45:28,617 [INFO ]  		relative_error:                 0.71%
+2025-10-10 09:45:28,617 [INFO ]  Evaluating AQP query 150: SELECT AVG(distance) FROM flights WHERE year_date = 2015 and air_time >= 496.00 and air_time <= 583.00;
+2025-10-10 09:45:28,652 [DEBUG]  		computed expectation in 0.03339802700065775 secs.
+2025-10-10 09:45:28,652 [DEBUG]  		average expectation: 4498.283343021704 for [('flights', 'distance')]
+2025-10-10 09:45:28,652 [INFO ]  		total_time:                     0.03359034400091332 secs
+2025-10-10 09:45:28,652 [INFO ]  		predicted:                      4498.283343021704
+2025-10-10 09:45:28,652 [INFO ]  		true:                           4513.6133333333333333
+2025-10-10 09:45:28,652 [INFO ]  		relative_error:                 0.34%
+2025-10-10 09:45:28,652 [INFO ]  Evaluating AQP query 151: SELECT AVG(dep_delay) FROM flights WHERE arr_delay >= 341.00 and arr_delay < 694.00;
+2025-10-10 09:45:28,710 [DEBUG]  		computed expectation in 0.05641425599969807 secs.
+2025-10-10 09:45:28,710 [DEBUG]  		average expectation: 410.81461019028256 for [('flights', 'dep_delay')]
+2025-10-10 09:45:28,710 [INFO ]  		total_time:                     0.056613823000589036 secs
+2025-10-10 09:45:28,710 [INFO ]  		predicted:                      410.81461019028256
+2025-10-10 09:45:28,710 [INFO ]  		true:                           410.8146101903007980
+2025-10-10 09:45:28,710 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,710 [INFO ]  Evaluating AQP query 152: SELECT AVG(arr_delay) FROM flights WHERE distance >= 2496.0 and distance < 2704.0;
+2025-10-10 09:45:28,730 [DEBUG]  		computed expectation in 0.018736832000286086 secs.
+2025-10-10 09:45:28,730 [DEBUG]  		average expectation: 4.36670882131926 for [('flights', 'arr_delay')]
+2025-10-10 09:45:28,730 [INFO ]  		total_time:                     0.01892864000001282 secs
+2025-10-10 09:45:28,730 [INFO ]  		predicted:                      4.36670882131926
+2025-10-10 09:45:28,730 [INFO ]  		true:                           4.3667088213192573
+2025-10-10 09:45:28,730 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,730 [INFO ]  Evaluating AQP query 153: SELECT AVG(taxi_in) FROM flights WHERE dep_delay > 185.00 and dep_delay < 903.00;
+2025-10-10 09:45:28,767 [DEBUG]  		computed expectation in 0.03616485299971828 secs.
+2025-10-10 09:45:28,768 [DEBUG]  		average expectation: 7.963008097643263 for [('flights', 'taxi_in')]
+2025-10-10 09:45:28,768 [INFO ]  		total_time:                     0.03634398699978192 secs
+2025-10-10 09:45:28,768 [INFO ]  		predicted:                      7.963008097643263
+2025-10-10 09:45:28,768 [INFO ]  		true:                           8.0606432793429032
+2025-10-10 09:45:28,768 [INFO ]  		relative_error:                 1.21%
+2025-10-10 09:45:28,768 [INFO ]  Evaluating AQP query 154: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2011 and dest = 'ANC' and taxi_out > 31.00 and taxi_out < 367.00;
+2025-10-10 09:45:28,873 [DEBUG]  		computed expectation in 0.10332620400004089 secs.
+2025-10-10 09:45:28,873 [DEBUG]  		average expectation: 4.736154793198171 for [('flights', 'taxi_in')]
+2025-10-10 09:45:28,873 [INFO ]  		total_time:                     0.10353256999951554 secs
+2025-10-10 09:45:28,873 [INFO ]  		predicted:                      4.736154793198171
+2025-10-10 09:45:28,873 [INFO ]  		true:                           4.8461538461538462
+2025-10-10 09:45:28,873 [INFO ]  		relative_error:                 2.27%
+2025-10-10 09:45:28,873 [INFO ]  Evaluating AQP query 155: SELECT AVG(arr_delay) FROM flights WHERE distance >= 2955.0 and distance < 3152.0;
+2025-10-10 09:45:28,885 [DEBUG]  		computed expectation in 0.010687007999877096 secs.
+2025-10-10 09:45:28,885 [DEBUG]  		average expectation: 4.616999999999994 for [('flights', 'arr_delay')]
+2025-10-10 09:45:28,885 [INFO ]  		total_time:                     0.010875983000005363 secs
+2025-10-10 09:45:28,885 [INFO ]  		predicted:                      4.616999999999994
+2025-10-10 09:45:28,885 [INFO ]  		true:                           4.6170000000000000
+2025-10-10 09:45:28,885 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,885 [INFO ]  Evaluating AQP query 156: SELECT AVG(air_time) FROM flights WHERE dest = 'HNL' and dep_delay > 850.00 and dep_delay <= 886.00;
+2025-10-10 09:45:28,931 [DEBUG]  		computed expectation in 0.04472706399974413 secs.
+2025-10-10 09:45:28,931 [DEBUG]  		average expectation: 308.06224779681173 for [('flights', 'air_time')]
+2025-10-10 09:45:28,931 [INFO ]  		total_time:                     0.04491102400061209 secs
+2025-10-10 09:45:28,931 [INFO ]  		predicted:                      308.06224779681173
+2025-10-10 09:45:28,931 [INFO ]  		true:                           321.5000000000000000
+2025-10-10 09:45:28,931 [INFO ]  		relative_error:                 4.18%
+2025-10-10 09:45:28,931 [INFO ]  Evaluating AQP query 157: SELECT AVG(air_time) FROM flights WHERE origin = 'MTJ' and distance >= 1318.00 and distance <= 2237.00;
+2025-10-10 09:45:28,991 [DEBUG]  		computed expectation in 0.05814508599905821 secs.
+2025-10-10 09:45:28,991 [DEBUG]  		average expectation: 185.84848484848487 for [('flights', 'air_time')]
+2025-10-10 09:45:28,991 [INFO ]  		total_time:                     0.05835384300007718 secs
+2025-10-10 09:45:28,991 [INFO ]  		predicted:                      185.84848484848487
+2025-10-10 09:45:28,991 [INFO ]  		true:                           185.8484848484848485
+2025-10-10 09:45:28,991 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:28,991 [INFO ]  Evaluating AQP query 158: SELECT AVG(dep_delay) FROM flights WHERE arr_delay > 531.00 and arr_delay < 947.00;
+2025-10-10 09:45:29,041 [DEBUG]  		computed expectation in 0.04850504499881936 secs.
+2025-10-10 09:45:29,041 [DEBUG]  		average expectation: 686.3362445414898 for [('flights', 'dep_delay')]
+2025-10-10 09:45:29,041 [INFO ]  		total_time:                     0.04869934300040768 secs
+2025-10-10 09:45:29,041 [INFO ]  		predicted:                      686.3362445414898
+2025-10-10 09:45:29,041 [INFO ]  		true:                           686.3362445414847162
+2025-10-10 09:45:29,041 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:29,041 [INFO ]  Evaluating AQP query 159: SELECT AVG(distance) FROM flights WHERE air_time >= 583.00 and air_time <= 603.00;
+2025-10-10 09:45:29,052 [DEBUG]  		computed expectation in 0.009972963000109303 secs.
+2025-10-10 09:45:29,052 [DEBUG]  		average expectation: 4848.29599999994 for [('flights', 'distance')]
+2025-10-10 09:45:29,052 [INFO ]  		total_time:                     0.01015799199922185 secs
+2025-10-10 09:45:29,052 [INFO ]  		predicted:                      4848.29599999994
+2025-10-10 09:45:29,052 [INFO ]  		true:                           4848.2960000000000000
+2025-10-10 09:45:29,052 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:29,053 [INFO ]  Evaluating AQP query 160: SELECT AVG(arr_delay) FROM flights WHERE dep_delay >= 525.0 and dep_delay < 700.0;
+2025-10-10 09:45:29,104 [DEBUG]  		computed expectation in 0.05042777699964063 secs.
+2025-10-10 09:45:29,104 [DEBUG]  		average expectation: 593.2035623409782 for [('flights', 'arr_delay')]
+2025-10-10 09:45:29,104 [INFO ]  		total_time:                     0.050608571000339 secs
+2025-10-10 09:45:29,104 [INFO ]  		predicted:                      593.2035623409782
+2025-10-10 09:45:29,104 [INFO ]  		true:                           593.2035623409669211
+2025-10-10 09:45:29,104 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:29,104 [INFO ]  Evaluating AQP query 161: SELECT AVG(taxi_out) FROM flights WHERE dep_delay >= 345.00 and dep_delay <= 395.00;
+2025-10-10 09:45:29,142 [DEBUG]  		computed expectation in 0.03658430900031817 secs.
+2025-10-10 09:45:29,142 [DEBUG]  		average expectation: 17.933433059086834 for [('flights', 'taxi_out')]
+2025-10-10 09:45:29,142 [INFO ]  		total_time:                     0.03676534700025513 secs
+2025-10-10 09:45:29,142 [INFO ]  		predicted:                      17.933433059086834
+2025-10-10 09:45:29,142 [INFO ]  		true:                           17.9334330590875093
+2025-10-10 09:45:29,142 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:29,142 [INFO ]  Evaluating AQP query 162: SELECT AVG(taxi_out) FROM flights WHERE origin = 'DFW' and year_date = 1997 and air_time >= 249.00 and air_time < 609.00;
+2025-10-10 09:45:29,265 [DEBUG]  		computed expectation in 0.12146245499934594 secs.
+2025-10-10 09:45:29,265 [DEBUG]  		average expectation: 21.873002695316146 for [('flights', 'taxi_out')]
+2025-10-10 09:45:29,265 [INFO ]  		total_time:                     0.1216949490008119 secs
+2025-10-10 09:45:29,266 [INFO ]  		predicted:                      21.873002695316146
+2025-10-10 09:45:29,266 [INFO ]  		true:                           21.8800000000000000
+2025-10-10 09:45:29,266 [INFO ]  		relative_error:                 0.03%
+2025-10-10 09:45:29,266 [INFO ]  Evaluating AQP query 163: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2015 and taxi_out > 74.00 and taxi_out < 86.00;
+2025-10-10 09:45:29,333 [DEBUG]  		computed expectation in 0.06644028600021556 secs.
+2025-10-10 09:45:29,334 [DEBUG]  		average expectation: 8.523841570005827 for [('flights', 'taxi_in')]
+2025-10-10 09:45:29,334 [INFO ]  		total_time:                     0.06666708200100402 secs
+2025-10-10 09:45:29,334 [INFO ]  		predicted:                      8.523841570005827
+2025-10-10 09:45:29,334 [INFO ]  		true:                           8.5739130434782609
+2025-10-10 09:45:29,334 [INFO ]  		relative_error:                 0.58%
+2025-10-10 09:45:29,334 [INFO ]  Evaluating AQP query 164: SELECT AVG(taxi_in) FROM flights WHERE taxi_out > 158.00 and taxi_out < 310.00;
+2025-10-10 09:45:29,364 [DEBUG]  		computed expectation in 0.028652720000536647 secs.
+2025-10-10 09:45:29,364 [DEBUG]  		average expectation: 9.06986362717505 for [('flights', 'taxi_in')]
+2025-10-10 09:45:29,364 [INFO ]  		total_time:                     0.028876684998976998 secs
+2025-10-10 09:45:29,364 [INFO ]  		predicted:                      9.06986362717505
+2025-10-10 09:45:29,364 [INFO ]  		true:                           9.0971962616822430
+2025-10-10 09:45:29,364 [INFO ]  		relative_error:                 0.30%
+2025-10-10 09:45:29,364 [INFO ]  Evaluating AQP query 165: SELECT AVG(taxi_in) FROM flights WHERE dest = 'DFW' and arr_delay >= 484.00 and arr_delay < 682.00;
+2025-10-10 09:45:29,428 [DEBUG]  		computed expectation in 0.062245597000583075 secs.
+2025-10-10 09:45:29,428 [DEBUG]  		average expectation: 11.501217962768733 for [('flights', 'taxi_in')]
+2025-10-10 09:45:29,428 [INFO ]  		total_time:                     0.06244387200058554 secs
+2025-10-10 09:45:29,428 [INFO ]  		predicted:                      11.501217962768733
+2025-10-10 09:45:29,428 [INFO ]  		true:                           11.4054054054054054
+2025-10-10 09:45:29,428 [INFO ]  		relative_error:                 0.84%
+2025-10-10 09:45:29,428 [INFO ]  Evaluating AQP query 166: SELECT AVG(taxi_out) FROM flights WHERE dest = 'ECP' and dep_delay >= 211.00 and dep_delay <= 559.00;
+2025-10-10 09:45:29,480 [DEBUG]  		computed expectation in 0.05055524500130559 secs.
+2025-10-10 09:45:29,480 [DEBUG]  		average expectation: 10.800000000000002 for [('flights', 'taxi_out')]
+2025-10-10 09:45:29,480 [INFO ]  		total_time:                     0.0507541629995103 secs
+2025-10-10 09:45:29,480 [INFO ]  		predicted:                      10.800000000000002
+2025-10-10 09:45:29,480 [INFO ]  		true:                           10.8000000000000000
+2025-10-10 09:45:29,480 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:29,480 [INFO ]  Evaluating AQP query 167: SELECT AVG(dep_delay) FROM flights WHERE year_date = 2009 and dest = 'ELP' and taxi_out > 104.00 and taxi_out < 168.00;
+2025-10-10 09:45:29,545 [DEBUG]  		computed expectation in 0.06362324500150862 secs.
+2025-10-10 09:45:29,545 [DEBUG]  		average expectation: 40.999999999999986 for [('flights', 'dep_delay')]
+2025-10-10 09:45:29,545 [INFO ]  		total_time:                     0.06382377299996733 secs
+2025-10-10 09:45:29,545 [INFO ]  		predicted:                      40.999999999999986
+2025-10-10 09:45:29,545 [INFO ]  		true:                           41.0000000000000000
+2025-10-10 09:45:29,546 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:29,546 [INFO ]  Evaluating AQP query 168: SELECT AVG(taxi_in) FROM flights WHERE dest = 'HPN' and air_time > 160.00 and air_time <= 228.00;
+2025-10-10 09:45:29,635 [DEBUG]  		computed expectation in 0.08780572199975722 secs.
+2025-10-10 09:45:29,635 [DEBUG]  		average expectation: 5.946525829344808 for [('flights', 'taxi_in')]
+2025-10-10 09:45:29,635 [INFO ]  		total_time:                     0.08805533400118293 secs
+2025-10-10 09:45:29,635 [INFO ]  		predicted:                      5.946525829344808
+2025-10-10 09:45:29,635 [INFO ]  		true:                           6.2656250000000000
+2025-10-10 09:45:29,635 [INFO ]  		relative_error:                 5.09%
+2025-10-10 09:45:29,635 [INFO ]  Evaluating AQP query 169: SELECT AVG(taxi_out) FROM flights WHERE distance >= 3546.0 and distance < 3743.0;
+2025-10-10 09:45:29,647 [DEBUG]  		computed expectation in 0.010631421000653063 secs.
+2025-10-10 09:45:29,647 [DEBUG]  		average expectation: 15.233471074380166 for [('flights', 'taxi_out')]
+2025-10-10 09:45:29,647 [INFO ]  		total_time:                     0.010833216001628898 secs
+2025-10-10 09:45:29,647 [INFO ]  		predicted:                      15.233471074380166
+2025-10-10 09:45:29,647 [INFO ]  		true:                           15.2334710743801653
+2025-10-10 09:45:29,647 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:29,647 [INFO ]  Evaluating AQP query 170: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1995 and taxi_in > 21.00 and taxi_in < 604.00;
+2025-10-10 09:45:29,781 [DEBUG]  		computed expectation in 0.1329047859999264 secs.
+2025-10-10 09:45:29,782 [DEBUG]  		average expectation: 10.517079146578524 for [('flights', 'dep_delay')]
+2025-10-10 09:45:29,782 [INFO ]  		total_time:                     0.13313268899946706 secs
+2025-10-10 09:45:29,782 [INFO ]  		predicted:                      10.517079146578524
+2025-10-10 09:45:29,782 [INFO ]  		true:                           11.0595913734392736
+2025-10-10 09:45:29,782 [INFO ]  		relative_error:                 4.91%
+2025-10-10 09:45:29,782 [INFO ]  Evaluating AQP query 171: SELECT AVG(taxi_out) FROM flights WHERE year_date = 2016 and taxi_in >= 116.00 and taxi_in < 1423.00;
+2025-10-10 09:45:29,847 [DEBUG]  		computed expectation in 0.06362965500011342 secs.
+2025-10-10 09:45:29,847 [DEBUG]  		average expectation: 19.76202856996743 for [('flights', 'taxi_out')]
+2025-10-10 09:45:29,847 [INFO ]  		total_time:                     0.06384545999935654 secs
+2025-10-10 09:45:29,847 [INFO ]  		predicted:                      19.76202856996743
+2025-10-10 09:45:29,847 [INFO ]  		true:                           19.6000000000000000
+2025-10-10 09:45:29,847 [INFO ]  		relative_error:                 0.83%
+2025-10-10 09:45:29,847 [INFO ]  Evaluating AQP query 172: SELECT AVG(arr_delay) FROM flights WHERE taxi_out >= 185.00 and taxi_out <= 653.00;
+2025-10-10 09:45:29,901 [DEBUG]  		computed expectation in 0.05238109399942914 secs.
+2025-10-10 09:45:29,901 [DEBUG]  		average expectation: 235.1271028037428 for [('flights', 'arr_delay')]
+2025-10-10 09:45:29,901 [INFO ]  		total_time:                     0.052580917999875965 secs
+2025-10-10 09:45:29,901 [INFO ]  		predicted:                      235.1271028037428
+2025-10-10 09:45:29,901 [INFO ]  		true:                           235.1271028037383178
+2025-10-10 09:45:29,901 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:29,901 [INFO ]  Evaluating AQP query 173: SELECT AVG(taxi_in) FROM flights WHERE dep_delay >= 193.00 and dep_delay < 205.00;
+2025-10-10 09:45:29,934 [DEBUG]  		computed expectation in 0.03219072799947753 secs.
+2025-10-10 09:45:29,934 [DEBUG]  		average expectation: 7.840057284156572 for [('flights', 'taxi_in')]
+2025-10-10 09:45:29,934 [INFO ]  		total_time:                     0.03237762000026123 secs
+2025-10-10 09:45:29,934 [INFO ]  		predicted:                      7.840057284156572
+2025-10-10 09:45:29,934 [INFO ]  		true:                           7.9432053941908714
+2025-10-10 09:45:29,934 [INFO ]  		relative_error:                 1.30%
+2025-10-10 09:45:29,935 [INFO ]  Evaluating AQP query 174: SELECT AVG(air_time) FROM flights WHERE year_date = 2001 and dest = 'GEG' and distance >= 1399.00 and distance <= 2295.00;
+2025-10-10 09:45:30,013 [DEBUG]  		computed expectation in 0.07712942299986025 secs.
+2025-10-10 09:45:30,013 [DEBUG]  		average expectation: 208.1666666666667 for [('flights', 'air_time')]
+2025-10-10 09:45:30,013 [INFO ]  		total_time:                     0.0773479799991037 secs
+2025-10-10 09:45:30,013 [INFO ]  		predicted:                      208.1666666666667
+2025-10-10 09:45:30,013 [INFO ]  		true:                           208.1666666666666667
+2025-10-10 09:45:30,013 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:30,014 [INFO ]  Evaluating AQP query 175: SELECT AVG(arr_delay) FROM flights WHERE year_date = 2003 and distance >= 2217.00 and distance <= 4502.00;
+2025-10-10 09:45:30,127 [DEBUG]  		computed expectation in 0.11181233699971926 secs.
+2025-10-10 09:45:30,127 [DEBUG]  		average expectation: 1.2044450220951393 for [('flights', 'arr_delay')]
+2025-10-10 09:45:30,127 [INFO ]  		total_time:                     0.11203931599993666 secs
+2025-10-10 09:45:30,127 [INFO ]  		predicted:                      1.2044450220951393
+2025-10-10 09:45:30,127 [INFO ]  		true:                           1.2044450220951391
+2025-10-10 09:45:30,127 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:30,127 [INFO ]  Evaluating AQP query 176: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1998 and distance >= 1694.00 and distance <= 1882.00;
+2025-10-10 09:45:30,238 [DEBUG]  		computed expectation in 0.10967816199990921 secs.
+2025-10-10 09:45:30,238 [DEBUG]  		average expectation: 9.627861089187052 for [('flights', 'dep_delay')]
+2025-10-10 09:45:30,238 [INFO ]  		total_time:                     0.10990714399849821 secs
+2025-10-10 09:45:30,238 [INFO ]  		predicted:                      9.627861089187052
+2025-10-10 09:45:30,238 [INFO ]  		true:                           9.6278610891870560
+2025-10-10 09:45:30,238 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:30,238 [INFO ]  Evaluating AQP query 177: SELECT AVG(taxi_out) FROM flights WHERE origin = 'FLL' and dep_delay > 117.00 and dep_delay <= 428.00;
+2025-10-10 09:45:30,315 [DEBUG]  		computed expectation in 0.07525572499980626 secs.
+2025-10-10 09:45:30,315 [DEBUG]  		average expectation: 18.939102564102566 for [('flights', 'taxi_out')]
+2025-10-10 09:45:30,315 [INFO ]  		total_time:                     0.07548091999888129 secs
+2025-10-10 09:45:30,315 [INFO ]  		predicted:                      18.939102564102566
+2025-10-10 09:45:30,315 [INFO ]  		true:                           18.9391025641025641
+2025-10-10 09:45:30,315 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:30,315 [INFO ]  Evaluating AQP query 178: SELECT AVG(taxi_out) FROM flights WHERE dep_delay >= 104.00 and dep_delay <= 834.00;
+2025-10-10 09:45:30,375 [DEBUG]  		computed expectation in 0.058674841000538436 secs.
+2025-10-10 09:45:30,375 [DEBUG]  		average expectation: 19.152383765806743 for [('flights', 'taxi_out')]
+2025-10-10 09:45:30,375 [INFO ]  		total_time:                     0.05889386899980309 secs
+2025-10-10 09:45:30,375 [INFO ]  		predicted:                      19.152383765806743
+2025-10-10 09:45:30,376 [INFO ]  		true:                           19.1523837658068020
+2025-10-10 09:45:30,376 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:30,376 [INFO ]  Evaluating AQP query 179: SELECT AVG(taxi_in) FROM flights WHERE arr_delay >= 200.00 and arr_delay < 697.00;
+2025-10-10 09:45:30,413 [DEBUG]  		computed expectation in 0.03668141299931449 secs.
+2025-10-10 09:45:30,414 [DEBUG]  		average expectation: 9.450079806559376 for [('flights', 'taxi_in')]
+2025-10-10 09:45:30,414 [INFO ]  		total_time:                     0.036888108999846736 secs
+2025-10-10 09:45:30,414 [INFO ]  		predicted:                      9.450079806559376
+2025-10-10 09:45:30,414 [INFO ]  		true:                           9.6713154421469424
+2025-10-10 09:45:30,414 [INFO ]  		relative_error:                 2.29%
+2025-10-10 09:45:30,414 [INFO ]  Evaluating AQP query 180: SELECT AVG(taxi_in) FROM flights WHERE origin = 'ECP' and dep_delay > 125.00 and dep_delay <= 440.00;
+2025-10-10 09:45:30,475 [DEBUG]  		computed expectation in 0.05974406699897372 secs.
+2025-10-10 09:45:30,475 [DEBUG]  		average expectation: 11.260869565217394 for [('flights', 'taxi_in')]
+2025-10-10 09:45:30,475 [INFO ]  		total_time:                     0.059957139999823994 secs
+2025-10-10 09:45:30,475 [INFO ]  		predicted:                      11.260869565217394
+2025-10-10 09:45:30,475 [INFO ]  		true:                           11.2608695652173913
+2025-10-10 09:45:30,475 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:30,475 [INFO ]  Evaluating AQP query 181: SELECT AVG(taxi_out) FROM flights WHERE distance >= 3120.0 and distance < 3328.0;
+2025-10-10 09:45:30,487 [DEBUG]  		computed expectation in 0.0105821939996531 secs.
+2025-10-10 09:45:30,487 [DEBUG]  		average expectation: 15.173633440514473 for [('flights', 'taxi_out')]
+2025-10-10 09:45:30,487 [INFO ]  		total_time:                     0.010771129000204382 secs
+2025-10-10 09:45:30,487 [INFO ]  		predicted:                      15.173633440514473
+2025-10-10 09:45:30,487 [INFO ]  		true:                           15.1736334405144695
+2025-10-10 09:45:30,487 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:30,487 [INFO ]  Evaluating AQP query 182: SELECT AVG(arr_delay) FROM flights WHERE origin = 'MIA' and air_time >= 351.00 and air_time <= 527.00;
+2025-10-10 09:45:30,543 [DEBUG]  		computed expectation in 0.05468698500044411 secs.
+2025-10-10 09:45:30,543 [DEBUG]  		average expectation: 16.47264004840428 for [('flights', 'arr_delay')]
+2025-10-10 09:45:30,543 [INFO ]  		total_time:                     0.05487394900046638 secs
+2025-10-10 09:45:30,543 [INFO ]  		predicted:                      16.47264004840428
+2025-10-10 09:45:30,543 [INFO ]  		true:                           16.4772727272727273
+2025-10-10 09:45:30,543 [INFO ]  		relative_error:                 0.03%
+2025-10-10 09:45:30,543 [INFO ]  Evaluating AQP query 183: SELECT AVG(taxi_in) FROM flights WHERE origin = 'SPI' and air_time > 13.00 and air_time <= 50.00;
+2025-10-10 09:45:30,600 [DEBUG]  		computed expectation in 0.05473943700053496 secs.
+2025-10-10 09:45:30,600 [DEBUG]  		average expectation: 9.8077474892396 for [('flights', 'taxi_in')]
+2025-10-10 09:45:30,600 [INFO ]  		total_time:                     0.05498428300052183 secs
+2025-10-10 09:45:30,600 [INFO ]  		predicted:                      9.8077474892396
+2025-10-10 09:45:30,600 [INFO ]  		true:                           9.0263653483992467
+2025-10-10 09:45:30,600 [INFO ]  		relative_error:                 8.66%
+2025-10-10 09:45:30,600 [INFO ]  Evaluating AQP query 184: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2011 and taxi_out >= 81.00 and taxi_out < 95.00;
+2025-10-10 09:45:30,671 [DEBUG]  		computed expectation in 0.06985657100085518 secs.
+2025-10-10 09:45:30,671 [DEBUG]  		average expectation: 8.435681413703138 for [('flights', 'taxi_in')]
+2025-10-10 09:45:30,671 [INFO ]  		total_time:                     0.07006867800009786 secs
+2025-10-10 09:45:30,671 [INFO ]  		predicted:                      8.435681413703138
+2025-10-10 09:45:30,671 [INFO ]  		true:                           8.5099009900990099
+2025-10-10 09:45:30,671 [INFO ]  		relative_error:                 0.87%
+2025-10-10 09:45:30,671 [INFO ]  Evaluating AQP query 185: SELECT AVG(taxi_out) FROM flights WHERE year_date = 2007 and dep_delay > 301.00 and dep_delay <= 815.00;
+2025-10-10 09:45:30,748 [DEBUG]  		computed expectation in 0.07539204500062624 secs.
+2025-10-10 09:45:30,748 [DEBUG]  		average expectation: 20.403472365607772 for [('flights', 'taxi_out')]
+2025-10-10 09:45:30,748 [INFO ]  		total_time:                     0.0756015839997417 secs
+2025-10-10 09:45:30,748 [INFO ]  		predicted:                      20.403472365607772
+2025-10-10 09:45:30,748 [INFO ]  		true:                           20.6406250000000000
+2025-10-10 09:45:30,748 [INFO ]  		relative_error:                 1.15%
+2025-10-10 09:45:30,748 [INFO ]  Evaluating AQP query 186: SELECT AVG(dep_delay) FROM flights WHERE taxi_in >= 44.00 and taxi_in <= 739.00;
+2025-10-10 09:45:30,826 [DEBUG]  		computed expectation in 0.07654707599976973 secs.
+2025-10-10 09:45:30,826 [DEBUG]  		average expectation: 23.497275211026654 for [('flights', 'dep_delay')]
+2025-10-10 09:45:30,826 [INFO ]  		total_time:                     0.07675802999983716 secs
+2025-10-10 09:45:30,826 [INFO ]  		predicted:                      23.497275211026654
+2025-10-10 09:45:30,826 [INFO ]  		true:                           24.8024691358024691
+2025-10-10 09:45:30,826 [INFO ]  		relative_error:                 5.26%
+2025-10-10 09:45:30,826 [INFO ]  Evaluating AQP query 187: SELECT AVG(taxi_out) FROM flights WHERE dest = 'ELP' and taxi_in > 11.00 and taxi_in <= 202.00;
+2025-10-10 09:45:30,923 [DEBUG]  		computed expectation in 0.0950914280001598 secs.
+2025-10-10 09:45:30,923 [DEBUG]  		average expectation: 13.547118261259985 for [('flights', 'taxi_out')]
+2025-10-10 09:45:30,923 [INFO ]  		total_time:                     0.09530620700024883 secs
+2025-10-10 09:45:30,923 [INFO ]  		predicted:                      13.547118261259985
+2025-10-10 09:45:30,923 [INFO ]  		true:                           11.8130841121495327
+2025-10-10 09:45:30,923 [INFO ]  		relative_error:                 14.68%
+2025-10-10 09:45:30,923 [INFO ]  Evaluating AQP query 188: SELECT AVG(air_time) FROM flights WHERE distance >= 1474.00 and distance < 1590.00;
+2025-10-10 09:45:30,947 [DEBUG]  		computed expectation in 0.022361994999300805 secs.
+2025-10-10 09:45:30,947 [DEBUG]  		average expectation: 197.3507481117125 for [('flights', 'air_time')]
+2025-10-10 09:45:30,947 [INFO ]  		total_time:                     0.022566037998331012 secs
+2025-10-10 09:45:30,947 [INFO ]  		predicted:                      197.3507481117125
+2025-10-10 09:45:30,947 [INFO ]  		true:                           197.3507481117125275
+2025-10-10 09:45:30,947 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:30,947 [INFO ]  Evaluating AQP query 189: SELECT AVG(arr_delay) FROM flights WHERE dep_delay >= 397.00 and dep_delay <= 539.00;
+2025-10-10 09:45:31,002 [DEBUG]  		computed expectation in 0.053817789999811794 secs.
+2025-10-10 09:45:31,002 [DEBUG]  		average expectation: 444.3477917980671 for [('flights', 'arr_delay')]
+2025-10-10 09:45:31,002 [INFO ]  		total_time:                     0.05400861599991913 secs
+2025-10-10 09:45:31,002 [INFO ]  		predicted:                      444.3477917980671
+2025-10-10 09:45:31,002 [INFO ]  		true:                           444.3477917981072555
+2025-10-10 09:45:31,002 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:31,002 [INFO ]  Evaluating AQP query 190: SELECT AVG(taxi_out) FROM flights WHERE dest = 'ROA' and dep_delay >= 331.00 and dep_delay < 923.00;
+2025-10-10 09:45:31,051 [DEBUG]  		computed expectation in 0.047010783999212435 secs.
+2025-10-10 09:45:31,051 [DEBUG]  		average expectation: 12.031180374911063 for [('flights', 'taxi_out')]
+2025-10-10 09:45:31,051 [INFO ]  		total_time:                     0.047201874000165844 secs
+2025-10-10 09:45:31,051 [INFO ]  		predicted:                      12.031180374911063
+2025-10-10 09:45:31,051 [INFO ]  		true:                           12.0000000000000000
+2025-10-10 09:45:31,051 [INFO ]  		relative_error:                 0.26%
+2025-10-10 09:45:31,051 [INFO ]  Evaluating AQP query 191: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1998 and taxi_in >= 108.00 and taxi_in < 945.00;
+2025-10-10 09:45:31,121 [DEBUG]  		computed expectation in 0.06927862399970763 secs.
+2025-10-10 09:45:31,122 [DEBUG]  		average expectation: 46.70244199783225 for [('flights', 'dep_delay')]
+2025-10-10 09:45:31,122 [INFO ]  		total_time:                     0.06947725900135993 secs
+2025-10-10 09:45:31,122 [INFO ]  		predicted:                      46.70244199783225
+2025-10-10 09:45:31,122 [INFO ]  		true:                           46.6153846153846154
+2025-10-10 09:45:31,122 [INFO ]  		relative_error:                 0.19%
+2025-10-10 09:45:31,122 [INFO ]  Evaluating AQP query 192: SELECT AVG(taxi_out) FROM flights WHERE dest = 'PHX' and dep_delay > 420.00 and dep_delay <= 984.00;
+2025-10-10 09:45:31,180 [DEBUG]  		computed expectation in 0.056891860000177985 secs.
+2025-10-10 09:45:31,180 [DEBUG]  		average expectation: 15.18052486309217 for [('flights', 'taxi_out')]
+2025-10-10 09:45:31,180 [INFO ]  		total_time:                     0.05708600700017996 secs
+2025-10-10 09:45:31,180 [INFO ]  		predicted:                      15.18052486309217
+2025-10-10 09:45:31,180 [INFO ]  		true:                           15.1463414634146341
+2025-10-10 09:45:31,180 [INFO ]  		relative_error:                 0.23%
+2025-10-10 09:45:31,180 [INFO ]  Evaluating AQP query 193: SELECT AVG(distance) FROM flights WHERE air_time >= 241.00 and air_time < 267.00;
+2025-10-10 09:45:31,217 [DEBUG]  		computed expectation in 0.03513824400033627 secs.
+2025-10-10 09:45:31,217 [DEBUG]  		average expectation: 2022.4556495184383 for [('flights', 'distance')]
+2025-10-10 09:45:31,217 [INFO ]  		total_time:                     0.035342045999641414 secs
+2025-10-10 09:45:31,217 [INFO ]  		predicted:                      2022.4556495184383
+2025-10-10 09:45:31,217 [INFO ]  		true:                           2022.4556495184402161
+2025-10-10 09:45:31,217 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:31,217 [INFO ]  Evaluating AQP query 194: SELECT AVG(arr_delay) FROM flights WHERE origin = 'ERI' and taxi_out > 124.00 and taxi_out < 299.00;
+2025-10-10 09:45:31,259 [DEBUG]  		computed expectation in 0.04116229499959445 secs.
+2025-10-10 09:45:31,260 [DEBUG]  		average expectation: 204.2857142857255 for [('flights', 'arr_delay')]
+2025-10-10 09:45:31,260 [INFO ]  		total_time:                     0.04135419200065371 secs
+2025-10-10 09:45:31,260 [INFO ]  		predicted:                      204.2857142857255
+2025-10-10 09:45:31,260 [INFO ]  		true:                           179.0000000000000000
+2025-10-10 09:45:31,260 [INFO ]  		relative_error:                 14.13%
+2025-10-10 09:45:31,260 [INFO ]  Evaluating AQP query 195: SELECT AVG(taxi_out) FROM flights WHERE arr_delay >= 213.00 and arr_delay <= 505.00;
+2025-10-10 09:45:31,305 [DEBUG]  		computed expectation in 0.04393474100106687 secs.
+2025-10-10 09:45:31,305 [DEBUG]  		average expectation: 29.082996096852273 for [('flights', 'taxi_out')]
+2025-10-10 09:45:31,305 [INFO ]  		total_time:                     0.04412154800047574 secs
+2025-10-10 09:45:31,305 [INFO ]  		predicted:                      29.082996096852273
+2025-10-10 09:45:31,305 [INFO ]  		true:                           29.0831864257382107
+2025-10-10 09:45:31,305 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:31,305 [INFO ]  Evaluating AQP query 196: SELECT AVG(taxi_in) FROM flights WHERE origin = 'GTF' and distance > 1199.00 and distance < 1739.00;
+2025-10-10 09:45:31,362 [DEBUG]  		computed expectation in 0.05531953399986378 secs.
+2025-10-10 09:45:31,362 [DEBUG]  		average expectation: 10.400000000000002 for [('flights', 'taxi_in')]
+2025-10-10 09:45:31,362 [INFO ]  		total_time:                     0.055520928000987624 secs
+2025-10-10 09:45:31,362 [INFO ]  		predicted:                      10.400000000000002
+2025-10-10 09:45:31,362 [INFO ]  		true:                           10.4000000000000000
+2025-10-10 09:45:31,362 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:31,362 [INFO ]  Evaluating AQP query 197: SELECT AVG(distance) FROM flights WHERE dest = 'HNL' and dep_delay >= 1056.00 and dep_delay < 1174.00;
+2025-10-10 09:45:31,408 [DEBUG]  		computed expectation in 0.0448152270000719 secs.
+2025-10-10 09:45:31,408 [DEBUG]  		average expectation: 2285.1318474592063 for [('flights', 'distance')]
+2025-10-10 09:45:31,408 [INFO ]  		total_time:                     0.045011038000666304 secs
+2025-10-10 09:45:31,408 [INFO ]  		predicted:                      2285.1318474592063
+2025-10-10 09:45:31,408 [INFO ]  		true:                           2409.0000000000000000
+2025-10-10 09:45:31,408 [INFO ]  		relative_error:                 5.14%
+2025-10-10 09:45:31,409 [INFO ]  Evaluating AQP query 198: SELECT AVG(arr_delay) FROM flights WHERE origin = 'CDV' and dep_delay > 318.00 and dep_delay <= 882.00;
+2025-10-10 09:45:31,458 [DEBUG]  		computed expectation in 0.048146929999347776 secs.
+2025-10-10 09:45:31,458 [DEBUG]  		average expectation: 362.00000000000006 for [('flights', 'arr_delay')]
+2025-10-10 09:45:31,458 [INFO ]  		total_time:                     0.04833931100074551 secs
+2025-10-10 09:45:31,458 [INFO ]  		predicted:                      362.00000000000006
+2025-10-10 09:45:31,458 [INFO ]  		true:                           362.0000000000000000
+2025-10-10 09:45:31,458 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:31,458 [INFO ]  Evaluating AQP query 199: SELECT AVG(arr_delay) FROM flights WHERE origin = 'MDT' and distance > 1207.00 and distance < 1607.00;
+2025-10-10 09:45:31,513 [DEBUG]  		computed expectation in 0.053778937999595655 secs.
+2025-10-10 09:45:31,513 [DEBUG]  		average expectation: 20.16279069767442 for [('flights', 'arr_delay')]
+2025-10-10 09:45:31,514 [INFO ]  		total_time:                     0.053988809000657056 secs
+2025-10-10 09:45:31,514 [INFO ]  		predicted:                      20.16279069767442
+2025-10-10 09:45:31,514 [INFO ]  		true:                           20.1627906976744186
+2025-10-10 09:45:31,514 [INFO ]  		relative_error:                 0.00%
+2025-10-10 09:45:31,529 [INFO ]  Saving results to ./baselines/aqp/results/deepDB/aqp_test_queries_BSPN.csv
+
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e37508c90>] [5000000.0, 9.540000000000003e-05]
+[5000000.0, 0.04688705425278848] 234435.2712639424 5000000.0 *  * E(1* 1_{flights.year_date=2013 Λ flights.dep_delay>=-36.00 Λ flights.dep_delay<161.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e3755df10>] [5000000.0, 0.04688705425278848]
+[5000000.0, 0.001588103557065745] 7940.517785328725 5000000.0 *  * E(1* 1_{flights.year_date=2001 Λ flights.air_time>=213.00 Λ flights.air_time<253.00 Λ flights.flights_nn IS NOT NULL})
+factors, factor_values: [5000000.0, <ensemble_compilation.probabilistic_query.IndicatorExpectation object at 0x7f4e374bedd0>] [5000000.0, 0.001588103557065745]

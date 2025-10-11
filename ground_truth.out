@@ -1,0 +1,814 @@
+2025-10-10 09:04:31,521 [DEBUG]  Computing ground truth for AQP query 0: SELECT COUNT(*) FROM flights WHERE year_date = 2005 and origin = 'ACT' and dep_delay >= 22.00 and dep_delay <= 888.00;
+Traceback (most recent call last):
+  File "maqp.py", line 266, in <module>
+    compute_ground_truth(args.target_path, args.database_name, query_filename=args.query_file_location)
+  File "/home/qym/zhb/1-SIGMOD/FAAQP-master/evaluation/aqp_evaluation.py", line 55, in compute_ground_truth
+    rows = db_connection.get_result_set(query_str)
+  File "/home/qym/zhb/1-SIGMOD/FAAQP-master/ensemble_compilation/physical_db.py", line 77, in get_result_set
+    database=self.db)
+  File "/home/qym/anaconda3/envs/python37/lib/python3.7/site-packages/psycopg2/__init__.py", line 126, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+psycopg2.OperationalError: FATAL:  database "flights_origin" does not exist
+
+2025-10-10 09:05:13,838 [DEBUG]  Computing ground truth for AQP query 0: SELECT COUNT(*) FROM flights WHERE year_date = 2005 and origin = 'ACT' and dep_delay >= 22.00 and dep_delay <= 888.00;
+2025-10-10 09:05:16,860 [INFO ]  		total time for query execution: 3.02144712900008 secs
+2025-10-10 09:05:16,860 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:16,860 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:16,860 [DEBUG]  Computing ground truth for AQP query 1: SELECT COUNT(*) FROM flights WHERE year_date = 2007 and air_time > 108.00 and air_time <= 474.00;
+2025-10-10 09:05:17,202 [INFO ]  		total time for query execution: 0.3412948219993268 secs
+2025-10-10 09:05:17,202 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:17,202 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:17,202 [DEBUG]  Computing ground truth for AQP query 2: SELECT COUNT(*) FROM flights WHERE distance >= 2745.0 and distance < 2928.0;
+2025-10-10 09:05:17,508 [INFO ]  		total time for query execution: 0.3060133010003483 secs
+2025-10-10 09:05:17,509 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:17,509 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:17,509 [DEBUG]  Computing ground truth for AQP query 3: SELECT COUNT(*) FROM flights WHERE origin = 'DCA' and year_date = 2008 and air_time >= 109.00 and air_time < 259.00;
+2025-10-10 09:05:17,848 [INFO ]  		total time for query execution: 0.3391659200005961 secs
+2025-10-10 09:05:17,848 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:17,849 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:17,849 [DEBUG]  Computing ground truth for AQP query 4: SELECT COUNT(*) FROM flights WHERE dest = 'CLD' and air_time >= -29.00 and air_time < 580.00;
+2025-10-10 09:05:18,228 [INFO ]  		total time for query execution: 0.3796198629988794 secs
+2025-10-10 09:05:18,229 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:18,229 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:18,229 [DEBUG]  Computing ground truth for AQP query 5: SELECT COUNT(*) FROM flights WHERE origin = 'ATL' and arr_delay >= -37.00 and arr_delay <= 906.00;
+2025-10-10 09:05:18,615 [INFO ]  		total time for query execution: 0.38613411000005726 secs
+2025-10-10 09:05:18,615 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:18,616 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:18,616 [DEBUG]  Computing ground truth for AQP query 6: SELECT COUNT(*) FROM flights WHERE air_time >= -356.00 and air_time <= 295.00;
+2025-10-10 09:05:19,045 [INFO ]  		total time for query execution: 0.4290372369996476 secs
+2025-10-10 09:05:19,045 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:19,045 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:19,046 [DEBUG]  Computing ground truth for AQP query 7: SELECT COUNT(*) FROM flights WHERE origin = 'RSW' and dep_delay >= -62.00 and dep_delay <= 442.00;
+2025-10-10 09:05:19,410 [INFO ]  		total time for query execution: 0.36463737100166327 secs
+2025-10-10 09:05:19,411 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:19,411 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:19,411 [DEBUG]  Computing ground truth for AQP query 8: SELECT COUNT(*) FROM flights WHERE taxi_in >= 116.00 and taxi_in < 1436.00;
+2025-10-10 09:05:19,699 [INFO ]  		total time for query execution: 0.28805640599966864 secs
+2025-10-10 09:05:19,699 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:19,699 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:19,699 [DEBUG]  Computing ground truth for AQP query 9: SELECT COUNT(*) FROM flights WHERE year_date = 1999 and taxi_out > 61.00 and taxi_out < 92.00;
+2025-10-10 09:05:19,979 [INFO ]  		total time for query execution: 0.2795743019996735 secs
+2025-10-10 09:05:19,979 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:19,979 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:19,979 [DEBUG]  Computing ground truth for AQP query 10: SELECT COUNT(*) FROM flights WHERE distance >= 1164.00 and distance <= 2239.00;
+2025-10-10 09:05:20,316 [INFO ]  		total time for query execution: 0.3361993190010253 secs
+2025-10-10 09:05:20,316 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:20,316 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:20,316 [DEBUG]  Computing ground truth for AQP query 11: SELECT COUNT(*) FROM flights WHERE arr_delay >= 164.0 and arr_delay < 328.0;
+2025-10-10 09:05:20,610 [INFO ]  		total time for query execution: 0.2939049439992232 secs
+2025-10-10 09:05:20,610 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:20,610 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:20,611 [DEBUG]  Computing ground truth for AQP query 12: SELECT COUNT(*) FROM flights WHERE distance >= 1417.00 and distance <= 1640.00;
+2025-10-10 09:05:20,929 [INFO ]  		total time for query execution: 0.3180314159999398 secs
+2025-10-10 09:05:20,929 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:20,929 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:20,929 [DEBUG]  Computing ground truth for AQP query 13: SELECT COUNT(*) FROM flights WHERE origin = 'LAN' and taxi_in >= 35.00 and taxi_in < 525.00;
+2025-10-10 09:05:21,211 [INFO ]  		total time for query execution: 0.28127241099900857 secs
+2025-10-10 09:05:21,211 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:21,211 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:21,211 [DEBUG]  Computing ground truth for AQP query 14: SELECT COUNT(*) FROM flights WHERE dest = 'BTV' and arr_delay > 166.00 and arr_delay <= 540.00;
+2025-10-10 09:05:21,507 [INFO ]  		total time for query execution: 0.2956960279989289 secs
+2025-10-10 09:05:21,507 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:21,507 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:21,507 [DEBUG]  Computing ground truth for AQP query 15: SELECT COUNT(*) FROM flights WHERE distance > 1236.00 and distance < 1488.00;
+2025-10-10 09:05:21,822 [INFO ]  		total time for query execution: 0.3150155029998132 secs
+2025-10-10 09:05:21,823 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:21,823 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:21,823 [DEBUG]  Computing ground truth for AQP query 16: SELECT COUNT(*) FROM flights WHERE year_date = 1999 and distance > 293.00 and distance <= 521.00;
+2025-10-10 09:05:22,184 [INFO ]  		total time for query execution: 0.36082963199987717 secs
+2025-10-10 09:05:22,184 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:22,184 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:22,184 [DEBUG]  Computing ground truth for AQP query 17: SELECT COUNT(*) FROM flights WHERE distance >= 274.00 and distance < 650.00;
+2025-10-10 09:05:22,587 [INFO ]  		total time for query execution: 0.40208683000128076 secs
+2025-10-10 09:05:22,587 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:22,587 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:22,587 [DEBUG]  Computing ground truth for AQP query 18: SELECT COUNT(*) FROM flights WHERE dest = 'SMX' and air_time >= -690.00 and air_time < 275.00;
+2025-10-10 09:05:22,971 [INFO ]  		total time for query execution: 0.3831569499998295 secs
+2025-10-10 09:05:22,971 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:22,971 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:22,971 [DEBUG]  Computing ground truth for AQP query 19: SELECT COUNT(*) FROM flights WHERE year_date = 2003 and arr_delay > -23.00 and arr_delay <= 748.00;
+2025-10-10 09:05:23,326 [INFO ]  		total time for query execution: 0.3546840400013025 secs
+2025-10-10 09:05:23,326 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:23,326 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:23,326 [DEBUG]  Computing ground truth for AQP query 20: SELECT COUNT(*) FROM flights WHERE dest = 'MDT' and taxi_out >= 14.00 and taxi_out <= 59.00;
+2025-10-10 09:05:23,662 [INFO ]  		total time for query execution: 0.335372853998706 secs
+2025-10-10 09:05:23,662 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:23,662 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:23,662 [DEBUG]  Computing ground truth for AQP query 21: SELECT COUNT(*) FROM flights WHERE origin = 'BOI' and dep_delay > 327.00 and dep_delay < 457.00;
+2025-10-10 09:05:23,938 [INFO ]  		total time for query execution: 0.2755003330003092 secs
+2025-10-10 09:05:23,938 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:23,938 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:23,938 [DEBUG]  Computing ground truth for AQP query 22: SELECT COUNT(*) FROM flights WHERE dest = 'MBS' and taxi_in >= 14.00 and taxi_in <= 548.00;
+2025-10-10 09:05:24,224 [INFO ]  		total time for query execution: 0.2850096759993903 secs
+2025-10-10 09:05:24,224 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:24,224 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:24,224 [DEBUG]  Computing ground truth for AQP query 23: SELECT COUNT(*) FROM flights WHERE origin = 'BTR' and dep_delay > 189.00 and dep_delay < 741.00;
+2025-10-10 09:05:24,496 [INFO ]  		total time for query execution: 0.2716474900007597 secs
+2025-10-10 09:05:24,496 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:24,496 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:24,496 [DEBUG]  Computing ground truth for AQP query 24: SELECT COUNT(*) FROM flights WHERE dest = 'PVD' and taxi_out > 177.00 and taxi_out < 415.00;
+2025-10-10 09:05:24,768 [INFO ]  		total time for query execution: 0.2711283819990058 secs
+2025-10-10 09:05:24,768 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:24,768 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:24,768 [DEBUG]  Computing ground truth for AQP query 25: SELECT COUNT(*) FROM flights WHERE arr_delay >= 341.00 and arr_delay < 694.00;
+2025-10-10 09:05:25,056 [INFO ]  		total time for query execution: 0.28806810100104485 secs
+2025-10-10 09:05:25,056 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:25,056 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:25,057 [DEBUG]  Computing ground truth for AQP query 26: SELECT COUNT(*) FROM flights WHERE year_date = 1998 and distance >= 1694.00 and distance <= 1882.00;
+2025-10-10 09:05:25,366 [INFO ]  		total time for query execution: 0.30919173800066346 secs
+2025-10-10 09:05:25,366 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:25,366 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:25,366 [DEBUG]  Computing ground truth for AQP query 27: SELECT COUNT(*) FROM flights WHERE year_date = 1998 and dep_delay >= -44.00 and dep_delay <= 697.00;
+2025-10-10 09:05:25,709 [INFO ]  		total time for query execution: 0.3429220580001129 secs
+2025-10-10 09:05:25,710 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:25,710 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:25,710 [DEBUG]  Computing ground truth for AQP query 28: SELECT COUNT(*) FROM flights WHERE arr_delay >= -40.00 and arr_delay <= 1508.00;
+2025-10-10 09:05:26,137 [INFO ]  		total time for query execution: 0.427366850000908 secs
+2025-10-10 09:05:26,138 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:26,138 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:26,138 [DEBUG]  Computing ground truth for AQP query 29: SELECT COUNT(*) FROM flights WHERE dep_delay > -16.00 and dep_delay <= 1259.00;
+2025-10-10 09:05:26,552 [INFO ]  		total time for query execution: 0.41362098900026467 secs
+2025-10-10 09:05:26,552 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:26,552 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:26,552 [DEBUG]  Computing ground truth for AQP query 30: SELECT COUNT(*) FROM flights WHERE origin = 'MDT' and distance > 1207.00 and distance < 1607.00;
+2025-10-10 09:05:26,871 [INFO ]  		total time for query execution: 0.3190837849997479 secs
+2025-10-10 09:05:26,872 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:26,872 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:26,872 [DEBUG]  Computing ground truth for AQP query 31: SELECT COUNT(*) FROM flights WHERE taxi_out >= 12.00 and taxi_out <= 143.00;
+2025-10-10 09:05:27,247 [INFO ]  		total time for query execution: 0.3750296159996651 secs
+2025-10-10 09:05:27,247 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:27,247 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:27,247 [DEBUG]  Computing ground truth for AQP query 32: SELECT COUNT(*) FROM flights WHERE dest = 'TPA' and arr_delay > 319.00 and arr_delay < 486.00;
+2025-10-10 09:05:27,539 [INFO ]  		total time for query execution: 0.29156653599966376 secs
+2025-10-10 09:05:27,539 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:27,540 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:27,540 [DEBUG]  Computing ground truth for AQP query 33: SELECT COUNT(*) FROM flights WHERE air_time >= 384.00 and air_time < 510.00;
+2025-10-10 09:05:27,848 [INFO ]  		total time for query execution: 0.30781324899908213 secs
+2025-10-10 09:05:27,848 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:27,848 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:27,848 [DEBUG]  Computing ground truth for AQP query 34: SELECT COUNT(*) FROM flights WHERE dest = 'BTM' and arr_delay >= -55.00 and arr_delay <= 12.00;
+2025-10-10 09:05:28,226 [INFO ]  		total time for query execution: 0.3778751680001733 secs
+2025-10-10 09:05:28,226 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:28,227 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:28,227 [DEBUG]  Computing ground truth for AQP query 35: SELECT COUNT(*) FROM flights WHERE dep_delay > 173.00 and dep_delay < 449.00;
+2025-10-10 09:05:28,502 [INFO ]  		total time for query execution: 0.2752990889985085 secs
+2025-10-10 09:05:28,502 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:28,503 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:28,503 [DEBUG]  Computing ground truth for AQP query 36: SELECT COUNT(*) FROM flights WHERE year_date = 2006 and arr_delay >= -32.00 and arr_delay <= 494.00;
+2025-10-10 09:05:28,870 [INFO ]  		total time for query execution: 0.36735802900147974 secs
+2025-10-10 09:05:28,870 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:28,871 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:28,871 [DEBUG]  Computing ground truth for AQP query 37: SELECT COUNT(*) FROM flights WHERE year_date = 2005 and arr_delay >= -81.00 and arr_delay <= 1535.00;
+2025-10-10 09:05:29,233 [INFO ]  		total time for query execution: 0.3623171760009427 secs
+2025-10-10 09:05:29,233 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:29,234 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:29,234 [DEBUG]  Computing ground truth for AQP query 38: SELECT COUNT(*) FROM flights WHERE arr_delay > -20.00 and arr_delay < 934.00;
+2025-10-10 09:05:29,655 [INFO ]  		total time for query execution: 0.4206819439987157 secs
+2025-10-10 09:05:29,655 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:29,655 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:29,655 [DEBUG]  Computing ground truth for AQP query 39: SELECT COUNT(*) FROM flights WHERE origin = 'SFO' and dep_delay > -17.00 and dep_delay < 97.00;
+2025-10-10 09:05:30,021 [INFO ]  		total time for query execution: 0.3655724290001672 secs
+2025-10-10 09:05:30,021 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:30,021 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:30,021 [DEBUG]  Computing ground truth for AQP query 40: SELECT COUNT(*) FROM flights WHERE dest = 'WYS' and distance > 154.00 and distance < 1987.00;
+2025-10-10 09:05:30,415 [INFO ]  		total time for query execution: 0.3936923809997097 secs
+2025-10-10 09:05:30,415 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:30,416 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:30,416 [DEBUG]  Computing ground truth for AQP query 41: SELECT COUNT(*) FROM flights WHERE arr_delay > 369.00 and arr_delay <= 671.00;
+2025-10-10 09:05:30,708 [INFO ]  		total time for query execution: 0.2924763660012104 secs
+2025-10-10 09:05:30,708 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:30,709 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:30,709 [DEBUG]  Computing ground truth for AQP query 42: SELECT COUNT(*) FROM flights WHERE dest = 'BTM' and air_time > 32.00 and air_time < 580.00;
+2025-10-10 09:05:31,092 [INFO ]  		total time for query execution: 0.38347163499929593 secs
+2025-10-10 09:05:31,093 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:31,093 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:31,093 [DEBUG]  Computing ground truth for AQP query 43: SELECT COUNT(*) FROM flights WHERE dest = 'COS' and arr_delay >= 148.00 and arr_delay < 920.00;
+2025-10-10 09:05:31,386 [INFO ]  		total time for query execution: 0.2928310059996875 secs
+2025-10-10 09:05:31,386 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:31,386 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:31,386 [DEBUG]  Computing ground truth for AQP query 44: SELECT COUNT(*) FROM flights WHERE dest = 'HNL' and dep_delay >= 1056.00 and dep_delay < 1174.00;
+2025-10-10 09:05:31,660 [INFO ]  		total time for query execution: 0.2737803529998928 secs
+2025-10-10 09:05:31,660 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:31,661 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:31,661 [DEBUG]  Computing ground truth for AQP query 45: SELECT COUNT(*) FROM flights WHERE origin = 'MTJ' and distance >= 1318.00 and distance <= 2237.00;
+2025-10-10 09:05:31,980 [INFO ]  		total time for query execution: 0.31917207400147163 secs
+2025-10-10 09:05:31,980 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:31,980 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:31,980 [DEBUG]  Computing ground truth for AQP query 46: SELECT COUNT(*) FROM flights WHERE arr_delay >= 425.00 and arr_delay < 444.00;
+2025-10-10 09:05:32,270 [INFO ]  		total time for query execution: 0.2897711250006978 secs
+2025-10-10 09:05:32,271 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:32,271 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:32,271 [DEBUG]  Computing ground truth for AQP query 47: SELECT COUNT(*) FROM flights WHERE year_date = 1999 and arr_delay > 201.00 and arr_delay < 570.00;
+2025-10-10 09:05:32,563 [INFO ]  		total time for query execution: 0.29189900899837085 secs
+2025-10-10 09:05:32,563 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:32,563 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:32,563 [DEBUG]  Computing ground truth for AQP query 48: SELECT COUNT(*) FROM flights WHERE dest = 'BDL' and taxi_out >= 28.00 and taxi_out <= 39.00;
+2025-10-10 09:05:32,845 [INFO ]  		total time for query execution: 0.28158716700090736 secs
+2025-10-10 09:05:32,845 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:32,845 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:32,845 [DEBUG]  Computing ground truth for AQP query 49: SELECT COUNT(*) FROM flights WHERE origin = 'DTW' and dest = 'PHL' and dep_delay > 743.00 and dep_delay <= 828.00;
+2025-10-10 09:05:33,123 [INFO ]  		total time for query execution: 0.2778844019994722 secs
+2025-10-10 09:05:33,124 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:33,124 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:33,124 [DEBUG]  Computing ground truth for AQP query 50: SELECT COUNT(*) FROM flights WHERE year_date = 2004 and taxi_in >= 37.00 and taxi_in < 80.00;
+2025-10-10 09:05:33,415 [INFO ]  		total time for query execution: 0.2901312499998312 secs
+2025-10-10 09:05:33,415 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:33,415 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:33,415 [DEBUG]  Computing ground truth for AQP query 51: SELECT COUNT(*) FROM flights WHERE dest = 'MEI' and arr_delay > -45.00 and arr_delay <= 562.00;
+2025-10-10 09:05:33,796 [INFO ]  		total time for query execution: 0.3810536000000866 secs
+2025-10-10 09:05:33,796 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:33,797 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:33,797 [DEBUG]  Computing ground truth for AQP query 52: SELECT COUNT(*) FROM flights WHERE arr_delay >= 213.00 and arr_delay <= 505.00;
+2025-10-10 09:05:34,090 [INFO ]  		total time for query execution: 0.2928675889997976 secs
+2025-10-10 09:05:34,090 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:34,090 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:34,090 [DEBUG]  Computing ground truth for AQP query 53: SELECT COUNT(*) FROM flights WHERE year_date = 2008 and taxi_in >= 2.00 and taxi_in < 818.00;
+2025-10-10 09:05:34,450 [INFO ]  		total time for query execution: 0.35981055299998843 secs
+2025-10-10 09:05:34,450 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:34,450 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:34,451 [DEBUG]  Computing ground truth for AQP query 54: SELECT COUNT(*) FROM flights WHERE year_date = 2001 and air_time > 222.00 and air_time < 409.00;
+2025-10-10 09:05:34,754 [INFO ]  		total time for query execution: 0.3030108269995253 secs
+2025-10-10 09:05:34,754 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:34,754 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:34,754 [DEBUG]  Computing ground truth for AQP query 55: SELECT COUNT(*) FROM flights WHERE origin = 'BGR' and arr_delay >= 143.00 and arr_delay < 348.00;
+2025-10-10 09:05:35,051 [INFO ]  		total time for query execution: 0.29715259600016 secs
+2025-10-10 09:05:35,052 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:35,052 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:35,052 [DEBUG]  Computing ground truth for AQP query 56: SELECT COUNT(*) FROM flights WHERE year_date = 2006 and taxi_out > 112.00 and taxi_out < 274.00;
+2025-10-10 09:05:35,324 [INFO ]  		total time for query execution: 0.27180921100080013 secs
+2025-10-10 09:05:35,324 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:35,324 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:35,324 [DEBUG]  Computing ground truth for AQP query 57: SELECT COUNT(*) FROM flights WHERE air_time >= 385.00 and air_time <= 606.00;
+2025-10-10 09:05:35,620 [INFO ]  		total time for query execution: 0.2957074099995225 secs
+2025-10-10 09:05:35,621 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:35,621 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:35,621 [DEBUG]  Computing ground truth for AQP query 58: SELECT COUNT(*) FROM flights WHERE dest = 'PSE' and dep_delay > -1197.00 and dep_delay < 496.00;
+2025-10-10 09:05:35,986 [INFO ]  		total time for query execution: 0.36557801399976597 secs
+2025-10-10 09:05:35,987 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:35,987 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:35,987 [DEBUG]  Computing ground truth for AQP query 59: SELECT COUNT(*) FROM flights WHERE origin = 'MOB' and dep_delay >= 11.00 and dep_delay < 445.00;
+2025-10-10 09:05:36,283 [INFO ]  		total time for query execution: 0.2963209179997648 secs
+2025-10-10 09:05:36,284 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:36,284 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:36,284 [DEBUG]  Computing ground truth for AQP query 60: SELECT COUNT(*) FROM flights WHERE dest = 'CEC' and year_date = 2008 and arr_delay > 286.00 and arr_delay < 904.00;
+2025-10-10 09:05:36,576 [INFO ]  		total time for query execution: 0.2915372389998083 secs
+2025-10-10 09:05:36,576 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:36,576 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:36,576 [DEBUG]  Computing ground truth for AQP query 61: SELECT COUNT(*) FROM flights WHERE dest = 'CMH' and dep_delay > 263.00 and dep_delay < 949.00;
+2025-10-10 09:05:36,849 [INFO ]  		total time for query execution: 0.27301067099870124 secs
+2025-10-10 09:05:36,849 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:36,850 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:36,850 [DEBUG]  Computing ground truth for AQP query 62: SELECT COUNT(*) FROM flights WHERE arr_delay >= 614.00 and arr_delay < 793.00;
+2025-10-10 09:05:37,142 [INFO ]  		total time for query execution: 0.29208542900050816 secs
+2025-10-10 09:05:37,142 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:37,142 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:37,142 [DEBUG]  Computing ground truth for AQP query 63: SELECT COUNT(*) FROM flights WHERE year_date = 2008 and arr_delay >= -34.00 and arr_delay <= 996.00;
+2025-10-10 09:05:37,510 [INFO ]  		total time for query execution: 0.36790637400008563 secs
+2025-10-10 09:05:37,511 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:37,511 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:37,511 [DEBUG]  Computing ground truth for AQP query 64: SELECT COUNT(*) FROM flights WHERE taxi_out >= 20.0 and taxi_out < 30.0;
+2025-10-10 09:05:37,821 [INFO ]  		total time for query execution: 0.30970917500053474 secs
+2025-10-10 09:05:37,821 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:37,821 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:37,821 [DEBUG]  Computing ground truth for AQP query 65: SELECT COUNT(*) FROM flights WHERE dep_delay >= 345.00 and dep_delay <= 395.00;
+2025-10-10 09:05:38,099 [INFO ]  		total time for query execution: 0.27704398299829336 secs
+2025-10-10 09:05:38,099 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:38,099 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:38,099 [DEBUG]  Computing ground truth for AQP query 66: SELECT COUNT(*) FROM flights WHERE year_date = 2004 and dest = 'GEG' and dep_delay >= -3.00 and dep_delay < 918.00;
+2025-10-10 09:05:38,428 [INFO ]  		total time for query execution: 0.3291173620000336 secs
+2025-10-10 09:05:38,429 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:38,429 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:38,429 [DEBUG]  Computing ground truth for AQP query 67: SELECT COUNT(*) FROM flights WHERE dep_delay > 498.00 and dep_delay <= 780.00;
+2025-10-10 09:05:38,715 [INFO ]  		total time for query execution: 0.28519547100040654 secs
+2025-10-10 09:05:38,715 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:38,715 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:38,715 [DEBUG]  Computing ground truth for AQP query 68: SELECT COUNT(*) FROM flights WHERE distance >= 571.00 and distance <= 868.00;
+2025-10-10 09:05:39,082 [INFO ]  		total time for query execution: 0.36717336299989256 secs
+2025-10-10 09:05:39,083 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:39,083 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:39,083 [DEBUG]  Computing ground truth for AQP query 69: SELECT COUNT(*) FROM flights WHERE year_date = 2002 and air_time >= 14.00 and air_time <= 376.00;
+2025-10-10 09:05:39,446 [INFO ]  		total time for query execution: 0.3634700670008897 secs
+2025-10-10 09:05:39,447 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:39,447 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:39,447 [DEBUG]  Computing ground truth for AQP query 70: SELECT COUNT(*) FROM flights WHERE dest = 'HNL' and dep_delay > 850.00 and dep_delay <= 886.00;
+2025-10-10 09:05:39,721 [INFO ]  		total time for query execution: 0.2742513150005834 secs
+2025-10-10 09:05:39,722 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:39,722 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:39,722 [DEBUG]  Computing ground truth for AQP query 71: SELECT COUNT(*) FROM flights WHERE origin = 'STL' and air_time > 211.00 and air_time <= 533.00;
+2025-10-10 09:05:40,030 [INFO ]  		total time for query execution: 0.3081844540010934 secs
+2025-10-10 09:05:40,030 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:40,031 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:40,031 [DEBUG]  Computing ground truth for AQP query 72: SELECT COUNT(*) FROM flights WHERE origin = 'GUC' and air_time >= -35.00 and air_time < 420.00;
+2025-10-10 09:05:40,415 [INFO ]  		total time for query execution: 0.38424237099934544 secs
+2025-10-10 09:05:40,415 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:40,416 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:40,416 [DEBUG]  Computing ground truth for AQP query 73: SELECT COUNT(*) FROM flights WHERE dest = 'DTW' and distance >= 1256.00 and distance < 2615.00;
+2025-10-10 09:05:40,741 [INFO ]  		total time for query execution: 0.324868259998766 secs
+2025-10-10 09:05:40,741 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:40,741 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:40,741 [DEBUG]  Computing ground truth for AQP query 74: SELECT COUNT(*) FROM flights WHERE air_time >= 134.00 and air_time <= 245.00;
+2025-10-10 09:05:41,079 [INFO ]  		total time for query execution: 0.33734654299951217 secs
+2025-10-10 09:05:41,079 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:41,079 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:41,079 [DEBUG]  Computing ground truth for AQP query 75: SELECT COUNT(*) FROM flights WHERE air_time >= 241.00 and air_time < 267.00;
+2025-10-10 09:05:41,387 [INFO ]  		total time for query execution: 0.30809856899941224 secs
+2025-10-10 09:05:41,387 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:41,387 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:41,388 [DEBUG]  Computing ground truth for AQP query 76: SELECT COUNT(*) FROM flights WHERE origin = 'EYW' and arr_delay > -88.00 and arr_delay <= 115.00;
+2025-10-10 09:05:41,779 [INFO ]  		total time for query execution: 0.39160402699963015 secs
+2025-10-10 09:05:41,779 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:41,780 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:41,780 [DEBUG]  Computing ground truth for AQP query 77: SELECT COUNT(*) FROM flights WHERE year_date = 2011 and dep_delay >= -35.00 and dep_delay <= 567.00;
+2025-10-10 09:05:42,131 [INFO ]  		total time for query execution: 0.3508193220004614 secs
+2025-10-10 09:05:42,131 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:42,131 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:42,131 [DEBUG]  Computing ground truth for AQP query 78: SELECT COUNT(*) FROM flights WHERE dest = 'ECP' and dep_delay >= 184.00 and dep_delay < 676.00;
+2025-10-10 09:05:42,414 [INFO ]  		total time for query execution: 0.2831112409985508 secs
+2025-10-10 09:05:42,414 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:42,415 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:42,415 [DEBUG]  Computing ground truth for AQP query 79: SELECT COUNT(*) FROM flights WHERE distance > 148.00 and distance < 282.00;
+2025-10-10 09:05:42,786 [INFO ]  		total time for query execution: 0.3715157700007694 secs
+2025-10-10 09:05:42,787 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:42,787 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:42,787 [DEBUG]  Computing ground truth for AQP query 80: SELECT COUNT(*) FROM flights WHERE air_time > 35.00 and air_time < 600.00;
+2025-10-10 09:05:43,211 [INFO ]  		total time for query execution: 0.4236844700008078 secs
+2025-10-10 09:05:43,211 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:43,211 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:43,211 [DEBUG]  Computing ground truth for AQP query 81: SELECT COUNT(*) FROM flights WHERE distance >= 1986.00 and distance <= 2089.00;
+2025-10-10 09:05:43,514 [INFO ]  		total time for query execution: 0.3024385440003243 secs
+2025-10-10 09:05:43,514 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:43,514 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:43,514 [DEBUG]  Computing ground truth for AQP query 82: SELECT COUNT(*) FROM flights WHERE distance > 189.00 and distance <= 413.00;
+2025-10-10 09:05:43,903 [INFO ]  		total time for query execution: 0.3890561219996016 secs
+2025-10-10 09:05:43,904 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:43,904 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:43,904 [DEBUG]  Computing ground truth for AQP query 83: SELECT COUNT(*) FROM flights WHERE dep_delay > 181.00 and dep_delay <= 649.00;
+2025-10-10 09:05:44,190 [INFO ]  		total time for query execution: 0.2859476800003904 secs
+2025-10-10 09:05:44,190 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:44,190 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:44,191 [DEBUG]  Computing ground truth for AQP query 84: SELECT COUNT(*) FROM flights WHERE origin = 'LGB' and air_time > -394.00 and air_time <= 415.00;
+2025-10-10 09:05:44,574 [INFO ]  		total time for query execution: 0.3834492460009642 secs
+2025-10-10 09:05:44,575 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:44,575 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:44,575 [DEBUG]  Computing ground truth for AQP query 85: SELECT COUNT(*) FROM flights WHERE dest = 'ILG' and dep_delay > 440.00 and dep_delay <= 872.00;
+2025-10-10 09:05:44,849 [INFO ]  		total time for query execution: 0.27378548799970304 secs
+2025-10-10 09:05:44,849 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:44,849 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:44,849 [DEBUG]  Computing ground truth for AQP query 86: SELECT COUNT(*) FROM flights WHERE dest = 'HPN' and air_time > 160.00 and air_time <= 228.00;
+2025-10-10 09:05:45,162 [INFO ]  		total time for query execution: 0.31277513000168256 secs
+2025-10-10 09:05:45,162 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:45,163 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:45,163 [DEBUG]  Computing ground truth for AQP query 87: SELECT COUNT(*) FROM flights WHERE origin = 'PIH' and air_time >= -522.00 and air_time < 572.00;
+2025-10-10 09:05:45,553 [INFO ]  		total time for query execution: 0.3904442229995766 secs
+2025-10-10 09:05:45,553 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:45,554 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:45,554 [DEBUG]  Computing ground truth for AQP query 88: SELECT COUNT(*) FROM flights WHERE year_date = 2007 and distance > 103.00 and distance < 332.00;
+2025-10-10 09:05:45,916 [INFO ]  		total time for query execution: 0.3624069790002977 secs
+2025-10-10 09:05:45,917 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:45,917 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:45,917 [DEBUG]  Computing ground truth for AQP query 89: SELECT COUNT(*) FROM flights WHERE dest = 'ROA' and dep_delay >= 331.00 and dep_delay < 923.00;
+2025-10-10 09:05:46,188 [INFO ]  		total time for query execution: 0.2714816970001266 secs
+2025-10-10 09:05:46,189 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:46,189 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:46,189 [DEBUG]  Computing ground truth for AQP query 90: SELECT COUNT(*) FROM flights WHERE air_time > 251.00 and air_time <= 434.00;
+2025-10-10 09:05:46,491 [INFO ]  		total time for query execution: 0.30198815500079945 secs
+2025-10-10 09:05:46,491 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:46,491 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:46,491 [DEBUG]  Computing ground truth for AQP query 91: SELECT COUNT(*) FROM flights WHERE air_time >= 360.0 and air_time < 405.0;
+2025-10-10 09:05:46,788 [INFO ]  		total time for query execution: 0.29631138300101156 secs
+2025-10-10 09:05:46,788 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:46,788 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:46,788 [DEBUG]  Computing ground truth for AQP query 92: SELECT COUNT(*) FROM flights WHERE origin = 'SLE' and taxi_in >= 11.00 and taxi_in < 88.00;
+2025-10-10 09:05:47,080 [INFO ]  		total time for query execution: 0.29172546900008456 secs
+2025-10-10 09:05:47,080 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:47,080 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:47,080 [DEBUG]  Computing ground truth for AQP query 93: SELECT COUNT(*) FROM flights WHERE origin = 'HSV' and year_date = 2000 and dep_delay >= -13.00 and dep_delay <= 955.00;
+2025-10-10 09:05:47,442 [INFO ]  		total time for query execution: 0.3619913809998252 secs
+2025-10-10 09:05:47,443 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:47,443 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:47,443 [DEBUG]  Computing ground truth for AQP query 94: SELECT COUNT(*) FROM flights WHERE dest = 'FAT' and arr_delay >= 329.00 and arr_delay < 882.00;
+2025-10-10 09:05:47,736 [INFO ]  		total time for query execution: 0.29282853299991984 secs
+2025-10-10 09:05:47,736 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:47,736 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:47,736 [DEBUG]  Computing ground truth for AQP query 95: SELECT COUNT(*) FROM flights WHERE taxi_out >= 0.0 and taxi_out < 10.0;
+2025-10-10 09:05:48,089 [INFO ]  		total time for query execution: 0.352490860999751 secs
+2025-10-10 09:05:48,089 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:48,089 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:48,090 [DEBUG]  Computing ground truth for AQP query 96: SELECT COUNT(*) FROM flights WHERE taxi_out > 147.00 and taxi_out < 179.00;
+2025-10-10 09:05:48,365 [INFO ]  		total time for query execution: 0.27556733500023256 secs
+2025-10-10 09:05:48,365 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:48,366 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:48,366 [DEBUG]  Computing ground truth for AQP query 97: SELECT COUNT(*) FROM flights WHERE origin = 'MCI' and dep_delay > 129.00 and dep_delay < 396.00;
+2025-10-10 09:05:48,642 [INFO ]  		total time for query execution: 0.2756750410007953 secs
+2025-10-10 09:05:48,642 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:48,642 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:48,642 [DEBUG]  Computing ground truth for AQP query 98: SELECT COUNT(*) FROM flights WHERE year_date = 2013 and dep_delay >= -36.00 and dep_delay < 161.00;
+2025-10-10 09:05:48,991 [INFO ]  		total time for query execution: 0.3485911190000479 secs
+2025-10-10 09:05:48,991 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:48,991 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:48,991 [DEBUG]  Computing ground truth for AQP query 99: SELECT COUNT(*) FROM flights WHERE year_date = 2001 and air_time >= 213.00 and air_time < 253.00;
+2025-10-10 09:05:49,295 [INFO ]  		total time for query execution: 0.3040266669995617 secs
+2025-10-10 09:05:49,296 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:49,296 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:49,296 [DEBUG]  Computing ground truth for AQP query 100: SELECT AVG(dep_delay) FROM flights WHERE taxi_out >= 135.00 and taxi_out <= 195.00;
+2025-10-10 09:05:49,627 [INFO ]  		total time for query execution: 0.330585974999849 secs
+2025-10-10 09:05:49,627 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:49,627 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:49,628 [DEBUG]  Computing ground truth for AQP query 101: SELECT AVG(taxi_in) FROM flights WHERE dep_delay > 498.00 and dep_delay <= 780.00;
+2025-10-10 09:05:49,912 [INFO ]  		total time for query execution: 0.2843996279989369 secs
+2025-10-10 09:05:49,912 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:49,913 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:49,913 [DEBUG]  Computing ground truth for AQP query 102: SELECT AVG(arr_delay) FROM flights WHERE dest = 'SJC' and taxi_out >= 113.00 and taxi_out < 325.00;
+2025-10-10 09:05:50,186 [INFO ]  		total time for query execution: 0.2732613999996829 secs
+2025-10-10 09:05:50,186 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:50,187 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:50,187 [DEBUG]  Computing ground truth for AQP query 103: SELECT AVG(arr_delay) FROM flights WHERE taxi_in >= 27.00 and taxi_in <= 548.00;
+2025-10-10 09:05:50,474 [INFO ]  		total time for query execution: 0.2870387300008588 secs
+2025-10-10 09:05:50,474 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:50,474 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:50,474 [DEBUG]  Computing ground truth for AQP query 104: SELECT AVG(arr_delay) FROM flights WHERE air_time > 453.00 and air_time <= 551.00;
+2025-10-10 09:05:50,773 [INFO ]  		total time for query execution: 0.2990122009996412 secs
+2025-10-10 09:05:50,774 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:50,774 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:50,774 [DEBUG]  Computing ground truth for AQP query 105: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2001 and arr_delay > 346.00 and arr_delay < 833.00;
+2025-10-10 09:05:51,069 [INFO ]  		total time for query execution: 0.2944226700001309 secs
+2025-10-10 09:05:51,069 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:51,069 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:51,069 [DEBUG]  Computing ground truth for AQP query 106: SELECT AVG(dep_delay) FROM flights WHERE arr_delay >= 614.00 and arr_delay < 793.00;
+2025-10-10 09:05:51,369 [INFO ]  		total time for query execution: 0.2996608989997185 secs
+2025-10-10 09:05:51,369 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:51,370 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:51,370 [DEBUG]  Computing ground truth for AQP query 107: SELECT AVG(taxi_out) FROM flights WHERE dest = 'ECP' and dep_delay >= 184.00 and dep_delay < 676.00;
+2025-10-10 09:05:51,645 [INFO ]  		total time for query execution: 0.27564244299901475 secs
+2025-10-10 09:05:51,646 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:51,646 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:51,646 [DEBUG]  Computing ground truth for AQP query 108: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2008 and arr_delay > 418.00 and arr_delay < 441.00;
+2025-10-10 09:05:51,945 [INFO ]  		total time for query execution: 0.2984657529996184 secs
+2025-10-10 09:05:51,945 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:51,945 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:51,945 [DEBUG]  Computing ground truth for AQP query 109: SELECT AVG(taxi_in) FROM flights WHERE distance >= 4650.0 and distance < 4836.0;
+2025-10-10 09:05:52,249 [INFO ]  		total time for query execution: 0.3038669180004945 secs
+2025-10-10 09:05:52,249 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:52,250 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:52,250 [DEBUG]  Computing ground truth for AQP query 110: SELECT AVG(taxi_in) FROM flights WHERE distance >= 1986.00 and distance <= 2089.00;
+2025-10-10 09:05:52,562 [INFO ]  		total time for query execution: 0.31233555800099566 secs
+2025-10-10 09:05:52,562 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:52,563 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:52,563 [DEBUG]  Computing ground truth for AQP query 111: SELECT AVG(dep_delay) FROM flights WHERE taxi_out >= 120.00 and taxi_out <= 216.00;
+2025-10-10 09:05:52,849 [INFO ]  		total time for query execution: 0.2862773879987799 secs
+2025-10-10 09:05:52,849 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:52,850 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:52,850 [DEBUG]  Computing ground truth for AQP query 112: SELECT AVG(air_time) FROM flights WHERE distance >= 2745.0 and distance < 2928.0;
+2025-10-10 09:05:53,158 [INFO ]  		total time for query execution: 0.30851972100026614 secs
+2025-10-10 09:05:53,159 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:53,159 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:53,159 [DEBUG]  Computing ground truth for AQP query 113: SELECT AVG(taxi_in) FROM flights WHERE dep_delay >= 359.00 and dep_delay < 854.00;
+2025-10-10 09:05:53,433 [INFO ]  		total time for query execution: 0.27399980800146295 secs
+2025-10-10 09:05:53,433 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:53,434 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:53,434 [DEBUG]  Computing ground truth for AQP query 114: SELECT AVG(air_time) FROM flights WHERE distance > 918.00 and distance <= 972.00;
+2025-10-10 09:05:53,771 [INFO ]  		total time for query execution: 0.3367646149999928 secs
+2025-10-10 09:05:53,771 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:53,771 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:53,771 [DEBUG]  Computing ground truth for AQP query 115: SELECT AVG(arr_delay) FROM flights WHERE air_time >= 288.0 and air_time < 324.0;
+2025-10-10 09:05:54,086 [INFO ]  		total time for query execution: 0.3150055690002773 secs
+2025-10-10 09:05:54,087 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:54,087 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:54,087 [DEBUG]  Computing ground truth for AQP query 116: SELECT AVG(arr_delay) FROM flights WHERE distance > 1535.00 and distance < 2253.00;
+2025-10-10 09:05:54,423 [INFO ]  		total time for query execution: 0.335586911000064 secs
+2025-10-10 09:05:54,423 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:54,423 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:54,423 [DEBUG]  Computing ground truth for AQP query 117: SELECT AVG(distance) FROM flights WHERE air_time >= 416.00 and air_time < 454.00;
+2025-10-10 09:05:54,731 [INFO ]  		total time for query execution: 0.3071725609988789 secs
+2025-10-10 09:05:54,731 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:54,731 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:54,731 [DEBUG]  Computing ground truth for AQP query 118: SELECT AVG(dep_delay) FROM flights WHERE dest = 'MBS' and taxi_in >= 14.00 and taxi_in <= 548.00;
+2025-10-10 09:05:55,033 [INFO ]  		total time for query execution: 0.3016913539995585 secs
+2025-10-10 09:05:55,033 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:55,034 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:55,034 [DEBUG]  Computing ground truth for AQP query 119: SELECT AVG(taxi_out) FROM flights WHERE dep_delay > 498.00 and dep_delay <= 706.00;
+2025-10-10 09:05:55,314 [INFO ]  		total time for query execution: 0.2797340390006866 secs
+2025-10-10 09:05:55,314 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:55,314 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:55,314 [DEBUG]  Computing ground truth for AQP query 120: SELECT AVG(taxi_out) FROM flights WHERE year_date = 2015 and air_time > 314.00 and air_time <= 561.00;
+2025-10-10 09:05:55,613 [INFO ]  		total time for query execution: 0.2983479430004081 secs
+2025-10-10 09:05:55,613 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:55,613 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:55,613 [DEBUG]  Computing ground truth for AQP query 121: SELECT AVG(air_time) FROM flights WHERE year_date = 2004 and distance >= 1506.00 and distance <= 2404.00;
+2025-10-10 09:05:55,932 [INFO ]  		total time for query execution: 0.3186865839998063 secs
+2025-10-10 09:05:55,932 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:55,933 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:55,933 [DEBUG]  Computing ground truth for AQP query 122: SELECT AVG(dep_delay) FROM flights WHERE arr_delay > 334.00 and arr_delay <= 506.00;
+2025-10-10 09:05:56,227 [INFO ]  		total time for query execution: 0.2943157700010488 secs
+2025-10-10 09:05:56,227 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:56,228 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:56,228 [DEBUG]  Computing ground truth for AQP query 123: SELECT AVG(dep_delay) FROM flights WHERE origin = 'DAL' and taxi_in > 32.00 and taxi_in < 968.00;
+2025-10-10 09:05:56,511 [INFO ]  		total time for query execution: 0.2830487749997701 secs
+2025-10-10 09:05:56,511 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:56,511 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:56,511 [DEBUG]  Computing ground truth for AQP query 124: SELECT AVG(taxi_in) FROM flights WHERE dep_delay >= 625.0 and dep_delay < 800.0;
+2025-10-10 09:05:56,787 [INFO ]  		total time for query execution: 0.27515986699836503 secs
+2025-10-10 09:05:56,787 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:56,787 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:56,787 [DEBUG]  Computing ground truth for AQP query 125: SELECT AVG(arr_delay) FROM flights WHERE distance >= 1164.00 and distance <= 2239.00;
+2025-10-10 09:05:57,129 [INFO ]  		total time for query execution: 0.34122161400046025 secs
+2025-10-10 09:05:57,129 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:57,129 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:57,129 [DEBUG]  Computing ground truth for AQP query 126: SELECT AVG(taxi_out) FROM flights WHERE year_date = 2013 and dep_delay >= 311.00 and dep_delay < 788.00;
+2025-10-10 09:05:57,403 [INFO ]  		total time for query execution: 0.27381983199848037 secs
+2025-10-10 09:05:57,403 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:57,404 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:57,404 [DEBUG]  Computing ground truth for AQP query 127: SELECT AVG(taxi_out) FROM flights WHERE air_time >= 385.00 and air_time <= 606.00;
+2025-10-10 09:05:57,711 [INFO ]  		total time for query execution: 0.3072804109997378 secs
+2025-10-10 09:05:57,711 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:57,712 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:57,712 [DEBUG]  Computing ground truth for AQP query 128: SELECT AVG(dep_delay) FROM flights WHERE air_time >= 360.0 and air_time < 405.0;
+2025-10-10 09:05:58,020 [INFO ]  		total time for query execution: 0.30766341100024874 secs
+2025-10-10 09:05:58,020 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:58,020 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:58,020 [DEBUG]  Computing ground truth for AQP query 129: SELECT AVG(taxi_out) FROM flights WHERE origin = 'BQK' and arr_delay >= 137.00 and arr_delay <= 792.00;
+2025-10-10 09:05:58,325 [INFO ]  		total time for query execution: 0.30446361699978297 secs
+2025-10-10 09:05:58,325 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:58,325 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:58,325 [DEBUG]  Computing ground truth for AQP query 130: SELECT AVG(dep_delay) FROM flights WHERE air_time > 251.00 and air_time <= 434.00;
+2025-10-10 09:05:58,636 [INFO ]  		total time for query execution: 0.31011530499927176 secs
+2025-10-10 09:05:58,636 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:58,636 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:58,636 [DEBUG]  Computing ground truth for AQP query 131: SELECT AVG(taxi_out) FROM flights WHERE dep_delay > 275.00 and dep_delay <= 518.00;
+2025-10-10 09:05:58,913 [INFO ]  		total time for query execution: 0.27710951099834347 secs
+2025-10-10 09:05:58,914 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:58,914 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:58,914 [DEBUG]  Computing ground truth for AQP query 132: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1995 and air_time >= 532.00 and air_time <= 653.00;
+2025-10-10 09:05:59,222 [INFO ]  		total time for query execution: 0.30755362099989725 secs
+2025-10-10 09:05:59,222 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:59,222 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:59,223 [DEBUG]  Computing ground truth for AQP query 133: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1999 and arr_delay > 201.00 and arr_delay < 570.00;
+2025-10-10 09:05:59,523 [INFO ]  		total time for query execution: 0.3004863709993515 secs
+2025-10-10 09:05:59,523 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:59,524 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:59,524 [DEBUG]  Computing ground truth for AQP query 134: SELECT AVG(taxi_out) FROM flights WHERE taxi_in >= 35.0 and taxi_in < 42.0;
+2025-10-10 09:05:59,809 [INFO ]  		total time for query execution: 0.28552379199936695 secs
+2025-10-10 09:05:59,810 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:59,810 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:05:59,810 [DEBUG]  Computing ground truth for AQP query 135: SELECT AVG(dep_delay) FROM flights WHERE taxi_in > 122.00 and taxi_in < 217.00;
+2025-10-10 09:06:00,095 [INFO ]  		total time for query execution: 0.2841765770008351 secs
+2025-10-10 09:06:00,095 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:00,095 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:00,095 [DEBUG]  Computing ground truth for AQP query 136: SELECT AVG(taxi_in) FROM flights WHERE arr_delay >= 451.00 and arr_delay <= 604.00;
+2025-10-10 09:06:00,399 [INFO ]  		total time for query execution: 0.30366236500049126 secs
+2025-10-10 09:06:00,399 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:00,400 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:00,400 [DEBUG]  Computing ground truth for AQP query 137: SELECT AVG(dep_delay) FROM flights WHERE dest = 'BDL' and taxi_out >= 28.00 and taxi_out <= 39.00;
+2025-10-10 09:06:00,693 [INFO ]  		total time for query execution: 0.2927685350005049 secs
+2025-10-10 09:06:00,693 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:00,693 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:00,693 [DEBUG]  Computing ground truth for AQP query 138: SELECT AVG(distance) FROM flights WHERE air_time >= 384.00 and air_time < 510.00;
+2025-10-10 09:06:00,992 [INFO ]  		total time for query execution: 0.29831610400106 secs
+2025-10-10 09:06:00,992 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:00,992 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:00,992 [DEBUG]  Computing ground truth for AQP query 139: SELECT AVG(dep_delay) FROM flights WHERE distance >= 3152.0 and distance < 3349.0;
+2025-10-10 09:06:01,298 [INFO ]  		total time for query execution: 0.3058542529997794 secs
+2025-10-10 09:06:01,299 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:01,299 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:01,299 [DEBUG]  Computing ground truth for AQP query 140: SELECT AVG(arr_delay) FROM flights WHERE distance > 1236.00 and distance < 1488.00;
+2025-10-10 09:06:01,622 [INFO ]  		total time for query execution: 0.32279012800063356 secs
+2025-10-10 09:06:01,622 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:01,622 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:01,622 [DEBUG]  Computing ground truth for AQP query 141: SELECT AVG(dep_delay) FROM flights WHERE arr_delay > 432.00 and arr_delay <= 638.00;
+2025-10-10 09:06:01,920 [INFO ]  		total time for query execution: 0.2974858770012361 secs
+2025-10-10 09:06:01,920 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:01,921 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:01,921 [DEBUG]  Computing ground truth for AQP query 142: SELECT AVG(arr_delay) FROM flights WHERE dest = 'HNL' and distance >= 3320.0 and distance < 3528.0;
+2025-10-10 09:06:02,229 [INFO ]  		total time for query execution: 0.3079783369994402 secs
+2025-10-10 09:06:02,229 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:02,229 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:02,229 [DEBUG]  Computing ground truth for AQP query 143: SELECT AVG(arr_delay) FROM flights WHERE distance > 1214.00 and distance < 2554.00;
+2025-10-10 09:06:02,570 [INFO ]  		total time for query execution: 0.3406991960000596 secs
+2025-10-10 09:06:02,570 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:02,571 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:02,571 [DEBUG]  Computing ground truth for AQP query 144: SELECT AVG(taxi_in) FROM flights WHERE dest = 'PVD' and taxi_out > 177.00 and taxi_out < 415.00;
+2025-10-10 09:06:02,848 [INFO ]  		total time for query execution: 0.2767931540001882 secs
+2025-10-10 09:06:02,848 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:02,848 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:02,848 [DEBUG]  Computing ground truth for AQP query 145: SELECT AVG(dep_delay) FROM flights WHERE arr_delay >= 448.00 and arr_delay < 801.00;
+2025-10-10 09:06:03,148 [INFO ]  		total time for query execution: 0.2990939459996298 secs
+2025-10-10 09:06:03,148 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:03,148 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:03,148 [DEBUG]  Computing ground truth for AQP query 146: SELECT AVG(dep_delay) FROM flights WHERE year_date = 2008 and taxi_out > 220.00 and taxi_out < 277.00;
+2025-10-10 09:06:03,425 [INFO ]  		total time for query execution: 0.27635712700066506 secs
+2025-10-10 09:06:03,425 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:03,425 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:03,425 [DEBUG]  Computing ground truth for AQP query 147: SELECT AVG(distance) FROM flights WHERE year_date = 2001 and air_time >= 213.00 and air_time < 253.00;
+2025-10-10 09:06:03,729 [INFO ]  		total time for query execution: 0.30384660299932875 secs
+2025-10-10 09:06:03,730 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:03,730 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:03,730 [DEBUG]  Computing ground truth for AQP query 148: SELECT AVG(dep_delay) FROM flights WHERE arr_delay >= 164.0 and arr_delay < 328.0;
+2025-10-10 09:06:04,028 [INFO ]  		total time for query execution: 0.2979284100001678 secs
+2025-10-10 09:06:04,028 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:04,029 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:04,029 [DEBUG]  Computing ground truth for AQP query 149: SELECT AVG(dep_delay) FROM flights WHERE taxi_in >= 30.0 and taxi_in < 36.0;
+2025-10-10 09:06:04,317 [INFO ]  		total time for query execution: 0.2886393320004572 secs
+2025-10-10 09:06:04,318 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:04,318 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:04,318 [DEBUG]  Computing ground truth for AQP query 150: SELECT AVG(distance) FROM flights WHERE year_date = 2015 and air_time >= 496.00 and air_time <= 583.00;
+2025-10-10 09:06:04,614 [INFO ]  		total time for query execution: 0.296019843999602 secs
+2025-10-10 09:06:04,614 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:04,615 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:04,615 [DEBUG]  Computing ground truth for AQP query 151: SELECT AVG(dep_delay) FROM flights WHERE arr_delay >= 341.00 and arr_delay < 694.00;
+2025-10-10 09:06:04,912 [INFO ]  		total time for query execution: 0.2967361749997508 secs
+2025-10-10 09:06:04,912 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:04,912 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:04,913 [DEBUG]  Computing ground truth for AQP query 152: SELECT AVG(arr_delay) FROM flights WHERE distance >= 2496.0 and distance < 2704.0;
+2025-10-10 09:06:05,225 [INFO ]  		total time for query execution: 0.31198399499953666 secs
+2025-10-10 09:06:05,225 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:05,225 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:05,225 [DEBUG]  Computing ground truth for AQP query 153: SELECT AVG(taxi_in) FROM flights WHERE dep_delay > 185.00 and dep_delay < 903.00;
+2025-10-10 09:06:05,507 [INFO ]  		total time for query execution: 0.28159092999885615 secs
+2025-10-10 09:06:05,507 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:05,508 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:05,508 [DEBUG]  Computing ground truth for AQP query 154: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2011 and dest = 'ANC' and taxi_out > 31.00 and taxi_out < 367.00;
+2025-10-10 09:06:05,792 [INFO ]  		total time for query execution: 0.2839496259985026 secs
+2025-10-10 09:06:05,792 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:05,792 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:05,792 [DEBUG]  Computing ground truth for AQP query 155: SELECT AVG(arr_delay) FROM flights WHERE distance >= 2955.0 and distance < 3152.0;
+2025-10-10 09:06:06,108 [INFO ]  		total time for query execution: 0.31604723500095133 secs
+2025-10-10 09:06:06,109 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:06,109 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:06,109 [DEBUG]  Computing ground truth for AQP query 156: SELECT AVG(air_time) FROM flights WHERE dest = 'HNL' and dep_delay > 850.00 and dep_delay <= 886.00;
+2025-10-10 09:06:06,387 [INFO ]  		total time for query execution: 0.2781202749993099 secs
+2025-10-10 09:06:06,388 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:06,388 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:06,388 [DEBUG]  Computing ground truth for AQP query 157: SELECT AVG(air_time) FROM flights WHERE origin = 'MTJ' and distance >= 1318.00 and distance <= 2237.00;
+2025-10-10 09:06:06,712 [INFO ]  		total time for query execution: 0.32346826199864154 secs
+2025-10-10 09:06:06,712 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:06,712 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:06,712 [DEBUG]  Computing ground truth for AQP query 158: SELECT AVG(dep_delay) FROM flights WHERE arr_delay > 531.00 and arr_delay < 947.00;
+2025-10-10 09:06:07,008 [INFO ]  		total time for query execution: 0.29570925799998804 secs
+2025-10-10 09:06:07,008 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:07,009 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:07,009 [DEBUG]  Computing ground truth for AQP query 159: SELECT AVG(distance) FROM flights WHERE air_time >= 583.00 and air_time <= 603.00;
+2025-10-10 09:06:07,305 [INFO ]  		total time for query execution: 0.2966797110002517 secs
+2025-10-10 09:06:07,306 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:07,306 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:07,306 [DEBUG]  Computing ground truth for AQP query 160: SELECT AVG(arr_delay) FROM flights WHERE dep_delay >= 525.0 and dep_delay < 700.0;
+2025-10-10 09:06:07,583 [INFO ]  		total time for query execution: 0.2772081149996666 secs
+2025-10-10 09:06:07,584 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:07,584 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:07,584 [DEBUG]  Computing ground truth for AQP query 161: SELECT AVG(taxi_out) FROM flights WHERE dep_delay >= 345.00 and dep_delay <= 395.00;
+2025-10-10 09:06:07,867 [INFO ]  		total time for query execution: 0.2823749300005147 secs
+2025-10-10 09:06:07,867 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:07,867 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:07,867 [DEBUG]  Computing ground truth for AQP query 162: SELECT AVG(taxi_out) FROM flights WHERE origin = 'DFW' and year_date = 1997 and air_time >= 249.00 and air_time < 609.00;
+2025-10-10 09:06:08,183 [INFO ]  		total time for query execution: 0.316207227000632 secs
+2025-10-10 09:06:08,184 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:08,184 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:08,184 [DEBUG]  Computing ground truth for AQP query 163: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2015 and taxi_out > 74.00 and taxi_out < 86.00;
+2025-10-10 09:06:08,471 [INFO ]  		total time for query execution: 0.2866573209994385 secs
+2025-10-10 09:06:08,471 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:08,472 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:08,472 [DEBUG]  Computing ground truth for AQP query 164: SELECT AVG(taxi_in) FROM flights WHERE taxi_out > 158.00 and taxi_out < 310.00;
+2025-10-10 09:06:08,753 [INFO ]  		total time for query execution: 0.2807699839995621 secs
+2025-10-10 09:06:08,753 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:08,753 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:08,753 [DEBUG]  Computing ground truth for AQP query 165: SELECT AVG(taxi_in) FROM flights WHERE dest = 'DFW' and arr_delay >= 484.00 and arr_delay < 682.00;
+2025-10-10 09:06:09,059 [INFO ]  		total time for query execution: 0.3050604520012712 secs
+2025-10-10 09:06:09,059 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:09,059 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:09,059 [DEBUG]  Computing ground truth for AQP query 166: SELECT AVG(taxi_out) FROM flights WHERE dest = 'ECP' and dep_delay >= 211.00 and dep_delay <= 559.00;
+2025-10-10 09:06:09,348 [INFO ]  		total time for query execution: 0.28847842600043805 secs
+2025-10-10 09:06:09,348 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:09,348 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:09,348 [DEBUG]  Computing ground truth for AQP query 167: SELECT AVG(dep_delay) FROM flights WHERE year_date = 2009 and dest = 'ELP' and taxi_out > 104.00 and taxi_out < 168.00;
+2025-10-10 09:06:09,626 [INFO ]  		total time for query execution: 0.2774337269984244 secs
+2025-10-10 09:06:09,626 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:09,626 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:09,626 [DEBUG]  Computing ground truth for AQP query 168: SELECT AVG(taxi_in) FROM flights WHERE dest = 'HPN' and air_time > 160.00 and air_time <= 228.00;
+2025-10-10 09:06:09,954 [INFO ]  		total time for query execution: 0.32735042100102874 secs
+2025-10-10 09:06:09,954 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:09,955 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:09,955 [DEBUG]  Computing ground truth for AQP query 169: SELECT AVG(taxi_out) FROM flights WHERE distance >= 3546.0 and distance < 3743.0;
+2025-10-10 09:06:10,266 [INFO ]  		total time for query execution: 0.31064418599999044 secs
+2025-10-10 09:06:10,266 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:10,266 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:10,266 [DEBUG]  Computing ground truth for AQP query 170: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1995 and taxi_in > 21.00 and taxi_in < 604.00;
+2025-10-10 09:06:10,560 [INFO ]  		total time for query execution: 0.2933300450004026 secs
+2025-10-10 09:06:10,560 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:10,560 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:10,560 [DEBUG]  Computing ground truth for AQP query 171: SELECT AVG(taxi_out) FROM flights WHERE year_date = 2016 and taxi_in >= 116.00 and taxi_in < 1423.00;
+2025-10-10 09:06:10,851 [INFO ]  		total time for query execution: 0.291021028000614 secs
+2025-10-10 09:06:10,852 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:10,852 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:10,852 [DEBUG]  Computing ground truth for AQP query 172: SELECT AVG(arr_delay) FROM flights WHERE taxi_out >= 185.00 and taxi_out <= 653.00;
+2025-10-10 09:06:11,140 [INFO ]  		total time for query execution: 0.28773082599946065 secs
+2025-10-10 09:06:11,140 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:11,140 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:11,140 [DEBUG]  Computing ground truth for AQP query 173: SELECT AVG(taxi_in) FROM flights WHERE dep_delay >= 193.00 and dep_delay < 205.00;
+2025-10-10 09:06:11,433 [INFO ]  		total time for query execution: 0.29262221899989527 secs
+2025-10-10 09:06:11,433 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:11,434 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:11,434 [DEBUG]  Computing ground truth for AQP query 174: SELECT AVG(air_time) FROM flights WHERE year_date = 2001 and dest = 'GEG' and distance >= 1399.00 and distance <= 2295.00;
+2025-10-10 09:06:11,759 [INFO ]  		total time for query execution: 0.32526938800037897 secs
+2025-10-10 09:06:11,759 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:11,760 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:11,760 [DEBUG]  Computing ground truth for AQP query 175: SELECT AVG(arr_delay) FROM flights WHERE year_date = 2003 and distance >= 2217.00 and distance <= 4502.00;
+2025-10-10 09:06:12,080 [INFO ]  		total time for query execution: 0.3197199100013677 secs
+2025-10-10 09:06:12,080 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:12,080 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:12,080 [DEBUG]  Computing ground truth for AQP query 176: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1998 and distance >= 1694.00 and distance <= 1882.00;
+2025-10-10 09:06:12,405 [INFO ]  		total time for query execution: 0.3241680949995498 secs
+2025-10-10 09:06:12,405 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:12,405 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:12,405 [DEBUG]  Computing ground truth for AQP query 177: SELECT AVG(taxi_out) FROM flights WHERE origin = 'FLL' and dep_delay > 117.00 and dep_delay <= 428.00;
+2025-10-10 09:06:12,692 [INFO ]  		total time for query execution: 0.28718327400019916 secs
+2025-10-10 09:06:12,693 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:12,693 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:12,693 [DEBUG]  Computing ground truth for AQP query 178: SELECT AVG(taxi_out) FROM flights WHERE dep_delay >= 104.00 and dep_delay <= 834.00;
+2025-10-10 09:06:12,985 [INFO ]  		total time for query execution: 0.29164224400119565 secs
+2025-10-10 09:06:12,985 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:12,985 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:12,985 [DEBUG]  Computing ground truth for AQP query 179: SELECT AVG(taxi_in) FROM flights WHERE arr_delay >= 200.00 and arr_delay < 697.00;
+2025-10-10 09:06:13,294 [INFO ]  		total time for query execution: 0.30823170700023184 secs
+2025-10-10 09:06:13,294 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:13,294 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:13,294 [DEBUG]  Computing ground truth for AQP query 180: SELECT AVG(taxi_in) FROM flights WHERE origin = 'ECP' and dep_delay > 125.00 and dep_delay <= 440.00;
+2025-10-10 09:06:13,576 [INFO ]  		total time for query execution: 0.2813373329991009 secs
+2025-10-10 09:06:13,576 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:13,576 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:13,577 [DEBUG]  Computing ground truth for AQP query 181: SELECT AVG(taxi_out) FROM flights WHERE distance >= 3120.0 and distance < 3328.0;
+2025-10-10 09:06:13,882 [INFO ]  		total time for query execution: 0.3050019339989376 secs
+2025-10-10 09:06:13,882 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:13,882 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:13,882 [DEBUG]  Computing ground truth for AQP query 182: SELECT AVG(arr_delay) FROM flights WHERE origin = 'MIA' and air_time >= 351.00 and air_time <= 527.00;
+2025-10-10 09:06:14,184 [INFO ]  		total time for query execution: 0.30122192700036976 secs
+2025-10-10 09:06:14,184 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:14,184 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:14,184 [DEBUG]  Computing ground truth for AQP query 183: SELECT AVG(taxi_in) FROM flights WHERE origin = 'SPI' and air_time > 13.00 and air_time <= 50.00;
+2025-10-10 09:06:14,547 [INFO ]  		total time for query execution: 0.3622965270005807 secs
+2025-10-10 09:06:14,547 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:14,547 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:14,547 [DEBUG]  Computing ground truth for AQP query 184: SELECT AVG(taxi_in) FROM flights WHERE year_date = 2011 and taxi_out >= 81.00 and taxi_out < 95.00;
+2025-10-10 09:06:14,825 [INFO ]  		total time for query execution: 0.27803329299968027 secs
+2025-10-10 09:06:14,826 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:14,826 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:14,826 [DEBUG]  Computing ground truth for AQP query 185: SELECT AVG(taxi_out) FROM flights WHERE year_date = 2007 and dep_delay > 301.00 and dep_delay <= 815.00;
+2025-10-10 09:06:15,105 [INFO ]  		total time for query execution: 0.2786162520005746 secs
+2025-10-10 09:06:15,105 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:15,106 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:15,106 [DEBUG]  Computing ground truth for AQP query 186: SELECT AVG(dep_delay) FROM flights WHERE taxi_in >= 44.00 and taxi_in <= 739.00;
+2025-10-10 09:06:15,395 [INFO ]  		total time for query execution: 0.28900809200058575 secs
+2025-10-10 09:06:15,395 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:15,395 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:15,396 [DEBUG]  Computing ground truth for AQP query 187: SELECT AVG(taxi_out) FROM flights WHERE dest = 'ELP' and taxi_in > 11.00 and taxi_in <= 202.00;
+2025-10-10 09:06:15,690 [INFO ]  		total time for query execution: 0.2940259499991953 secs
+2025-10-10 09:06:15,690 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:15,690 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:15,690 [DEBUG]  Computing ground truth for AQP query 188: SELECT AVG(air_time) FROM flights WHERE distance >= 1474.00 and distance < 1590.00;
+2025-10-10 09:06:16,009 [INFO ]  		total time for query execution: 0.31846093100102735 secs
+2025-10-10 09:06:16,009 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:16,009 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:16,010 [DEBUG]  Computing ground truth for AQP query 189: SELECT AVG(arr_delay) FROM flights WHERE dep_delay >= 397.00 and dep_delay <= 539.00;
+2025-10-10 09:06:16,287 [INFO ]  		total time for query execution: 0.27756889200099977 secs
+2025-10-10 09:06:16,287 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:16,288 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:16,288 [DEBUG]  Computing ground truth for AQP query 190: SELECT AVG(taxi_out) FROM flights WHERE dest = 'ROA' and dep_delay >= 331.00 and dep_delay < 923.00;
+2025-10-10 09:06:16,567 [INFO ]  		total time for query execution: 0.2792811229992367 secs
+2025-10-10 09:06:16,567 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:16,568 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:16,568 [DEBUG]  Computing ground truth for AQP query 191: SELECT AVG(dep_delay) FROM flights WHERE year_date = 1998 and taxi_in >= 108.00 and taxi_in < 945.00;
+2025-10-10 09:06:16,859 [INFO ]  		total time for query execution: 0.29056647699871974 secs
+2025-10-10 09:06:16,859 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:16,859 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:16,859 [DEBUG]  Computing ground truth for AQP query 192: SELECT AVG(taxi_out) FROM flights WHERE dest = 'PHX' and dep_delay > 420.00 and dep_delay <= 984.00;
+2025-10-10 09:06:17,144 [INFO ]  		total time for query execution: 0.2845839250003337 secs
+2025-10-10 09:06:17,144 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:17,145 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:17,145 [DEBUG]  Computing ground truth for AQP query 193: SELECT AVG(distance) FROM flights WHERE air_time >= 241.00 and air_time < 267.00;
+2025-10-10 09:06:17,452 [INFO ]  		total time for query execution: 0.3070387669995398 secs
+2025-10-10 09:06:17,452 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:17,453 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:17,453 [DEBUG]  Computing ground truth for AQP query 194: SELECT AVG(arr_delay) FROM flights WHERE origin = 'ERI' and taxi_out > 124.00 and taxi_out < 299.00;
+2025-10-10 09:06:17,730 [INFO ]  		total time for query execution: 0.2770186020006804 secs
+2025-10-10 09:06:17,730 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:17,730 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:17,730 [DEBUG]  Computing ground truth for AQP query 195: SELECT AVG(taxi_out) FROM flights WHERE arr_delay >= 213.00 and arr_delay <= 505.00;
+2025-10-10 09:06:18,030 [INFO ]  		total time for query execution: 0.29952815000069677 secs
+2025-10-10 09:06:18,030 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:18,031 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:18,031 [DEBUG]  Computing ground truth for AQP query 196: SELECT AVG(taxi_in) FROM flights WHERE origin = 'GTF' and distance > 1199.00 and distance < 1739.00;
+2025-10-10 09:06:18,356 [INFO ]  		total time for query execution: 0.32506458399984695 secs
+2025-10-10 09:06:18,356 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:18,357 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:18,357 [DEBUG]  Computing ground truth for AQP query 197: SELECT AVG(distance) FROM flights WHERE dest = 'HNL' and dep_delay >= 1056.00 and dep_delay < 1174.00;
+2025-10-10 09:06:18,632 [INFO ]  		total time for query execution: 0.2749613659998431 secs
+2025-10-10 09:06:18,632 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:18,633 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:18,633 [DEBUG]  Computing ground truth for AQP query 198: SELECT AVG(arr_delay) FROM flights WHERE origin = 'CDV' and dep_delay > 318.00 and dep_delay <= 882.00;
+2025-10-10 09:06:18,910 [INFO ]  		total time for query execution: 0.2777217809998547 secs
+2025-10-10 09:06:18,911 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:18,911 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:18,911 [DEBUG]  Computing ground truth for AQP query 199: SELECT AVG(arr_delay) FROM flights WHERE origin = 'MDT' and distance > 1207.00 and distance < 1607.00;
+2025-10-10 09:06:19,231 [INFO ]  		total time for query execution: 0.32018050599981507 secs
+2025-10-10 09:06:19,232 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:19,232 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:19,232 [DEBUG]  		Saving ground truth dictionary to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
+2025-10-10 09:06:19,232 [DEBUG]  		Saving ground truth dictionary times to ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
