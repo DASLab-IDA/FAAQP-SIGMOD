@@ -6,7 +6,7 @@ Hanbing Zhang, Yinan Jing, Zhenying He, Kai Zhang, and X. Sean Wang: "FAAQP: Fas
 
 # Setup
 All experiments are conducted on a Linux machine with Intel Xeon Gold 5215 CPU, Nvidia RTX3080 GPU, 160GB RAM, and 3.3TB HDD disk.
-Tested with python3.7 and python3.8
+Tested with python3.7 and python3.8. The hardware and Python packages used in FAAQP are provided in Version.pdf.
 ```
 git clone git@github.com:DogeWang/SPNPP.git
 cd SPNPP
@@ -80,6 +80,7 @@ python3 maqp.py --evaluate_aqp_queries
     --query_file_location ./benchmarks/flights/sql/aqp_test_queries.sql
     --ground_truth_file_location ./benchmarks/flights/aqp_test_queries_ground_truth.pkl
 ```
+
 
 
 
